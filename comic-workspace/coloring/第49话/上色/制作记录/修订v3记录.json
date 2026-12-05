@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "ids": [
+    "15_002",
+    "25_002",
+    "25_003",
+    "26_001",
+    "26_002",
+    "27_001",
+    "27_002",
+    "27_003",
+    "28_001",
+    "28_002"
+  ],
+  "night_panels": 9,
+  "bite_panel": "15_002原黑白，正确内容修订实际拦截",
+  "sources_verified_unchanged": true,
+  "other_panels_verified_unchanged": true
+}

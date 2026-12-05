@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-25",
+  "destinations": [
+    "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116",
+    "D:\\Codex\\Projects\\New project\\write-comic-video-storyboards"
+  ],
+  "files": [
+    {
+      "file": "comic-workspace/character-references/turnarounds/马功.png",
+      "sha256": "ca5969633f27f5f5fe08520bab941325a2d77fe1851b9a905ff8ff1460ec1771"
+    },
+    {
+      "file": "comic-workspace/character-references/turnarounds/柯柯.png",
+      "sha256": "c7abe27a7125cb88def0846b24cc79fde57c0383e2270e38a4aea45d9327427a"
+    },
+    {
+      "file": "comic-workspace/character-references/turnarounds/吴美子.png",
+      "sha256": "1531c226b33fc18b19c85fc1db733154da60b799314abfd87d8e99d2991d57f4"
+    },
+    {
+      "file": "comic-workspace/character-references/turnarounds/红秀娥.png",
+      "sha256": "422c035cac0647ebcfa161231142525ef8238cb62f05d3ee117563f947727889"
+    },
+    {
+      "file": "comic-workspace/character-references/turnarounds/允.png",
+      "sha256": "1635c39e1b341e41c5774fe7d0ba966513c05a16c93595cb5d96d3fc5ac1c50e"
+    },
+    {
+      "file": "comic-workspace/character-references/turnarounds/梅花.png",
+      "sha256": "9450e6b73494c9d21ab409dd1d0846446f5c136797942147b8f6cfda3d64f167"
+    },
+    {
+      "file": "comic-workspace/character-references/turnarounds/猴怪_矮版.png",
+      "sha256": "621a86d1244924813966b12b8a28af1656f509d2dc06faf30660407f03557c4f"
+    },
+    {
+      "file": "comic-workspace/character-references/turnarounds/猴怪_高版.png",
+      "sha256": "c945bda817c3c39160bee34225b74057163d42212fdbce142407b958232b641d"
+    },
+    {
+      "file": "comic-workspace/character-references/turnarounds/兜帽人.png",
+      "sha256": "56cc38782ad9129135b1903ff43ea308d6a0a5b372d1469e4fdc056765fe982e"
+    }
+  ],
+  "git_commit_or_push": false
+}

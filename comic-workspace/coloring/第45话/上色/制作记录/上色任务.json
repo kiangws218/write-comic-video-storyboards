@@ -1,0 +1,867 @@
+[
+  {
+    "id": "01_001",
+    "source": "第45話_01_001.jpg",
+    "characters": [],
+    "environment": "house_night",
+    "description": "春子家宅门外景，门牌原字原样。"
+  },
+  {
+    "id": "01_002",
+    "source": "第45話_01_002.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "家中走廊、窗格、挂画与墙上木框，保持原透视。"
+  },
+  {
+    "id": "01_003",
+    "source": "第45話_01_003.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "墙面椭圆木框中的鬼头武士头部与对白。"
+  },
+  {
+    "id": "02_001",
+    "source": "第45話_02_001.jpg",
+    "characters": [],
+    "environment": "house_night",
+    "description": "原魔法光点及门帘空间，冷青白魔法光，保留黑暗。"
+  },
+  {
+    "id": "02_002",
+    "source": "第45話_02_002.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "洛姮黑色高靴及原地板，不补上身。"
+  },
+  {
+    "id": "02_003",
+    "source": "第45話_02_003.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "洛姮浅肤手部与冷青白魔法碎光，原指形与物体位置不变。"
+  },
+  {
+    "id": "03_001",
+    "source": "第45話_03_001.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "木框中的鬼头武士头套与眼缝。"
+  },
+  {
+    "id": "03_002",
+    "source": "第45話_03_002.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "木框中的鬼头武士。"
+  },
+  {
+    "id": "03_003",
+    "source": "第45話_03_003.jpg",
+    "characters": [
+      "l",
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "洛姮背影看向墙上木框中的鬼头武士；洛姮此时原长发保持原长。"
+  },
+  {
+    "id": "04_001",
+    "source": "第45話_04_001.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "洛姮面部，白发红色原大小虹膜。"
+  },
+  {
+    "id": "04_002",
+    "source": "第45話_04_002.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "鬼头武士面部木框。"
+  },
+  {
+    "id": "04_003",
+    "source": "第45話_04_003.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "洛姮下半脸与原窗口，保留嘴形。"
+  },
+  {
+    "id": "05_001",
+    "source": "第45話_05_001.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "原暗部轮廓与构图，强阴影保留，不补看不见的人脸。"
+  },
+  {
+    "id": "05_002",
+    "source": "第45話_05_002.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "墙上鬼头武士木框。"
+  },
+  {
+    "id": "05_003",
+    "source": "第45話_05_003.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "洛姮面部特写。"
+  },
+  {
+    "id": "05_004",
+    "source": "第45話_05_004.jpg",
+    "characters": [],
+    "environment": "house_night",
+    "description": "室内窗口及天花方向的对白、速度线气氛。"
+  },
+  {
+    "id": "06_001",
+    "source": "第45話_06_001.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "鬼头武士木框。"
+  },
+  {
+    "id": "06_002",
+    "source": "第45話_06_002.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "鬼头武士木框。"
+  },
+  {
+    "id": "06_003",
+    "source": "第45話_06_003.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "洛姮眼睛特写，原大小虹膜点红。"
+  },
+  {
+    "id": "07_001",
+    "source": "第45話_07_001.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "鬼头武士。"
+  },
+  {
+    "id": "07_002",
+    "source": "第45話_07_002.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "洛姮侧脸。"
+  },
+  {
+    "id": "07_003",
+    "source": "第45話_07_003.jpg",
+    "characters": [
+      "l",
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "洛姮全身对墙上木框内鬼头武士谈话，服装身体全按原稿。"
+  },
+  {
+    "id": "08_001",
+    "source": "第45話_08_001.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "鬼头武士头部。"
+  },
+  {
+    "id": "08_002",
+    "source": "第45話_08_002.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "洛姮侧脸。"
+  },
+  {
+    "id": "08_003",
+    "source": "第45話_08_003.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "鬼头武士极近头部特写。"
+  },
+  {
+    "id": "09_003",
+    "source": "第45話_09_003.jpg",
+    "characters": [
+      "d",
+      "c",
+      "n"
+    ],
+    "environment": "photo_natural",
+    "description": "破损合照：左为黑卷发奶奶，中间为幼年春子，右为未命名长发亲属。人物各自配色，保留儿童原年龄体型，不改脸、发型和衣装；右侧只按原可见部分配色，不另造姓名或身份。血污暗红，原破损和标题不变。"
+  },
+  {
+    "id": "10_001",
+    "source": "第45話_10_001.jpg",
+    "characters": [
+      "c"
+    ],
+    "environment": "house_night",
+    "description": "回忆中的春子伏地喊奶奶，棕色长发和原U形半垂眼；本格原服装是白色翻领衬衫与黑蝴蝶结，不套黑连帽衣。原受伤和血迹按原范围暗红，不增添伤势。"
+  },
+  {
+    "id": "10_002",
+    "source": "第45話_10_002.jpg",
+    "characters": [
+      "d"
+    ],
+    "environment": "house_night",
+    "description": "黑卷发奶奶靠墙，原和服结构保持，原血迹用暗红且不新增伤势。"
+  },
+  {
+    "id": "10_003",
+    "source": "第45話_10_003.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "鬼头武士特写对白。"
+  },
+  {
+    "id": "11_001",
+    "source": "第45話_11_001.jpg",
+    "characters": [
+      "l",
+      "e"
+    ],
+    "environment": "house_night",
+    "description": "洛姮站立于左，鬼头武士近景在右；保持原头身和服装。"
+  },
+  {
+    "id": "11_002",
+    "source": "第45話_11_002.jpg",
+    "characters": [
+      "l",
+      "c"
+    ],
+    "environment": "house_night",
+    "description": "洛姮黑靴压住春子的手，春子棕色长发、原白衬衫，保持手指和黑靴的接触、表情及原眼型，不增添伤势。"
+  },
+  {
+    "id": "11_003",
+    "source": "第45話_11_003.jpg",
+    "characters": [
+      "l",
+      "c"
+    ],
+    "environment": "house_night",
+    "description": "洛姮蹲在伏地春子旁边，春子只按原可见部分棕发浅肤白衬衫着色，原血迹范围暗红，不改接触和动作。"
+  },
+  {
+    "id": "12_001a",
+    "source": "第45話_12_001.jpg",
+    "characters": [
+      "l",
+      "c"
+    ],
+    "environment": "house_night",
+    "description": "上段子格：春子伏地说我奶奶用了她的一生，棕长发、原惊恐眼型与白眼部负形、原白衬衫；洛姮的黑靴压住她的手，保留指形、接触、靴子和所有对白，不增加伤势，不套参考黑帽衫。",
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第45话\\上色\\制作记录\\切分原稿\\12_001a.png"
+  },
+  {
+    "id": "12_001b",
+    "source": "第45話_12_001.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "house_night",
+    "description": "下段单独子格：洛姮面部，银白长发、尖耳、红色原大小虹膜和白眼白。保留阴冷笑容与原黑影、原气泡；不能画成春子或扩大虹膜。",
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第45话\\上色\\制作记录\\切分原稿\\12_001b.png"
+  },
+  {
+    "id": "13_001",
+    "source": "第45話_13_001.jpg",
+    "characters": [
+      "t"
+    ],
+    "environment": "forest_day",
+    "description": "林地河谷与前景管状尖牙魔物，保持原数量和黑口腔轮廓。"
+  },
+  {
+    "id": "13_002",
+    "source": "第45話_13_002.jpg",
+    "characters": [
+      "t"
+    ],
+    "environment": "forest_day",
+    "description": "被斩开的软体魔物，黑色异兽液体沿用原暗黑紫，不增添血腥细节。"
+  },
+  {
+    "id": "13_003",
+    "source": "第45話_13_003.jpg",
+    "characters": [
+      "q",
+      "h",
+      "t"
+    ],
+    "environment": "forest_day",
+    "description": "青在近景，慧珍在后景对抗魔物；两人各自银发与金发不能混淆。"
+  },
+  {
+    "id": "14_002",
+    "source": "第45話_14_002.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_day",
+    "description": "青动作特写，原动作与嘴形不变。"
+  },
+  {
+    "id": "15_002",
+    "source": "第45話_15_002.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_day",
+    "description": "青侧脸喊话。"
+  },
+  {
+    "id": "15_003",
+    "source": "第45話_15_003.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_day",
+    "description": "青单眼特写，原虹膜很小，仅在原内侧点红。"
+  },
+  {
+    "id": "16_001",
+    "source": "第45話_16_001.jpg",
+    "characters": [
+      "q",
+      "s"
+    ],
+    "environment": "forest_day",
+    "description": "巨蟹高举双钳在上，青银白长发背影在下，浅沙蟹腹与青绿壳。"
+  },
+  {
+    "id": "16_002",
+    "source": "第45話_16_002.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_day",
+    "description": "青面对巨蟹说话，表情不变。"
+  },
+  {
+    "id": "17_001",
+    "source": "第45話_17_001.jpg",
+    "characters": [],
+    "environment": "forest_day",
+    "description": "原天空树叶和对白，保持全部留白。"
+  },
+  {
+    "id": "17_002",
+    "source": "第45話_17_002.jpg",
+    "characters": [
+      "s"
+    ],
+    "environment": "forest_day",
+    "description": "煮熟的蟹壳用橙红褐，蟹肉乳白，食物不保持活体青绿。"
+  },
+  {
+    "id": "17_003",
+    "source": "第45話_17_003.jpg",
+    "characters": [
+      "q",
+      "c",
+      "h",
+      "s"
+    ],
+    "environment": "forest_day",
+    "description": "青前景吃蟹，春子在后方，慧珍兔耳在右；蟹壳已煮熟橙红、白蟹肉。"
+  },
+  {
+    "id": "18_001",
+    "source": "第45話_18_001.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_day",
+    "description": "青吃蟹满意表情，保持原眼型与原黑色夸张瞳孔，不强行画圆亮眼。"
+  },
+  {
+    "id": "18_002",
+    "source": "第45話_18_002.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "sunset",
+    "description": "青侧面与天边日落。"
+  },
+  {
+    "id": "18_003",
+    "source": "第45話_18_003.jpg",
+    "characters": [
+      "c",
+      "q"
+    ],
+    "environment": "sunset",
+    "description": "春子与青对话，棕发春子在左，银发青在右。"
+  },
+  {
+    "id": "19_001",
+    "source": "第45話_19_001.jpg",
+    "characters": [
+      "h",
+      "y"
+    ],
+    "environment": "sunset",
+    "description": "金发兔耳慧珍与浅冰蓝鱼宥珍对话。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。"
+  },
+  {
+    "id": "19_002",
+    "source": "第45話_19_002.jpg",
+    "characters": [
+      "q",
+      "h",
+      "y"
+    ],
+    "environment": "sunset",
+    "description": "夜间营地青趴下睡觉、慧珍和宥珍在近景，保持原空间。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。"
+  },
+  {
+    "id": "19_003",
+    "source": "第45話_19_003.jpg",
+    "characters": [],
+    "environment": "forest_night",
+    "description": "窄幅夜空、月亮与飞鸟，原两侧白底留白不改。"
+  },
+  {
+    "id": "19_004",
+    "source": "第45話_19_004.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_night",
+    "description": "青闭眼睡眠面部，月光阴影保留原范围。"
+  },
+  {
+    "id": "20_001",
+    "source": "第45話_20_001.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_night",
+    "description": "青刚醒面部，保留枕地姿势与原眼型。"
+  },
+  {
+    "id": "21_001",
+    "source": "第45話_21_001.jpg",
+    "characters": [
+      "m"
+    ],
+    "environment": "forest_night",
+    "description": "猴怪面部夸张表情，原圆耳小瞳孔、嘴形与獠牙不变，只取参考颜色。"
+  },
+  {
+    "id": "21_003",
+    "source": "第45話_21_003.jpg",
+    "characters": [
+      "h",
+      "c"
+    ],
+    "environment": "forest_night",
+    "description": "慧珍惊叫与春子平静面部，春子U眼内白色不染棕灰。"
+  },
+  {
+    "id": "22_001",
+    "source": "第45話_22_001.jpg",
+    "characters": [
+      "q",
+      "h"
+    ],
+    "environment": "forest_night",
+    "description": "青用瓶中的清水洗头，水流透明浅冷青白，慧珍在后景；原手指和瓶口位置不变。"
+  },
+  {
+    "id": "22_002",
+    "source": "第45話_22_002.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_night",
+    "description": "青流泪喊话面部，泪水透明浅冷色。"
+  },
+  {
+    "id": "22_003",
+    "source": "第45話_22_003.jpg",
+    "characters": [
+      "q",
+      "y"
+    ],
+    "environment": "forest_night",
+    "description": "青在左向宥珍喊话，鱼体浅冰蓝银白红。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。"
+  },
+  {
+    "id": "23_001",
+    "source": "第45話_23_001.jpg",
+    "characters": [
+      "q",
+      "c"
+    ],
+    "environment": "forest_night",
+    "description": "青哭着抱住春子，春子U形眼部负形保持白色，原手部接触和动作不变。"
+  },
+  {
+    "id": "23_003",
+    "source": "第45話_23_003.jpg",
+    "characters": [
+      "q",
+      "c",
+      "m"
+    ],
+    "environment": "forest_night",
+    "description": "前景春子与青看向远处猴怪，保持远景的原小比例，发光轮廓仅按原范围冷青白。"
+  },
+  {
+    "id": "24_001",
+    "source": "第45話_24_001.jpg",
+    "characters": [
+      "c"
+    ],
+    "environment": "forest_night",
+    "description": "春子侧脸说话，原黑U轮廓内必须白色。"
+  },
+  {
+    "id": "24_002",
+    "source": "第45話_24_002.jpg",
+    "characters": [
+      "m"
+    ],
+    "environment": "forest_night",
+    "description": "猴怪手里拿着青的戒指，灰棕毛手与黑指甲，原戒指形状金属色不变。"
+  },
+  {
+    "id": "24_003",
+    "source": "第45話_24_003.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_night",
+    "description": "青惊讶面部，原极小虹膜仅点红，不能加粗放大。"
+  },
+  {
+    "id": "24_004",
+    "source": "第45話_24_004.jpg",
+    "characters": [
+      "q",
+      "m"
+    ],
+    "environment": "forest_night",
+    "description": "青背影追向远处猴怪，原衣装、动作和人物比例不变。"
+  },
+  {
+    "id": "25_001a",
+    "source": "第45話_25_001.jpg",
+    "characters": [],
+    "environment": "cave_cold",
+    "description": "从山洞内部向上看露天洞口的夜景，洞壁深灰褐，天空深蓝有云，原有月亮淡银白，冷月光照洞壁。下方原石平台与几个极小黑色人影完全保持，不扩大、不补五官或新人物。保留原对白、拟声字和黑色渐隐边缘；不把上方洞口变成白天。",
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第45话\\上色\\制作记录\\切分原稿\\25_001a.png"
+  },
+  {
+    "id": "26_001",
+    "source": "第45話_26_001.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "鬼头武士坐在洞中原椅子里，棕褐头罩、黑衣、米色内衣，原靴子与双腿姿势不变。"
+  },
+  {
+    "id": "26_002",
+    "source": "第45話_26_002.jpg",
+    "characters": [
+      "e",
+      "z"
+    ],
+    "environment": "cave_cold",
+    "description": "左侧兜帽人袍局部、右侧鬼头武士靠椅，保持原衣装边界。"
+  },
+  {
+    "id": "26_003",
+    "source": "第45話_26_003.jpg",
+    "characters": [
+      "z"
+    ],
+    "environment": "cave_cold",
+    "description": "三个兜帽人，炭灰蓝紫袍，帽内黑影，不加五官。"
+  },
+  {
+    "id": "27_001",
+    "source": "第45話_27_001.jpg",
+    "characters": [
+      "l",
+      "z"
+    ],
+    "environment": "cave_cold",
+    "description": "洛姮浅肤伸出的手与兜帽人背景，原手形不改。"
+  },
+  {
+    "id": "27_002",
+    "source": "第45話_27_002.jpg",
+    "characters": [
+      "l",
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "洛姮背影面对坐在木椅里的鬼头武士。"
+  },
+  {
+    "id": "27_003",
+    "source": "第45話_27_003.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "cave_cold",
+    "description": "洛姮坐靠椅子向前说话，黑色短上衣、灰披肩，长发保持原长。"
+  },
+  {
+    "id": "28_001",
+    "source": "第45話_28_001.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "鬼头武士头部。"
+  },
+  {
+    "id": "28_002",
+    "source": "第45話_28_002.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "鬼头武士面部特写。"
+  },
+  {
+    "id": "28_003",
+    "source": "第45話_28_003.jpg",
+    "characters": [
+      "l",
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "洛姮在左背影、鬼头武士在远处椅子上。"
+  },
+  {
+    "id": "28_004",
+    "source": "第45話_28_004.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "cave_cold",
+    "description": "洛姮脸部及手，原虹膜红色、白眼白。"
+  },
+  {
+    "id": "29_001",
+    "source": "第45話_29_001.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "cave_cold",
+    "description": "洛姮眼部特写和手指，保留所有负形与原小虹膜。"
+  },
+  {
+    "id": "29_002",
+    "source": "第45話_29_002.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "鬼头武士对话。"
+  },
+  {
+    "id": "29_003",
+    "source": "第45話_29_003.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "鬼头武士斜侧脸。"
+  },
+  {
+    "id": "29_004",
+    "source": "第45話_29_004.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "cave_cold",
+    "description": "洛姮脸部。"
+  },
+  {
+    "id": "30_001",
+    "source": "第45話_30_001.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "鬼头武士胸口与头部，黑外衣米灰内衣。"
+  },
+  {
+    "id": "30_002",
+    "source": "第45話_30_002.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "鬼头武士坐姿与单手，棕褐手套不能变成浅肤。"
+  },
+  {
+    "id": "30_003",
+    "source": "第45話_30_003.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "cave_cold",
+    "description": "洛姮背影、手部与洞中岩壁，保留原长发和手势。"
+  },
+  {
+    "id": "31_001a",
+    "source": "第45話_31_001.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "cave_cold",
+    "description": "第31页上段：洛姮原黑色靴子走在洞内灰褐碎石地上，冷月光反光；保留原脚形、视角、两处脚步拟声字及黑色留白，不补腿部之外人物。",
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第45话\\上色\\制作记录\\切分原稿\\31_001a.png"
+  },
+  {
+    "id": "31_001b",
+    "source": "第45話_31_001.jpg",
+    "characters": [
+      "l"
+    ],
+    "environment": "cave_cold",
+    "description": "第31页中段：右侧洛姮银白发红色原虹膜，左后方原黑色兜帽剪影完全保持纯黑，只染原渐变背景冷蓝青；不补剪影脸部、衣纹或道具，保持原木质栏板和对白。",
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第45话\\上色\\制作记录\\切分原稿\\31_001b.png"
+  },
+  {
+    "id": "31_001c",
+    "source": "第45話_31_001.jpg",
+    "characters": [
+      "e"
+    ],
+    "environment": "cave_cold",
+    "description": "第31页下段是鬼头武士，不是兜帽人。棕褐色贴头头罩、黑灰围面布和黑外衣、米灰内衬，原细长白色眼缝保持白色，原细小金属针脚银灰色。保持原头脸形、围布褶纹、画边两侧原白色碎片，不添加兜帽，不增加五官或红眼。",
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第45话\\上色\\制作记录\\切分原稿\\31_001c.png"
+  },
+  {
+    "id": "32_001",
+    "source": "第45話_32_001.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_night",
+    "description": "青向猴怪喊话，原小瞳孔与夸张嘴形不变。"
+  },
+  {
+    "id": "32_002",
+    "source": "第45話_32_002.jpg",
+    "characters": [
+      "q",
+      "m"
+    ],
+    "environment": "forest_night",
+    "description": "远景青在林地岩壁旁找到猴怪，夜间环境连续，人物远近与原小比例不变。"
+  },
+  {
+    "id": "32_003",
+    "source": "第45話_32_003.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_night",
+    "description": "青侧脸，银白长发红色原虹膜，原动作不改。"
+  },
+  {
+    "id": "33_001",
+    "source": "第45話_33_001.jpg",
+    "characters": [
+      "c",
+      "q"
+    ],
+    "environment": "forest_night",
+    "description": "春子手握住青手腕，均自然浅肤，保留接触和指形。"
+  },
+  {
+    "id": "33_002",
+    "source": "第45話_33_002.jpg",
+    "characters": [
+      "c",
+      "q",
+      "h"
+    ],
+    "environment": "forest_night",
+    "description": "春子在左、青在右，后方金发兔耳慧珍。U形眼属于春子，内侧白色；青原虹膜大小点红。"
+  },
+  {
+    "id": "34_001",
+    "source": "第45話_34_001.jpg",
+    "characters": [
+      "q"
+    ],
+    "environment": "forest_night",
+    "description": "青面部近景，银白发红色原虹膜，白眼白。"
+  },
+  {
+    "id": "35_001",
+    "source": "第45話_35_001.jpg",
+    "characters": [
+      "h",
+      "q"
+    ],
+    "environment": "forest_night",
+    "description": "慧珍在左，青在右前景，原夸张表情和小虹膜原样。"
+  },
+  {
+    "id": "35_002",
+    "source": "第45話_35_002.jpg",
+    "characters": [
+      "m"
+    ],
+    "environment": "forest_night",
+    "description": "猴怪面部夸张惊喜表情，只添加灰棕毛、灰褐脸耳颜色，不改变眼睛嘴形。"
+  }
+]

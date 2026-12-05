@@ -1,0 +1,8 @@
+{
+  "failure": "C盘0空间，23_001生成目录出现0字节文件，未取得有效图像路径；不计审查失败。",
+  "backup_files": 332,
+  "backup_manifest": "生成图片原始备份_20261129/备份校验清单.json",
+  "backup_sha256_verified": true,
+  "automated_cleanup": "自动审批因磁盘不足无法初始化，清理未执行。未绕过审批。",
+  "resolution": "用户明确回复已腾出空间，继续；复查C盘1.39GB空闲；23_001补存成功。"
+}

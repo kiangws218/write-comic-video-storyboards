@@ -1,0 +1,52 @@
+[
+  {
+    "id": "25_001a",
+    "parent": "25_001",
+    "x": 0,
+    "y1": 958,
+    "y2": 2138,
+    "width": 1080,
+    "height": 1180,
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第46话\\上色\\制作记录\\切分源图\\25_001a.png"
+  },
+  {
+    "id": "25_001b",
+    "parent": "25_001",
+    "x": 0,
+    "y1": 2138,
+    "y2": 3880,
+    "width": 1080,
+    "height": 1742,
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第46话\\上色\\制作记录\\切分源图\\25_001b.png"
+  },
+  {
+    "id": "25_001c",
+    "parent": "25_001",
+    "x": 0,
+    "y1": 3880,
+    "y2": 5487,
+    "width": 1080,
+    "height": 1607,
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第46话\\上色\\制作记录\\切分源图\\25_001c.png"
+  },
+  {
+    "id": "28_002a",
+    "parent": "28_002",
+    "x": 0,
+    "y1": 800,
+    "y2": 3773,
+    "width": 1080,
+    "height": 2973,
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第46话\\上色\\制作记录\\切分源图\\28_002a.png"
+  },
+  {
+    "id": "29_002a",
+    "parent": "29_002",
+    "x": 0,
+    "y1": 1000,
+    "y2": 3709,
+    "width": 1080,
+    "height": 2709,
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第46话\\上色\\制作记录\\切分源图\\29_002a.png"
+  }
+]

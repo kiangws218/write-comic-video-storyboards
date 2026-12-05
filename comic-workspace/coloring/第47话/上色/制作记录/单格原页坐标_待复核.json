@@ -1,0 +1,1564 @@
+[
+  {
+    "source": "01_001.jpg",
+    "aliases": [
+      "01_001.jpg",
+      "第47話_01_001.jpg"
+    ],
+    "sha256": "8d26e962b0056a7ff3c853133bb7549553434f0f9579f6b68870157346781c12",
+    "width": 1080,
+    "height": 808,
+    "status": "pending_environment_confirmation",
+    "page": "01.jpg",
+    "x": 0,
+    "y": 1545,
+    "match_rmse": 0.357,
+    "placement_status": "candidate",
+    "environment_proposal": "historical_battle_cloudy"
+  },
+  {
+    "source": "01_002.jpg",
+    "aliases": [
+      "01_002.jpg",
+      "第47話_01_002.jpg"
+    ],
+    "sha256": "6e4a489b4c9e54c3df5887e9b550e2b3b0d567ac4f53755d4af5c71418af87a1",
+    "width": 1080,
+    "height": 472,
+    "status": "pending_environment_confirmation",
+    "page": "01.jpg",
+    "x": 0,
+    "y": 2795,
+    "match_rmse": 0.388,
+    "placement_status": "candidate",
+    "environment_proposal": "historical_battle_cloudy"
+  },
+  {
+    "source": "02_001.jpg",
+    "aliases": [
+      "02_001.jpg",
+      "第47話_02_001.jpg"
+    ],
+    "sha256": "c0b7bfff785e0cd49070d044950ce151a250d7be8fa108350a5fe040de880196",
+    "width": 1080,
+    "height": 1293,
+    "status": "pending_environment_confirmation",
+    "page": "02.jpg",
+    "x": 0,
+    "y": 709,
+    "match_rmse": 0.352,
+    "placement_status": "candidate",
+    "environment_proposal": "classroom_daylight"
+  },
+  {
+    "source": "02_002.jpg",
+    "aliases": [
+      "02_002.jpg",
+      "第47話_02_002.jpg"
+    ],
+    "sha256": "cb46d08c8ad213057c48930fae6befbb9650b41b34f65e1d48e108ee0e7162a9",
+    "width": 1080,
+    "height": 1175,
+    "status": "pending_environment_confirmation",
+    "page": "02.jpg",
+    "x": 0,
+    "y": 2481,
+    "match_rmse": 0.219,
+    "placement_status": "candidate",
+    "environment_proposal": "classroom_daylight"
+  },
+  {
+    "source": "02_003.jpg",
+    "aliases": [
+      "02_003.jpg",
+      "第47話_02_003.jpg"
+    ],
+    "sha256": "e564c7ea962993ad2c8370c9e9d886af040f496c66af56f85d527a6bd096c644",
+    "width": 1080,
+    "height": 1038,
+    "status": "pending_environment_confirmation",
+    "page": "02.jpg",
+    "x": 0,
+    "y": 4077,
+    "match_rmse": 0.309,
+    "placement_status": "candidate",
+    "environment_proposal": "classroom_daylight"
+  },
+  {
+    "source": "03_001.jpg",
+    "aliases": [
+      "03_001.jpg",
+      "第47話_03_001.jpg"
+    ],
+    "sha256": "84b68204fae9b5f729c0e5af5cf01557c12cfd931a8f70b71713dac3d8332dd1",
+    "width": 1080,
+    "height": 642,
+    "status": "pending_environment_confirmation",
+    "page": "03.jpg",
+    "x": 0,
+    "y": 182,
+    "match_rmse": 0.265,
+    "placement_status": "candidate",
+    "environment_proposal": "classroom_daylight"
+  },
+  {
+    "source": "03_002.jpg",
+    "aliases": [
+      "03_002.jpg",
+      "第47話_03_002.jpg"
+    ],
+    "sha256": "421e2632e4876f380fd677631a28e220c1c00971b111d9be04ff266d17ed2768",
+    "width": 1080,
+    "height": 660,
+    "status": "pending_environment_confirmation",
+    "page": "03.jpg",
+    "x": 0,
+    "y": 1102,
+    "match_rmse": 0.366,
+    "placement_status": "candidate",
+    "environment_proposal": "classroom_daylight"
+  },
+  {
+    "source": "03_003.jpg",
+    "aliases": [
+      "03_003.jpg",
+      "第47話_03_003.jpg"
+    ],
+    "sha256": "cddc68e5a0dc022433393a7c4a857082ebc5b0b39769111d6a0dcf611a676181",
+    "width": 1080,
+    "height": 1750,
+    "status": "pending_environment_confirmation",
+    "page": "03.jpg",
+    "x": 0,
+    "y": 2305,
+    "match_rmse": 0.276,
+    "placement_status": "candidate",
+    "environment_proposal": "classroom_daylight"
+  },
+  {
+    "source": "04_001.jpg",
+    "aliases": [
+      "04_001.jpg",
+      "第47話_04_001.jpg"
+    ],
+    "sha256": "52931c26283d90fc528983d49e3a41d2f88ab58ac5ddb13aebbd10cd7d484336",
+    "width": 1080,
+    "height": 1330,
+    "status": "pending_environment_confirmation",
+    "page": "04.jpg",
+    "x": 0,
+    "y": 231,
+    "match_rmse": 0.311,
+    "placement_status": "candidate",
+    "environment_proposal": "classroom_daylight"
+  },
+  {
+    "source": "04_002.jpg",
+    "aliases": [
+      "04_002.jpg",
+      "第47話_04_002.jpg"
+    ],
+    "sha256": "8428479775a1c073f83b460bec2522e59a5774a5af626a61a8ea02ff22ea0962",
+    "width": 1080,
+    "height": 1013,
+    "status": "pending_environment_confirmation",
+    "page": "04.jpg",
+    "x": 0,
+    "y": 1867,
+    "match_rmse": 0.246,
+    "placement_status": "candidate",
+    "environment_proposal": "classroom_daylight"
+  },
+  {
+    "source": "04_003.jpg",
+    "aliases": [
+      "04_003.jpg",
+      "第47話_04_003.jpg"
+    ],
+    "sha256": "0afda33c09ec37c8be12a46ba25714f8b5545294c9f855167691bc65f1e20e5b",
+    "width": 1080,
+    "height": 937,
+    "status": "pending_environment_confirmation",
+    "page": "04.jpg",
+    "x": 0,
+    "y": 3103,
+    "match_rmse": 0.245,
+    "placement_status": "candidate",
+    "environment_proposal": "classroom_daylight"
+  },
+  {
+    "source": "05_001.jpg",
+    "aliases": [
+      "05_001.jpg",
+      "第47話_05_001.jpg"
+    ],
+    "sha256": "f10e4070ff84107342ccca15d24573cb1ce854176702e474c17cac156f1ebcc0",
+    "width": 1080,
+    "height": 1208,
+    "status": "pending_environment_confirmation",
+    "page": "05.jpg",
+    "x": 0,
+    "y": 304,
+    "match_rmse": 0.229,
+    "placement_status": "candidate",
+    "environment_proposal": "historical_battle_cloudy"
+  },
+  {
+    "source": "05_002.jpg",
+    "aliases": [
+      "05_002.jpg",
+      "第47話_05_002.jpg"
+    ],
+    "sha256": "dc6ab678175eadcd8cd8b39c67d00b739dab398b37bbc0bab92f7f57b75f859c",
+    "width": 1080,
+    "height": 510,
+    "status": "pending_environment_confirmation",
+    "page": "05.jpg",
+    "x": 0,
+    "y": 2393,
+    "match_rmse": 0.19,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "05_003.jpg",
+    "aliases": [
+      "05_003.jpg",
+      "第47話_05_003.jpg"
+    ],
+    "sha256": "f5f652ba2c2b3433f0e0a555f02814617a378ccc1a689818b1917c0bf895aabc",
+    "width": 1080,
+    "height": 1609,
+    "status": "pending_environment_confirmation",
+    "page": "05.jpg",
+    "x": 0,
+    "y": 3619,
+    "match_rmse": 0.276,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "06_001.jpg",
+    "aliases": [
+      "06_001.jpg",
+      "第47話_06_001.jpg"
+    ],
+    "sha256": "974655474358e6ddd91a1a2dc3a11b04caf8d4a83281f2f03020219e2a203bb7",
+    "width": 1080,
+    "height": 482,
+    "status": "pending_environment_confirmation",
+    "page": "06.jpg",
+    "x": 0,
+    "y": 507,
+    "match_rmse": 0.37,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "06_002.jpg",
+    "aliases": [
+      "06_002.jpg",
+      "第47話_06_002.jpg"
+    ],
+    "sha256": "609386cd6175a9daab5b0ee75b52a011952cfb8b37bf16a2e94e83a9530df01a",
+    "width": 1080,
+    "height": 2143,
+    "status": "pending_environment_confirmation",
+    "page": "06.jpg",
+    "x": 0,
+    "y": 1434,
+    "match_rmse": 0.283,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "06_003.jpg",
+    "aliases": [
+      "06_003.jpg",
+      "第47話_06_003.jpg"
+    ],
+    "sha256": "693717d37da20e27ff063a64a885f368414ac71a8de1bbd008405c3e40365959",
+    "width": 1080,
+    "height": 1198,
+    "status": "pending_environment_confirmation",
+    "page": "06.jpg",
+    "x": 0,
+    "y": 4197,
+    "match_rmse": 0.344,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "07_001.jpg",
+    "aliases": [
+      "07_001.jpg",
+      "第47話_07_001.jpg"
+    ],
+    "sha256": "75272145b8f275d0afde14cdc5bb11ae3c7340f24be6922f92839722641b877b",
+    "width": 1080,
+    "height": 1160,
+    "status": "pending_environment_confirmation",
+    "page": "07.jpg",
+    "x": 0,
+    "y": 303,
+    "match_rmse": 0.322,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "07_002.jpg",
+    "aliases": [
+      "07_002.jpg",
+      "第47話_07_002.jpg"
+    ],
+    "sha256": "ac68cd0a788cea57d5bc77d2031ce6f61bc51261c9fafd5720bae00bacde5d11",
+    "width": 1080,
+    "height": 816,
+    "status": "pending_environment_confirmation",
+    "page": "07.jpg",
+    "x": 0,
+    "y": 1775,
+    "match_rmse": 0.292,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "07_003.jpg",
+    "aliases": [
+      "07_003.jpg",
+      "第47話_07_003.jpg"
+    ],
+    "sha256": "f662b6673d5e84d34fada5e96011746f575b5977fc8289f15f8af18a68c05445",
+    "width": 1080,
+    "height": 786,
+    "status": "pending_environment_confirmation",
+    "page": "07.jpg",
+    "x": 0,
+    "y": 2871,
+    "match_rmse": 0.215,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "07_004.jpg",
+    "aliases": [
+      "07_004.jpg",
+      "第47話_07_004.jpg"
+    ],
+    "sha256": "16bd60e8340fdd5cf2f8d981cfae697c5d0fd9a63561b47d7073b0712a857f40",
+    "width": 1080,
+    "height": 1573,
+    "status": "pending_environment_confirmation",
+    "page": "07.jpg",
+    "x": 0,
+    "y": 3667,
+    "match_rmse": 0.314,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "08_001.jpg",
+    "aliases": [
+      "08_001.jpg",
+      "第47話_08_001.jpg"
+    ],
+    "sha256": "d53c587d0dce7f53685e307dd35ad0fc5a0f34b03f965b0e4be40dc3ae737f11",
+    "width": 1080,
+    "height": 1732,
+    "status": "pending_environment_confirmation",
+    "page": "08.jpg",
+    "x": 0,
+    "y": 346,
+    "match_rmse": 0.269,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "08_002.jpg",
+    "aliases": [
+      "08_002.jpg",
+      "第47話_08_002.jpg"
+    ],
+    "sha256": "3c600e126e1826c06cec0e80bc8e7a1c031b8283942ea81ab47caf9ed333ef6a",
+    "width": 1080,
+    "height": 720,
+    "status": "pending_environment_confirmation",
+    "page": "08.jpg",
+    "x": 0,
+    "y": 3192,
+    "match_rmse": 0.236,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "08_003.jpg",
+    "aliases": [
+      "08_003.jpg",
+      "第47話_08_003.jpg"
+    ],
+    "sha256": "51ac69a2217c2306b5aa7842756d8f5652226995566f2dc559d0d02921d3ed55",
+    "width": 1080,
+    "height": 467,
+    "status": "pending_environment_confirmation",
+    "page": "08.jpg",
+    "x": 0,
+    "y": 4638,
+    "match_rmse": 0.172,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "09_001.jpg",
+    "aliases": [
+      "09_001.jpg",
+      "第47話_09_001.jpg"
+    ],
+    "sha256": "0a54cb20cb1d60b162b7ae22554bef3827f219b574a58f380a84644fc224bb42",
+    "width": 1080,
+    "height": 2019,
+    "status": "pending_environment_confirmation",
+    "page": "09.jpg",
+    "x": 0,
+    "y": 273,
+    "match_rmse": 0.283,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "09_002.jpg",
+    "aliases": [
+      "09_002.jpg",
+      "第47話_09_002.jpg"
+    ],
+    "sha256": "8a8647f00777e7f360afa95e288976fa2fb54cfdca9016cf6c42a97590f6923e",
+    "width": 1080,
+    "height": 1041,
+    "status": "pending_environment_confirmation",
+    "page": "09.jpg",
+    "x": 0,
+    "y": 3373,
+    "match_rmse": 0.209,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "10_001.jpg",
+    "aliases": [
+      "10_001.jpg",
+      "第47話_10_001.jpg"
+    ],
+    "sha256": "cfc830ba918f038b443891bd26ffc67a740ae1b620cc266b0a79281cdc18a3b0",
+    "width": 1080,
+    "height": 545,
+    "status": "pending_environment_confirmation",
+    "page": "10.jpg",
+    "x": 0,
+    "y": 79,
+    "match_rmse": 0.328,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "10_002.jpg",
+    "aliases": [
+      "10_002.jpg",
+      "第47話_10_002.jpg"
+    ],
+    "sha256": "04e3a17d1991a0914f253d7a197420cfd46971a53ff8448d7ce29872b45ee1a7",
+    "width": 1080,
+    "height": 666,
+    "status": "pending_environment_confirmation",
+    "page": "10.jpg",
+    "x": 0,
+    "y": 974,
+    "match_rmse": 0.314,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "10_003.jpg",
+    "aliases": [
+      "10_003.jpg",
+      "第47話_10_003.jpg"
+    ],
+    "sha256": "6841fe4f6a8bd0f867a699880640b2e5a94d376de76c2b2b6037bed9084c03a5",
+    "width": 1080,
+    "height": 563,
+    "status": "pending_environment_confirmation",
+    "page": "10.jpg",
+    "x": 0,
+    "y": 2178,
+    "match_rmse": 0.372,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "10_004.jpg",
+    "aliases": [
+      "10_004.jpg",
+      "第47話_10_004.jpg"
+    ],
+    "sha256": "4b6c9eecea7d58e5edc9bd8da44decfae3c298c0ef2dc973a215e8c1a70734f9",
+    "width": 1080,
+    "height": 1115,
+    "status": "pending_environment_confirmation",
+    "page": "10.jpg",
+    "x": 0,
+    "y": 3257,
+    "match_rmse": 0.285,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "11_001.jpg",
+    "aliases": [
+      "11_001.jpg",
+      "第47話_11_001.jpg"
+    ],
+    "sha256": "15490d0c9ac4a73d0b411bd9aee8da35edef8c53eb4bff288318c665864aba25",
+    "width": 1080,
+    "height": 1277,
+    "status": "pending_environment_confirmation",
+    "page": "11.jpg",
+    "x": 0,
+    "y": 146,
+    "match_rmse": 0.286,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "11_002.jpg",
+    "aliases": [
+      "11_002.jpg",
+      "第47話_11_002.jpg"
+    ],
+    "sha256": "7389ca131ee55117eae31ee3c0268a7445c46de0b37f289da88f71d7b92d6c5b",
+    "width": 1080,
+    "height": 1020,
+    "status": "pending_environment_confirmation",
+    "page": "11.jpg",
+    "x": 0,
+    "y": 1865,
+    "match_rmse": 0.247,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "11_003.jpg",
+    "aliases": [
+      "11_003.jpg",
+      "第47話_11_003.jpg"
+    ],
+    "sha256": "c1878c2f16e57c113cfabc12a7ba1b1e7c1470ee04752b081ac5a6a120767597",
+    "width": 1080,
+    "height": 1370,
+    "status": "pending_environment_confirmation",
+    "page": "11.jpg",
+    "x": 0,
+    "y": 3128,
+    "match_rmse": 0.215,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "12_001.jpg",
+    "aliases": [
+      "12_001.jpg",
+      "第47話_12_001.jpg"
+    ],
+    "sha256": "9736f2b55cfe4998f26fd2b5c91ec67cb3b65c0baf5a76f1d5b5609d1bd08129",
+    "width": 1080,
+    "height": 579,
+    "status": "pending_environment_confirmation",
+    "page": "12.jpg",
+    "x": 0,
+    "y": 171,
+    "match_rmse": 0.35,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "12_002.jpg",
+    "aliases": [
+      "12_002.jpg",
+      "第47話_12_002.jpg"
+    ],
+    "sha256": "a82ff0ca209eac01eea1b3842538139f6765920c06e7d69288e38bde37d9a2fa",
+    "width": 1080,
+    "height": 506,
+    "status": "pending_environment_confirmation",
+    "page": "12.jpg",
+    "x": 0,
+    "y": 1165,
+    "match_rmse": 0.194,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "12_003.jpg",
+    "aliases": [
+      "12_003.jpg",
+      "第47話_12_003.jpg"
+    ],
+    "sha256": "050487907a3558aba2ebc8c98eb181211ab4a8f402eea3de9942094612a31ade",
+    "width": 1080,
+    "height": 1825,
+    "status": "pending_environment_confirmation",
+    "page": "12.jpg",
+    "x": 0,
+    "y": 1755,
+    "match_rmse": 0.294,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "12_004.jpg",
+    "aliases": [
+      "12_004.jpg",
+      "第47話_12_004.jpg"
+    ],
+    "sha256": "644bc9361179c8796c1d84247978c2e77b60f6a15904a3874f6001734fd2f6c9",
+    "width": 1080,
+    "height": 473,
+    "status": "pending_environment_confirmation",
+    "page": "12.jpg",
+    "x": 0,
+    "y": 4112,
+    "match_rmse": 0.35,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "12_005.jpg",
+    "aliases": [
+      "12_005.jpg",
+      "第47話_12_005.jpg"
+    ],
+    "sha256": "3038d5cf1764b470bd6a75dfa4d20467c38dbc6adca7f803a1bbbc1dfd0436d1",
+    "width": 1080,
+    "height": 950,
+    "status": "pending_environment_confirmation",
+    "page": "12.jpg",
+    "x": 0,
+    "y": 4816,
+    "match_rmse": 0.242,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "13_001.jpg",
+    "aliases": [
+      "13_001.jpg",
+      "第47話_13_001.jpg"
+    ],
+    "sha256": "5591abcda4761176723adfc7b0f96b36726fe749c6d8028d0a1afa411f8ed71a",
+    "width": 1080,
+    "height": 1122,
+    "status": "pending_environment_confirmation",
+    "page": "13.jpg",
+    "x": 0,
+    "y": 135,
+    "match_rmse": 0.307,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "13_002.jpg",
+    "aliases": [
+      "13_002.jpg",
+      "第47話_13_002.jpg"
+    ],
+    "sha256": "5423d2e0e85c555f8235acfecf4f9ed1cbbcc82ff14641090cccf905d6dde08e",
+    "width": 1080,
+    "height": 468,
+    "status": "pending_environment_confirmation",
+    "page": "13.jpg",
+    "x": 0,
+    "y": 2121,
+    "match_rmse": 0.309,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "13_003.jpg",
+    "aliases": [
+      "13_003.jpg",
+      "第47話_13_003.jpg"
+    ],
+    "sha256": "cc02e505be128d6001f701084314bc0faf17fe48bbcb910ed0b630a1e203e60e",
+    "width": 1080,
+    "height": 737,
+    "status": "pending_environment_confirmation",
+    "page": "13.jpg",
+    "x": 0,
+    "y": 2633,
+    "match_rmse": 0.295,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "13_004.jpg",
+    "aliases": [
+      "13_004.jpg",
+      "第47話_13_004.jpg"
+    ],
+    "sha256": "b1d30438b3bc55f665ca8be55b8403f4354d8ff37aca504d168e093719785468",
+    "width": 1080,
+    "height": 954,
+    "status": "pending_environment_confirmation",
+    "page": "13.jpg",
+    "x": 0,
+    "y": 3822,
+    "match_rmse": 0.286,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "13_005.jpg",
+    "aliases": [
+      "13_005.jpg",
+      "第47話_13_005.jpg"
+    ],
+    "sha256": "58780848bd29e186cfeaf30db0c938dcf243e53be363a2f2929b2f86d4970db9",
+    "width": 1080,
+    "height": 807,
+    "status": "pending_environment_confirmation",
+    "page": "13.jpg",
+    "x": 0,
+    "y": 4946,
+    "match_rmse": 0.24,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "14_001.jpg",
+    "aliases": [
+      "14_001.jpg",
+      "第47話_14_001.jpg"
+    ],
+    "sha256": "e9bb67ad18ad6634c4b3023c04e92eef938dbef50a032bba540740e7932b47e2",
+    "width": 1080,
+    "height": 1348,
+    "status": "pending_environment_confirmation",
+    "page": "14.jpg",
+    "x": 0,
+    "y": 89,
+    "match_rmse": 0.261,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "14_002.jpg",
+    "aliases": [
+      "14_002.jpg",
+      "第47話_14_002.jpg"
+    ],
+    "sha256": "1aee7bbb940a32c7e4b1326b73eaa98fd0281bb80bdaca96d6f8ceb85c47b800",
+    "width": 1080,
+    "height": 1114,
+    "status": "pending_environment_confirmation",
+    "page": "14.jpg",
+    "x": 0,
+    "y": 2880,
+    "match_rmse": 0.211,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "14_003.jpg",
+    "aliases": [
+      "14_003.jpg",
+      "第47話_14_003.jpg"
+    ],
+    "sha256": "ccae2e6faedea3606f002fe023d49f7bb15a0d2fddb016210e5f2c588745bdb8",
+    "width": 1080,
+    "height": 760,
+    "status": "pending_environment_confirmation",
+    "page": "14.jpg",
+    "x": 0,
+    "y": 4230,
+    "match_rmse": 0.343,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "15_001.jpg",
+    "aliases": [
+      "15_001.jpg",
+      "第47話_15_001.jpg"
+    ],
+    "sha256": "d732cc9f35a697fcaeac707c28eba077f842e885c3cbeae1c0998e90e277a958",
+    "width": 1080,
+    "height": 1267,
+    "status": "pending_environment_confirmation",
+    "page": "15.jpg",
+    "x": 0,
+    "y": 116,
+    "match_rmse": 0.3,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "15_002.jpg",
+    "aliases": [
+      "15_002.jpg",
+      "第47話_15_002.jpg"
+    ],
+    "sha256": "744ae70ee64ed396f4d47a526598a12e2ba4020bd4f663f6a2f2710ef74e2e72",
+    "width": 1080,
+    "height": 1090,
+    "status": "pending_environment_confirmation",
+    "page": "15.jpg",
+    "x": 0,
+    "y": 1752,
+    "match_rmse": 0.253,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "15_003.jpg",
+    "aliases": [
+      "15_003.jpg",
+      "第47話_15_003.jpg"
+    ],
+    "sha256": "7362931d81268bffad425f6d46e7cb641b6ed0dd8c16fb4b3410d769f0f085d2",
+    "width": 1080,
+    "height": 875,
+    "status": "pending_environment_confirmation",
+    "page": "15.jpg",
+    "x": 0,
+    "y": 3592,
+    "match_rmse": 0.267,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "16_001.jpg",
+    "aliases": [
+      "16_001.jpg",
+      "第47話_16_001.jpg"
+    ],
+    "sha256": "cd52416206cbe6ee08523b4dc371d5110b0090fe81f8d8b10731e64f63541b8c",
+    "width": 1080,
+    "height": 877,
+    "status": "pending_environment_confirmation",
+    "page": "16.jpg",
+    "x": 0,
+    "y": 101,
+    "match_rmse": 0.238,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "16_002.jpg",
+    "aliases": [
+      "16_002.jpg",
+      "第47話_16_002.jpg"
+    ],
+    "sha256": "d085f841840f47a4e3b9c76d28f40c97eae00ac65a497a88e258362359564bfa",
+    "width": 1080,
+    "height": 404,
+    "status": "pending_environment_confirmation",
+    "page": "16.jpg",
+    "x": 0,
+    "y": 1092,
+    "match_rmse": 0.135,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "16_003.jpg",
+    "aliases": [
+      "16_003.jpg",
+      "第47話_16_003.jpg"
+    ],
+    "sha256": "75be42cbe87eba852f718f1f35ac0a5217ab026d8c34156903043dab82f0bf09",
+    "width": 1080,
+    "height": 401,
+    "status": "pending_environment_confirmation",
+    "page": "16.jpg",
+    "x": 0,
+    "y": 2043,
+    "match_rmse": 0.358,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "16_004.jpg",
+    "aliases": [
+      "16_004.jpg",
+      "第47話_16_004.jpg"
+    ],
+    "sha256": "a4cd0bbaa2840972694a82bc7f359c50b26c6bf10b2f55cb763b4e3f29ab804a",
+    "width": 1080,
+    "height": 1028,
+    "status": "pending_environment_confirmation",
+    "page": "16.jpg",
+    "x": 0,
+    "y": 2844,
+    "match_rmse": 0.208,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "17_001.jpg",
+    "aliases": [
+      "17_001.jpg",
+      "第47話_17_001.jpg"
+    ],
+    "sha256": "071b2dd9636e5957187a7316484b9dd69874f963f815c2c073015f463a855332",
+    "width": 1080,
+    "height": 779,
+    "status": "pending_environment_confirmation",
+    "page": "17.jpg",
+    "x": 0,
+    "y": 367,
+    "match_rmse": 0.21,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "17_002.jpg",
+    "aliases": [
+      "17_002.jpg",
+      "第47話_17_002.jpg"
+    ],
+    "sha256": "99b14466f9e968b39ba845f0327d0453778d1a448c2d7f54f297f86a981c08cd",
+    "width": 1080,
+    "height": 1532,
+    "status": "pending_environment_confirmation",
+    "page": "17.jpg",
+    "x": 0,
+    "y": 2346,
+    "match_rmse": 0.278,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "17_003.jpg",
+    "aliases": [
+      "17_003.jpg",
+      "第47話_17_003.jpg"
+    ],
+    "sha256": "47787f4a7108a51692f99678c3c97902343ea1b34638362cdc5ac056933eefb7",
+    "width": 1080,
+    "height": 1038,
+    "status": "pending_environment_confirmation",
+    "page": "17.jpg",
+    "x": 0,
+    "y": 4613,
+    "match_rmse": 0.261,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "18_001.jpg",
+    "aliases": [
+      "18_001.jpg",
+      "第47話_18_001.jpg"
+    ],
+    "sha256": "70c9ca622fd51f258115bea74b0399f28bf8f57df56b8e47efd432e40d3e22ef",
+    "width": 1080,
+    "height": 1025,
+    "status": "pending_environment_confirmation",
+    "page": "18.jpg",
+    "x": 0,
+    "y": 2279,
+    "match_rmse": 0.31,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "18_002.jpg",
+    "aliases": [
+      "18_002.jpg",
+      "第47話_18_002.jpg"
+    ],
+    "sha256": "ae1633af373d031a9ff8c109d1ae8d502ad29d4b8b2027b3f264ccf692cc88ad",
+    "width": 1080,
+    "height": 1040,
+    "status": "pending_environment_confirmation",
+    "page": "18.jpg",
+    "x": 0,
+    "y": 3576,
+    "match_rmse": 0.286,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "18_003.jpg",
+    "aliases": [
+      "18_003.jpg",
+      "第47話_18_003.jpg"
+    ],
+    "sha256": "b21652af23e45b262e0c97809b949c9103364ea423bef3319c8c4d44c0f7c4c7",
+    "width": 1080,
+    "height": 579,
+    "status": "pending_environment_confirmation",
+    "page": "18.jpg",
+    "x": 0,
+    "y": 5013,
+    "match_rmse": 0.225,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "19_001.jpg",
+    "aliases": [
+      "19_001.jpg",
+      "第47話_19_001.jpg"
+    ],
+    "sha256": "672870f67769bf3d3fe711dd1daa46b9e8b7d47073d5983b00928c79603fb923",
+    "width": 1080,
+    "height": 528,
+    "status": "pending_environment_confirmation",
+    "page": "19.jpg",
+    "x": 0,
+    "y": 110,
+    "match_rmse": 0.22,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "19_002.jpg",
+    "aliases": [
+      "19_002.jpg",
+      "第47話_19_002.jpg"
+    ],
+    "sha256": "01f262877f25455495865ed2e79ed92488942c213e836f54617edc9382b2a8de",
+    "width": 1080,
+    "height": 634,
+    "status": "pending_environment_confirmation",
+    "page": "19.jpg",
+    "x": 0,
+    "y": 704,
+    "match_rmse": 0.223,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "19_003.jpg",
+    "aliases": [
+      "19_003.jpg",
+      "第47話_19_003.jpg"
+    ],
+    "sha256": "bd525a19a74de3cfa56da0b0e3f3d95c97ac7b7039a62377817eddf90a436445",
+    "width": 1080,
+    "height": 639,
+    "status": "pending_environment_confirmation",
+    "page": "19.jpg",
+    "x": 0,
+    "y": 2040,
+    "match_rmse": 0.304,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "19_004.jpg",
+    "aliases": [
+      "19_004.jpg",
+      "第47話_19_004.jpg"
+    ],
+    "sha256": "43519005387364d6e75d13fd92ba3bd47b8542b2b08caf8d5edafbd2ecd2acb9",
+    "width": 1080,
+    "height": 1097,
+    "status": "pending_environment_confirmation",
+    "page": "19.jpg",
+    "x": 0,
+    "y": 2942,
+    "match_rmse": 0.303,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "20_001.jpg",
+    "aliases": [
+      "20_001.jpg",
+      "第47話_20_001.jpg"
+    ],
+    "sha256": "10ff1f0026c3724228c6927178bc8af5261b4fbc64f9fecd28a2b2c8a7c7efd8",
+    "width": 1080,
+    "height": 1460,
+    "status": "pending_environment_confirmation",
+    "page": "20.jpg",
+    "x": 0,
+    "y": 182,
+    "match_rmse": 0.242,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "20_002.jpg",
+    "aliases": [
+      "20_002.jpg",
+      "第47話_20_002.jpg"
+    ],
+    "sha256": "94b795cdaa6dfd888c7399a9f94c701ea1bbef2832ddee64c01c053caf548b25",
+    "width": 1080,
+    "height": 559,
+    "status": "pending_environment_confirmation",
+    "page": "20.jpg",
+    "x": 0,
+    "y": 2465,
+    "match_rmse": 0.385,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "20_003.jpg",
+    "aliases": [
+      "20_003.jpg",
+      "第47話_20_003.jpg"
+    ],
+    "sha256": "59dc00185d644f7dd71f163f53649762faa1fda8269590fdc630fbd021b3a8f9",
+    "width": 1080,
+    "height": 1036,
+    "status": "pending_environment_confirmation",
+    "page": "20.jpg",
+    "x": 0,
+    "y": 3474,
+    "match_rmse": 0.275,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "21_001.jpg",
+    "aliases": [
+      "21_001.jpg",
+      "第47話_21_001.jpg"
+    ],
+    "sha256": "4c62a58211c16ede9d10409e3d5188dddbd7d241b8434693c6d27b038ef390a0",
+    "width": 1080,
+    "height": 856,
+    "status": "pending_environment_confirmation",
+    "page": "21.jpg",
+    "x": 0,
+    "y": 138,
+    "match_rmse": 0.195,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "21_002.jpg",
+    "aliases": [
+      "21_002.jpg",
+      "第47話_21_002.jpg"
+    ],
+    "sha256": "deea8264d8b285fabfb752a7840b10c44e0098f22ca5a8e3a4aeee3a0a0208fa",
+    "width": 1080,
+    "height": 788,
+    "status": "pending_environment_confirmation",
+    "page": "21.jpg",
+    "x": 0,
+    "y": 1132,
+    "match_rmse": 0.21,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "21_003.jpg",
+    "aliases": [
+      "21_003.jpg",
+      "第47話_21_003.jpg"
+    ],
+    "sha256": "43f99b5d9043b6c77d401192a1e44932fa9cfdfaa3b8dc7aeca62f136df4f4e0",
+    "width": 1080,
+    "height": 1222,
+    "status": "pending_environment_confirmation",
+    "page": "21.jpg",
+    "x": 0,
+    "y": 2316,
+    "match_rmse": 0.287,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "21_004.jpg",
+    "aliases": [
+      "21_004.jpg",
+      "第47話_21_004.jpg"
+    ],
+    "sha256": "f86cb70512b1706f0c1a4c4cfdc5acfd3dd088ca38ffc932b071cdde977a7c32",
+    "width": 1080,
+    "height": 921,
+    "status": "pending_environment_confirmation",
+    "page": "21.jpg",
+    "x": 0,
+    "y": 4166,
+    "match_rmse": 0.204,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "22_001.jpg",
+    "aliases": [
+      "22_001.jpg",
+      "第47話_22_001.jpg"
+    ],
+    "sha256": "4202f1d79891cf0e131c3660c0107ade49aa416ba39f51044df8f0d07271ebb7",
+    "width": 1080,
+    "height": 712,
+    "status": "pending_environment_confirmation",
+    "page": "22.jpg",
+    "x": 0,
+    "y": 120,
+    "match_rmse": 0.257,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "22_002.jpg",
+    "aliases": [
+      "22_002.jpg",
+      "第47話_22_002.jpg"
+    ],
+    "sha256": "28a92c7f11d516c9774c50f4ef160087b25dfbcef4c8a843d4d2c2f10c2a060b",
+    "width": 1080,
+    "height": 1401,
+    "status": "pending_environment_confirmation",
+    "page": "22.jpg",
+    "x": 0,
+    "y": 1165,
+    "match_rmse": 0.235,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "22_003.jpg",
+    "aliases": [
+      "22_003.jpg",
+      "第47話_22_003.jpg"
+    ],
+    "sha256": "719af8a52be38d47e4e85d15a71414ef48ccc5769765f2eca7d6013e1d037935",
+    "width": 1080,
+    "height": 742,
+    "status": "pending_environment_confirmation",
+    "page": "22.jpg",
+    "x": 0,
+    "y": 3122,
+    "match_rmse": 0.26,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "23_001.jpg",
+    "aliases": [
+      "23_001.jpg",
+      "第47話_23_001.jpg"
+    ],
+    "sha256": "6e6d328b6b9b9f6f8cba0f399ce4fa4a54fe56e9e192048daab7d43216a991b8",
+    "width": 1080,
+    "height": 762,
+    "status": "pending_environment_confirmation",
+    "page": "23.jpg",
+    "x": 0,
+    "y": 374,
+    "match_rmse": 0.226,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "23_002.jpg",
+    "aliases": [
+      "23_002.jpg",
+      "第47話_23_002.jpg"
+    ],
+    "sha256": "097b5284cc81619ce4edf93edef97a59de1ef0c1d74abd9d0e24df4be8e64729",
+    "width": 1080,
+    "height": 1406,
+    "status": "pending_environment_confirmation",
+    "page": "23.jpg",
+    "x": 0,
+    "y": 1331,
+    "match_rmse": 0.303,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "23_003.jpg",
+    "aliases": [
+      "23_003.jpg",
+      "第47話_23_003.jpg"
+    ],
+    "sha256": "3d92def7cd64ccedfed5adb1dcc673b99ec5927a5839d55a5cb8d925be949c82",
+    "width": 1080,
+    "height": 1198,
+    "status": "pending_environment_confirmation",
+    "page": "23.jpg",
+    "x": 0,
+    "y": 2872,
+    "match_rmse": 0.215,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "24_001.jpg",
+    "aliases": [
+      "24_001.jpg",
+      "第47話_24_001.jpg"
+    ],
+    "sha256": "285304913d962f07d1131d59b311550712ee3f73da36f1c9aad166b71bbce628",
+    "width": 1080,
+    "height": 802,
+    "status": "pending_environment_confirmation",
+    "page": "24.jpg",
+    "x": 0,
+    "y": 168,
+    "match_rmse": 0.244,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "24_002.jpg",
+    "aliases": [
+      "24_002.jpg",
+      "第47話_24_002.jpg"
+    ],
+    "sha256": "e7fec6bfcbf377272cc2dc94ba4ea936c50ba102191bb2274c6e9ccb424e2033",
+    "width": 1080,
+    "height": 869,
+    "status": "pending_environment_confirmation",
+    "page": "24.jpg",
+    "x": 0,
+    "y": 1317,
+    "match_rmse": 0.275,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "24_003.jpg",
+    "aliases": [
+      "24_003.jpg",
+      "第47話_24_003.jpg"
+    ],
+    "sha256": "30f64a3898cd40d9c74dae8bdfc7cb506e910a9e8995b9e5832b08f7f338d63a",
+    "width": 1080,
+    "height": 1169,
+    "status": "pending_environment_confirmation",
+    "page": "24.jpg",
+    "x": 0,
+    "y": 2380,
+    "match_rmse": 0.18,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "24_004.jpg",
+    "aliases": [
+      "24_004.jpg",
+      "第47話_24_004.jpg"
+    ],
+    "sha256": "b3b00d1b4007dc2670ec15c38e354d8a636f6890352a61e64de0b3983c400178",
+    "width": 1080,
+    "height": 703,
+    "status": "pending_environment_confirmation",
+    "page": "24.jpg",
+    "x": 0,
+    "y": 3866,
+    "match_rmse": 0.313,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "25_001.jpg",
+    "aliases": [
+      "25_001.jpg",
+      "第47話_25_001.jpg"
+    ],
+    "sha256": "03a98b616bcb92142f989d3be29c11f6f7a444d85e7eb1296b46fa1c973e1e1c",
+    "width": 1080,
+    "height": 895,
+    "status": "pending_environment_confirmation",
+    "page": "25.jpg",
+    "x": 0,
+    "y": 1033,
+    "match_rmse": 0.34,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "25_002.jpg",
+    "aliases": [
+      "25_002.jpg",
+      "第47話_25_002.jpg"
+    ],
+    "sha256": "d4177637c0c4daac79a5e306449cd2cf47609c5236127f76bd4801c78895f784",
+    "width": 1080,
+    "height": 559,
+    "status": "pending_environment_confirmation",
+    "page": "25.jpg",
+    "x": 0,
+    "y": 2176,
+    "match_rmse": 0.277,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "26_001.jpg",
+    "aliases": [
+      "26_001.jpg",
+      "第47話_26_001.jpg"
+    ],
+    "sha256": "eb7dc4d15b66441f9e75d07d7d47d71a82c347d243585d8e95cfdcfc36f741c1",
+    "width": 1080,
+    "height": 4601,
+    "status": "pending_environment_confirmation",
+    "page": "26.jpg",
+    "x": 0,
+    "y": 0,
+    "match_rmse": 0.177,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "27_001.jpg",
+    "aliases": [
+      "27_001.jpg",
+      "第47話_27_001.jpg"
+    ],
+    "sha256": "89e7eab8a7b02e65a1891816623dfc8b935a14d8dbfa11aba839cbe9714f1818",
+    "width": 1080,
+    "height": 1747,
+    "status": "pending_environment_confirmation",
+    "page": "27.jpg",
+    "x": 0,
+    "y": 97,
+    "match_rmse": 0.348,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "27_002.jpg",
+    "aliases": [
+      "27_002.jpg",
+      "第47話_27_002.jpg"
+    ],
+    "sha256": "68ac873b46a8de4e9ee320362c0005b121b348d007e69209e051d1b76bf07dc7",
+    "width": 1080,
+    "height": 1030,
+    "status": "pending_environment_confirmation",
+    "page": "27.jpg",
+    "x": 0,
+    "y": 2172,
+    "match_rmse": 0.28,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "27_003.jpg",
+    "aliases": [
+      "27_003.jpg",
+      "第47話_27_003.jpg"
+    ],
+    "sha256": "be9bf344437747676e9700f9bd2e2e89c978a58dbf7cec61149c2147691e8031",
+    "width": 1080,
+    "height": 1432,
+    "status": "pending_environment_confirmation",
+    "page": "27.jpg",
+    "x": 0,
+    "y": 3443,
+    "match_rmse": 0.219,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "28_001.jpg",
+    "aliases": [
+      "28_001.jpg",
+      "第47話_28_001.jpg"
+    ],
+    "sha256": "218320a3fcb085eea346d65b91384ae44566c487aa86b22372fcc9036cb6a9d7",
+    "width": 1080,
+    "height": 630,
+    "status": "pending_environment_confirmation",
+    "page": "28.jpg",
+    "x": 0,
+    "y": 394,
+    "match_rmse": 0.292,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "28_002.jpg",
+    "aliases": [
+      "28_002.jpg",
+      "第47話_28_002.jpg"
+    ],
+    "sha256": "215c2df57197b5639bec904cd3d61003bd262d941d5131269ec85bd30332c356",
+    "width": 1080,
+    "height": 1637,
+    "status": "pending_environment_confirmation",
+    "page": "28.jpg",
+    "x": 0,
+    "y": 1193,
+    "match_rmse": 0.304,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "28_003.jpg",
+    "aliases": [
+      "28_003.jpg",
+      "第47話_28_003.jpg"
+    ],
+    "sha256": "ea7f065057cef710030134942d4bf50dd1701234717fd5244717a897ac2b4d67",
+    "width": 1080,
+    "height": 1011,
+    "status": "pending_environment_confirmation",
+    "page": "28.jpg",
+    "x": 0,
+    "y": 3526,
+    "match_rmse": 0.209,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "29_001.jpg",
+    "aliases": [
+      "29_001.jpg",
+      "第47話_29_001.jpg"
+    ],
+    "sha256": "623d1d2eb1cc0d7a3bf2dd9714facea3ad28dfff39fbca8312de8d3156e2831f",
+    "width": 1080,
+    "height": 3048,
+    "status": "pending_environment_confirmation",
+    "page": "29.jpg",
+    "x": 0,
+    "y": 174,
+    "match_rmse": 0.318,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "第47話_23_004.jpg",
+    "aliases": [
+      "第47話_23_004.jpg"
+    ],
+    "sha256": "b1e1084ebe4d56086187e1734072c31abaa7912300caa1a1473c54b4bd286942",
+    "width": 1080,
+    "height": 356,
+    "status": "pending_environment_confirmation",
+    "page": "23.jpg",
+    "x": 0,
+    "y": 4432,
+    "match_rmse": 0.269,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  },
+  {
+    "source": "第47話_25_003.jpg",
+    "aliases": [
+      "第47話_25_003.jpg"
+    ],
+    "sha256": "7c787dbc52ef54b88ea8ffb9584a983d197814f5449e0eb7bfc50ad65ee43eb8",
+    "width": 1080,
+    "height": 371,
+    "status": "pending_environment_confirmation",
+    "page": "25.jpg",
+    "x": 0,
+    "y": 3757,
+    "match_rmse": 0.125,
+    "placement_status": "candidate",
+    "environment_proposal": "present_day_cloudy"
+  }
+]

@@ -1,0 +1,4 @@
+Use case: precise-object-edit. 编辑目标为图1原尺寸漫画。其余图片仅提供指定角色身份与配色，不使用参考展示姿势、不添加参考服装到原图没有的部位。只上色；严格保留原线稿、眼型、表情、姿势、接触方式、人物位置比例、手指、构图、画面长宽比、分格、原全部文字、所有白色气泡、白色页边与原黑色转场。无新增边框、无扩画、无裁剪、无改写对白、无新人物物件。专业日漫/韩漫平涂赛璐璐着色，轮廓清晰，细腻柔和阴影；底色自然，皮肤不过紫。已有景物只按场景着色；抽象灰底可用克制的蓝紫/青色/淡粉情绪渐变，保留白色气泡。输出完整PNG，尽可能保持原尺寸。 IMPORTANT: This is colorization of locked original line art, not a redraw. Apply a color layer to the exact existing drawing. Preserve every original contour and backdrop structure. Do not add windows, buildings, trees, clothing details or new textures that are absent from the source. Original simple empty backgrounds may receive only a flat color or gentle gradient, without newly invented scenery.
+本格：春子从青背后用手捂住青的嘴，左前青银白长发红眼蓝制服，右后春子棕发半垂眼黑衣；手部、嘴部接触和原夸张眼神完全保留，不改变动作力度。
+角色：春子：棕色长直发、深色小虹膜与原半垂眼；保持原半垂眼型和低情绪表情，绝不改成圆亮大眼；现实为深炭黑宽松连帽长衣、肤色自然。 青：银白长发、红色虹膜黑瞳白眼白、尖耳，蓝色上衣、白色领结/领带与白裙；保留当格实际衣装。
+环境：用户已确认：湖区及后续为幽暗阴天，低亮度蓝青/深蓝紫厚云，暗墨绿远林，深蓝绿湖水与冷雾。保持阴天仍有漫射天光，不改成夜晚；人物肤色自然、红眼清晰，勿整张染成蓝紫。

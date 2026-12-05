@@ -1,0 +1,4 @@
+Use case: precise-object-edit. 编辑目标为图1原尺寸漫画。其余图片仅提供指定角色身份与配色，不使用参考展示姿势、不添加参考服装到原图没有的部位。只上色；严格保留原线稿、眼型、表情、姿势、接触方式、人物位置比例、手指、构图、画面长宽比、分格、原全部文字、所有白色气泡、白色页边与原黑色转场。无新增边框、无扩画、无裁剪、无改写对白、无新人物物件。专业日漫/韩漫平涂赛璐璐着色，轮廓清晰，细腻柔和阴影；底色自然，皮肤不过紫。已有景物只按场景着色；抽象灰底可用克制的蓝紫/青色/淡粉情绪渐变，保留白色气泡。输出完整PNG，尽可能保持原尺寸。 IMPORTANT: This is colorization of locked original line art, not a redraw. Apply a color layer to the exact existing drawing. Preserve every original contour and backdrop structure. Do not add windows, buildings, trees, clothing details or new textures that are absent from the source. Original simple empty backgrounds may receive only a flat color or gentle gradient, without newly invented scenery.
+本格：局部配色纠错：图1左前景尖耳、白领结、半垂眼人物实际是青，模仿春子的眼神，不是春子！仅把这个左前景人物的棕色头发改为银白，深色上衣改为蓝色，领结改为白色，小虹膜改为红色黑瞳白眼白；精确保留图1原有半垂眼型、嘴形、耳形、姿势、发型与全部线稿，不改成参考图的大眼笑脸。右后慧珍金发白兔耳红眼棕外套保持不变。全部文字、背景、构图保持图1不变。
+角色：青：银白长发、红色虹膜黑瞳白眼白、尖耳，蓝色上衣、白色领结/领带与白裙；保留当格实际衣装。 慧珍：金色长发、白兔耳浅粉内耳、红色虹膜黑瞳白眼白，粉内搭、棕色浅毛领外套。
+环境：维持当前背景与气氛，仅修复左前景人物配色身份。

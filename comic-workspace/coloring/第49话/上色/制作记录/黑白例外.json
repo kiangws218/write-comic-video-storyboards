@@ -1,0 +1,35 @@
+[
+  {
+    "id": "07_002",
+    "source": "第49話_07_002.jpg",
+    "kind": "content_restriction_not_submitted",
+    "reason": "露出性器官的画面，依既定方案保留原黑白，未提交Image工具，不改画遮挡。"
+  },
+  {
+    "id": "06_004",
+    "source": "第49話_06_004.jpg",
+    "kind": "tool_blocked",
+    "reason": "内置Image实际拦截，所属原格保留原黑白，未重复提交。",
+    "tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 4dbf1206-f52e-4a35-b270-3cf8dd463f48. safety_violations=[sexual].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"sexual\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "blocked_jobs": [
+      "06_004"
+    ]
+  },
+  {
+    "id": "09_002",
+    "source": "第49話_09_002.jpg",
+    "kind": "tool_blocked",
+    "reason": "内置Image实际拦截，所属原格保留原黑白，未重复提交。",
+    "tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 3a6b1865-9eca-4036-b51c-5c178195c4d0. safety_violations=[violence].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"violence\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "blocked_jobs": [
+      "09_002"
+    ]
+  },
+  {
+    "id": "15_002",
+    "source": "第49話_15_002.jpg",
+    "kind": "tool_blocked",
+    "reason": "原彩稿把青咬指特写误画为肢体；按正确咬指内容修订时Image实际拦截，移除错误彩稿并恢复原黑白，未重复提交。",
+    "tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 2acf8680-c175-44f0-883d-82062b18cc4f.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+  }
+]

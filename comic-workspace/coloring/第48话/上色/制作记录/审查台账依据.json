@@ -1,0 +1,49 @@
+{
+  "updated_date": "2026-12-05",
+  "chapter": {
+    "chapter": 48,
+    "completed_date": "2026-11-17",
+    "review_related_uncolored_total": 1,
+    "tool_blocked_count": 1,
+    "content_restriction_not_submitted_count": 0,
+    "items": [
+      {
+        "chapter": 48,
+        "panel_id": "25_001",
+        "canonical_id": "第48話_25_001",
+        "source_file": "25_001.jpg",
+        "delivery_file": "第48話_25_001.png",
+        "page": 25,
+        "processing_job_id": "25_001",
+        "classification": "tool_blocked",
+        "submitted_to_image_tool": true,
+        "reason": "内置Image工具拦截，未生成彩稿；没有重复提交或改画遮挡",
+        "tool_stage": null,
+        "tool_category": null,
+        "tool_label": null,
+        "tool_request_id": null,
+        "tool_error": null,
+        "status": "retained_original_monochrome",
+        "scope_note": "整格保留原黑白。"
+      }
+    ],
+    "non_review_user_skipped_panels": [
+      "第48話_06_003.png",
+      "第48話_06_004.png",
+      "第48話_07_001.png",
+      "第48話_07_002.png",
+      "第48話_07_003.png",
+      "第48話_07_004.png"
+    ],
+    "source_record_paths": [
+      "第48话/上色/制作记录/校验结果.json",
+      "第48话/上色/制作记录/黑白例外.json",
+      "第48话/上色/制作记录/正式单格映射.json"
+    ],
+    "source_record_sha256": {
+      "校验结果.json": "ea5de36eff3766ad28e52564c2fab0482931aa8073b35dfe4e7adc81fc2f883f",
+      "黑白例外.json": "d08f09f266aba6969d22dfb91644c485b3e9fb4ef6b63153ddb71a32669518b9",
+      "正式单格映射.json": "b5219333866001262735e7b510ed7f2e63b5129f039201d6ba1b6b99c6d252d7"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-05",
+  "user_correction": "宥真应为蓝色鱼身",
+  "reference": "comic-workspace/character-references/turnarounds/宥珍.png",
+  "palette": "浅冰蓝银蓝鱼身、银白高光、冷灰蓝阴影、浅银蓝鱼鳍；露腿肤色、靴子黑色；鱼眼保留原黑白负形。",
+  "forbidden": "粉色鱼身或深红鱼鳍",
+  "chapter49_wrong_palette_must_not_be_reused": true
+}

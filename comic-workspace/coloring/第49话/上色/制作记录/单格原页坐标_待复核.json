@@ -1,0 +1,1529 @@
+[
+  {
+    "source": "第49話_01_001.jpg",
+    "aliases": [
+      "01_001.jpg",
+      "第49話_01_001.jpg"
+    ],
+    "sha256": "7dbf29a1728dfe45ecb0ee8f263179a78771d0adbd901bce6b4046d78ead9b10",
+    "width": 1080,
+    "height": 1414,
+    "status": "pending_environment_confirmation",
+    "id": "01_001",
+    "page": "01.jpg",
+    "x": 0,
+    "y": 227,
+    "match_rmse": 0.277,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_01_002.jpg",
+    "aliases": [
+      "01_002.jpg",
+      "第49話_01_002.jpg"
+    ],
+    "sha256": "06dbf334d1e89e85b92ceb4fe6df577f9ee5a9de5c3baae80beb8d3b8118ffcc",
+    "width": 1080,
+    "height": 792,
+    "status": "pending_environment_confirmation",
+    "id": "01_002",
+    "page": "01.jpg",
+    "x": 0,
+    "y": 1846,
+    "match_rmse": 0.265,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_01_003.jpg",
+    "aliases": [
+      "01_003.jpg",
+      "第49話_01_003.jpg"
+    ],
+    "sha256": "18e4d5ee930869c5b016fb4ca3dad1a6ad0c105b6a5a1a4cb76684f03a11c8eb",
+    "width": 1080,
+    "height": 1060,
+    "status": "pending_environment_confirmation",
+    "id": "01_003",
+    "page": "01.jpg",
+    "x": 0,
+    "y": 2857,
+    "match_rmse": 0.243,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_02_001.jpg",
+    "aliases": [
+      "02_001.jpg",
+      "第49話_02_001.jpg"
+    ],
+    "sha256": "82603d9fe1f0b2ed9e5095866a18edae404f64d38da63d1f075d8ab3095e0917",
+    "width": 1080,
+    "height": 2637,
+    "status": "pending_environment_confirmation",
+    "id": "02_001",
+    "page": "02.jpg",
+    "x": 0,
+    "y": 136,
+    "match_rmse": 0.224,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_02_002.jpg",
+    "aliases": [
+      "02_002.jpg",
+      "第49話_02_002.jpg"
+    ],
+    "sha256": "a690ed83378538043521abb209aa65d6a213d8abd876ef83e6d4dfcfb2e19a41",
+    "width": 1080,
+    "height": 2276,
+    "status": "pending_environment_confirmation",
+    "id": "02_002",
+    "page": "02.jpg",
+    "x": 0,
+    "y": 2787,
+    "match_rmse": 0.255,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_03_001.jpg",
+    "aliases": [
+      "03_001.jpg",
+      "第49話_03_001.jpg"
+    ],
+    "sha256": "80962097fc9b73d1090bfe7a7b217dcdbf7edf279feb0b49298164adef720235",
+    "width": 1080,
+    "height": 961,
+    "status": "pending_environment_confirmation",
+    "id": "03_001",
+    "page": "03.jpg",
+    "x": 0,
+    "y": 67,
+    "match_rmse": 0.251,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_03_002.jpg",
+    "aliases": [
+      "03_002.jpg",
+      "第49話_03_002.jpg"
+    ],
+    "sha256": "f0271599e8629e8f7b748585a954b2115b6cbfa4372beb41fb0410a5b6c2d03b",
+    "width": 1080,
+    "height": 1132,
+    "status": "pending_environment_confirmation",
+    "id": "03_002",
+    "page": "03.jpg",
+    "x": 0,
+    "y": 1247,
+    "match_rmse": 0.291,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_03_003.jpg",
+    "aliases": [
+      "03_003.jpg",
+      "第49話_03_003.jpg"
+    ],
+    "sha256": "7977ef3dd905a367cbb220e9cfcb107c001cc4501c2c4156072dbf2cc8d096da",
+    "width": 1080,
+    "height": 1455,
+    "status": "pending_environment_confirmation",
+    "id": "03_003",
+    "page": "03.jpg",
+    "x": 0,
+    "y": 2761,
+    "match_rmse": 0.273,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_03_004.jpg",
+    "aliases": [
+      "第49話_03_004.jpg"
+    ],
+    "sha256": "20261a2d1fa32f403ee59256c437057fe5c9050aecce82a1c8fb7c56caa44297",
+    "width": 1080,
+    "height": 391,
+    "status": "pending_environment_confirmation",
+    "id": "03_004",
+    "page": "03.jpg",
+    "x": 0,
+    "y": 4617,
+    "match_rmse": 0.207,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_04_001.jpg",
+    "aliases": [
+      "04_001.jpg",
+      "第49話_04_001.jpg"
+    ],
+    "sha256": "3679371ffc59c6d772dc5a1289cf6231750f08820f540fe2a19b6ee1165ada8b",
+    "width": 1080,
+    "height": 2235,
+    "status": "pending_environment_confirmation",
+    "id": "04_001",
+    "page": "04.jpg",
+    "x": 0,
+    "y": 0,
+    "match_rmse": 0.134,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_04_002.jpg",
+    "aliases": [
+      "04_002.jpg",
+      "第49話_04_002.jpg"
+    ],
+    "sha256": "6078dccbea5c8fc9ef74c71ce5b55047a760b0b26f7fe247e57c107bab153d41",
+    "width": 1080,
+    "height": 1707,
+    "status": "pending_environment_confirmation",
+    "id": "04_002",
+    "page": "04.jpg",
+    "x": 0,
+    "y": 3354,
+    "match_rmse": 0.324,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_05_001.jpg",
+    "aliases": [
+      "05_001.jpg",
+      "第49話_05_001.jpg"
+    ],
+    "sha256": "6d478d5c13d44cbb949b766ebc544ac22940fa29671a67b06c52c4f23ba2817e",
+    "width": 1080,
+    "height": 846,
+    "status": "pending_environment_confirmation",
+    "id": "05_001",
+    "page": "05.jpg",
+    "x": 0,
+    "y": 330,
+    "match_rmse": 0.282,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_05_002.jpg",
+    "aliases": [
+      "05_002.jpg",
+      "第49話_05_002.jpg"
+    ],
+    "sha256": "d9e3c02bbf8f73872039ad7e6eb2dd59dfe2e92a83617b3d5c94037624de6c16",
+    "width": 1080,
+    "height": 1186,
+    "status": "pending_environment_confirmation",
+    "id": "05_002",
+    "page": "05.jpg",
+    "x": 0,
+    "y": 1244,
+    "match_rmse": 0.267,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_05_003.jpg",
+    "aliases": [
+      "05_003.jpg",
+      "第49話_05_003.jpg"
+    ],
+    "sha256": "d55bdfeeec25e27434e13017e47b3ab3521dabe9d40d2b5f926b891fef5b84c1",
+    "width": 1080,
+    "height": 1080,
+    "status": "pending_environment_confirmation",
+    "id": "05_003",
+    "page": "05.jpg",
+    "x": 0,
+    "y": 2762,
+    "match_rmse": 0.221,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_05_004.jpg",
+    "aliases": [
+      "05_004.jpg",
+      "第49話_05_004.jpg"
+    ],
+    "sha256": "b863b94c1b9a29b319f438af3b0379d55463427405b8c643146f53cf689b63e1",
+    "width": 1080,
+    "height": 1092,
+    "status": "pending_environment_confirmation",
+    "id": "05_004",
+    "page": "05.jpg",
+    "x": 0,
+    "y": 4057,
+    "match_rmse": 0.255,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_06_001.jpg",
+    "aliases": [
+      "06_001.jpg",
+      "第49話_06_001.jpg"
+    ],
+    "sha256": "eac178ea4bcd7e00906b494bffee7450f3dd8e1fd2b06d8fcce48e143b9c2319",
+    "width": 1080,
+    "height": 860,
+    "status": "pending_environment_confirmation",
+    "id": "06_001",
+    "page": "06.jpg",
+    "x": 0,
+    "y": 220,
+    "match_rmse": 0.24,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_06_002.jpg",
+    "aliases": [
+      "06_002.jpg",
+      "第49話_06_002.jpg"
+    ],
+    "sha256": "47bc8577e2da61cc3dce7d42ab27e00ca33cbe9ded46c4660f7f8a48cd9188cf",
+    "width": 1080,
+    "height": 1115,
+    "status": "pending_environment_confirmation",
+    "id": "06_002",
+    "page": "06.jpg",
+    "x": 0,
+    "y": 1242,
+    "match_rmse": 0.232,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_06_003.jpg",
+    "aliases": [
+      "06_003.jpg",
+      "第49話_06_003.jpg"
+    ],
+    "sha256": "c0c6404ebd5069f6e07df79e3ca0f67fe98a3e4b803c2c8ce1df79c2cc2970d8",
+    "width": 1080,
+    "height": 508,
+    "status": "pending_environment_confirmation",
+    "id": "06_003",
+    "page": "06.jpg",
+    "x": 0,
+    "y": 2755,
+    "match_rmse": 0.232,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_06_004.jpg",
+    "aliases": [
+      "06_004.jpg",
+      "第49話_06_004.jpg"
+    ],
+    "sha256": "8d5ea0f53b1d69dd8c01537f45bcc2adece41295e3d9af5d7a90d4de813634c7",
+    "width": 1080,
+    "height": 1409,
+    "status": "pending_environment_confirmation",
+    "id": "06_004",
+    "page": "06.jpg",
+    "x": 0,
+    "y": 3772,
+    "match_rmse": 0.27,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_07_001.jpg",
+    "aliases": [
+      "第49話_07_001.jpg"
+    ],
+    "sha256": "073babce73e8ff4efb1fef2da6c942036f8ac7e1a0b6e9028e52b40f833b8a9d",
+    "width": 1080,
+    "height": 325,
+    "status": "pending_environment_confirmation",
+    "id": "07_001",
+    "page": "07.jpg",
+    "x": 0,
+    "y": 202,
+    "match_rmse": 0.265,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_07_002.jpg",
+    "aliases": [
+      "07_001.jpg",
+      "第49話_07_002.jpg"
+    ],
+    "sha256": "d4d8eb4a31192bf1b6ffcc2a3756f63e0139e68ebcd7888cce4353bb0cc9d2ab",
+    "width": 1080,
+    "height": 1540,
+    "status": "pending_environment_confirmation",
+    "id": "07_002",
+    "page": "07.jpg",
+    "x": 0,
+    "y": 780,
+    "match_rmse": 0.253,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_07_003.jpg",
+    "aliases": [
+      "07_002.jpg",
+      "第49話_07_003.jpg"
+    ],
+    "sha256": "660bc41c12bdadf709c547949d02eed53ea22322d479232d248c6af5fda036bd",
+    "width": 1080,
+    "height": 1044,
+    "status": "pending_environment_confirmation",
+    "id": "07_003",
+    "page": "07.jpg",
+    "x": 0,
+    "y": 2619,
+    "match_rmse": 0.305,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_08_001.jpg",
+    "aliases": [
+      "08_001.jpg",
+      "第49話_08_001.jpg"
+    ],
+    "sha256": "b6f2fdd2b1d42e27f14ed0ee09ab9fdddd040dcb2bc08bced372491e2f4d8793",
+    "width": 1080,
+    "height": 870,
+    "status": "pending_environment_confirmation",
+    "id": "08_001",
+    "page": "08.jpg",
+    "x": 0,
+    "y": 175,
+    "match_rmse": 0.19,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_08_002.jpg",
+    "aliases": [
+      "08_002.jpg",
+      "第49話_08_002.jpg"
+    ],
+    "sha256": "9f708c487fa6009dfdb6bf2b7bb6a0d110f4db863b006b1a336e250091210807",
+    "width": 1080,
+    "height": 702,
+    "status": "pending_environment_confirmation",
+    "id": "08_002",
+    "page": "08.jpg",
+    "x": 0,
+    "y": 1384,
+    "match_rmse": 0.172,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_08_003.jpg",
+    "aliases": [
+      "08_003.jpg",
+      "第49話_08_003.jpg"
+    ],
+    "sha256": "caa66dff53991110f4c06f2fdc68019ac0c8238cbcb08301b87ab9afff348b33",
+    "width": 1080,
+    "height": 732,
+    "status": "pending_environment_confirmation",
+    "id": "08_003",
+    "page": "08.jpg",
+    "x": 0,
+    "y": 2507,
+    "match_rmse": 0.299,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_08_004.jpg",
+    "aliases": [
+      "08_004.jpg",
+      "第49話_08_004.jpg"
+    ],
+    "sha256": "b9b03867fe9c1a9919e891dafdc8f0d52a0ede622a8008915797d1c64d22007b",
+    "width": 1080,
+    "height": 888,
+    "status": "pending_environment_confirmation",
+    "id": "08_004",
+    "page": "08.jpg",
+    "x": 0,
+    "y": 3686,
+    "match_rmse": 0.305,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_09_001.jpg",
+    "aliases": [
+      "09_001.jpg",
+      "第49話_09_001.jpg"
+    ],
+    "sha256": "c37dc98110e718f0183e42d75563a9998cbaf07c060cf29861f58d820b6dcc06",
+    "width": 1080,
+    "height": 1699,
+    "status": "pending_environment_confirmation",
+    "id": "09_001",
+    "page": "09.jpg",
+    "x": 0,
+    "y": 192,
+    "match_rmse": 0.116,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_09_002.jpg",
+    "aliases": [
+      "09_002.jpg",
+      "第49話_09_002.jpg"
+    ],
+    "sha256": "2453f677e741ec03c08e185f17f1563cac3efe4b22653880af8c0a3065aba22a",
+    "width": 1080,
+    "height": 1562,
+    "status": "pending_environment_confirmation",
+    "id": "09_002",
+    "page": "09.jpg",
+    "x": 0,
+    "y": 2221,
+    "match_rmse": 0.264,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_09_003.jpg",
+    "aliases": [
+      "09_003.jpg",
+      "第49話_09_003.jpg"
+    ],
+    "sha256": "897564f90c32bdbd024e5df8af81ff426152c24cc8918bfe300d2366bc1cf663",
+    "width": 1080,
+    "height": 1441,
+    "status": "pending_environment_confirmation",
+    "id": "09_003",
+    "page": "09.jpg",
+    "x": 0,
+    "y": 4034,
+    "match_rmse": 0.284,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_10_001.jpg",
+    "aliases": [
+      "10_001.jpg",
+      "第49話_10_001.jpg"
+    ],
+    "sha256": "cdf127ff40f6ab114959dff1dbb925059c2ae83d789d675b91fd64d4d05d59c5",
+    "width": 1080,
+    "height": 903,
+    "status": "pending_environment_confirmation",
+    "id": "10_001",
+    "page": "10.jpg",
+    "x": 0,
+    "y": 345,
+    "match_rmse": 0.235,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_10_002.jpg",
+    "aliases": [
+      "10_002.jpg",
+      "第49話_10_002.jpg"
+    ],
+    "sha256": "00d8a8da5c6bd095badbf21985a697477dbc0f1067d3fab142ad1f6ef07f0388",
+    "width": 1080,
+    "height": 1068,
+    "status": "pending_environment_confirmation",
+    "id": "10_002",
+    "page": "10.jpg",
+    "x": 0,
+    "y": 1716,
+    "match_rmse": 0.345,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_10_003.jpg",
+    "aliases": [
+      "10_003.jpg",
+      "第49話_10_003.jpg"
+    ],
+    "sha256": "0402b19c79df9792fa36d3f098469aeba59a1d4e621292247d1a7f6d77cc6a29",
+    "width": 1080,
+    "height": 865,
+    "status": "pending_environment_confirmation",
+    "id": "10_003",
+    "page": "10.jpg",
+    "x": 0,
+    "y": 2976,
+    "match_rmse": 0.24,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_10_004.jpg",
+    "aliases": [
+      "10_004.jpg",
+      "第49話_10_004.jpg"
+    ],
+    "sha256": "62ed6142f6aacc5811bef234249a101ee59bfbf6e7f552cded5cbf5bd0d5cdfe",
+    "width": 1080,
+    "height": 923,
+    "status": "pending_environment_confirmation",
+    "id": "10_004",
+    "page": "10.jpg",
+    "x": 0,
+    "y": 4052,
+    "match_rmse": 0.249,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_11_001.jpg",
+    "aliases": [
+      "11_001.jpg",
+      "第49話_11_001.jpg"
+    ],
+    "sha256": "bd62ec7152a778e31a7517365015a33e0d9c55708cb111adf33d1a9e5ea72e35",
+    "width": 1080,
+    "height": 879,
+    "status": "pending_environment_confirmation",
+    "id": "11_001",
+    "page": "11.jpg",
+    "x": 0,
+    "y": 106,
+    "match_rmse": 0.265,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_11_002.jpg",
+    "aliases": [
+      "11_002.jpg",
+      "第49話_11_002.jpg"
+    ],
+    "sha256": "bc6eb0039c6b2d23cfeba57f6ddc73e83364a82298c37279c852851847283508",
+    "width": 1080,
+    "height": 643,
+    "status": "pending_environment_confirmation",
+    "id": "11_002",
+    "page": "11.jpg",
+    "x": 0,
+    "y": 1334,
+    "match_rmse": 0.289,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_11_003.jpg",
+    "aliases": [
+      "11_003.jpg",
+      "第49話_11_003.jpg"
+    ],
+    "sha256": "bef76b9548607ed40ce858a2a606b1bf70b0ac74504f94f1dab4497e2aa9b452",
+    "width": 1080,
+    "height": 866,
+    "status": "pending_environment_confirmation",
+    "id": "11_003",
+    "page": "11.jpg",
+    "x": 0,
+    "y": 2473,
+    "match_rmse": 0.264,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_11_004.jpg",
+    "aliases": [
+      "11_004.jpg",
+      "第49話_11_004.jpg"
+    ],
+    "sha256": "13e14cd561f2de6434b09aabcef7f2ccd0d63f2c34d80c64e5331c0b96240afd",
+    "width": 1080,
+    "height": 1057,
+    "status": "pending_environment_confirmation",
+    "id": "11_004",
+    "page": "11.jpg",
+    "x": 0,
+    "y": 3908,
+    "match_rmse": 0.267,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_12_001.jpg",
+    "aliases": [
+      "12_001.jpg",
+      "第49話_12_001.jpg"
+    ],
+    "sha256": "4ffe2b254e0311edee4ff793e134744fe7dbb09e29f7c9f74a4c598448460e5f",
+    "width": 1080,
+    "height": 1799,
+    "status": "pending_environment_confirmation",
+    "id": "12_001",
+    "page": "12.jpg",
+    "x": 0,
+    "y": 267,
+    "match_rmse": 0.32,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_12_002.jpg",
+    "aliases": [
+      "12_002.jpg",
+      "第49話_12_002.jpg"
+    ],
+    "sha256": "544cb109958faf7c9584611e1561789dbfc6bfe47db823d17412a000e44966b4",
+    "width": 1080,
+    "height": 1604,
+    "status": "pending_environment_confirmation",
+    "id": "12_002",
+    "page": "12.jpg",
+    "x": 0,
+    "y": 2343,
+    "match_rmse": 0.331,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_12_003.jpg",
+    "aliases": [
+      "12_003.jpg",
+      "第49話_12_003.jpg"
+    ],
+    "sha256": "dc2453cb16e03c0b53f80ab607ad22ae884ff2ae0a5c59d73cc9e2cddd505bad",
+    "width": 1080,
+    "height": 1081,
+    "status": "pending_environment_confirmation",
+    "id": "12_003",
+    "page": "12.jpg",
+    "x": 0,
+    "y": 4417,
+    "match_rmse": 0.305,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_13_001.jpg",
+    "aliases": [
+      "13_001.jpg",
+      "第49話_13_001.jpg"
+    ],
+    "sha256": "11dffb406de78f6585b6b41526c12a9f6f5d25eae2147d92502c001e2a6de203",
+    "width": 1080,
+    "height": 1163,
+    "status": "pending_environment_confirmation",
+    "id": "13_001",
+    "page": "13.jpg",
+    "x": 0,
+    "y": 71,
+    "match_rmse": 0.289,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_13_002.jpg",
+    "aliases": [
+      "第49話_13_002.jpg"
+    ],
+    "sha256": "2aa4b6538277e7df4e4ba3635e97f56e121cb1792d34e7fc496dfac935d78a59",
+    "width": 1080,
+    "height": 353,
+    "status": "pending_environment_confirmation",
+    "id": "13_002",
+    "page": "13.jpg",
+    "x": 0,
+    "y": 1405,
+    "match_rmse": 0.336,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_13_003.jpg",
+    "aliases": [
+      "13_002.jpg",
+      "第49話_13_003.jpg"
+    ],
+    "sha256": "2dc022e68491282fb61982bc0f29dffa280609c2bea22e35b71ad0cf1966c9a3",
+    "width": 1080,
+    "height": 1441,
+    "status": "pending_environment_confirmation",
+    "id": "13_003",
+    "page": "13.jpg",
+    "x": 0,
+    "y": 2000,
+    "match_rmse": 0.2,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_13_004.jpg",
+    "aliases": [
+      "13_003.jpg",
+      "第49話_13_004.jpg"
+    ],
+    "sha256": "7129fd062e28b90de677685add9566de934d32e809ab16f17edac8ddfda49abc",
+    "width": 1080,
+    "height": 1049,
+    "status": "pending_environment_confirmation",
+    "id": "13_004",
+    "page": "13.jpg",
+    "x": 0,
+    "y": 3798,
+    "match_rmse": 0.356,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_14_001.jpg",
+    "aliases": [
+      "14_001.jpg",
+      "第49話_14_001.jpg"
+    ],
+    "sha256": "9270556eafd995de384fa61a7871e0d292995ac4808557921c47d62bf401bcdd",
+    "width": 1080,
+    "height": 1547,
+    "status": "pending_environment_confirmation",
+    "id": "14_001",
+    "page": "14.jpg",
+    "x": 0,
+    "y": 70,
+    "match_rmse": 0.301,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_14_002.jpg",
+    "aliases": [
+      "14_002.jpg",
+      "第49話_14_002.jpg"
+    ],
+    "sha256": "b4c6324efb3c487e382feb4c5f3294b2397dc8eb923473c4064bdc98cd5d1a73",
+    "width": 1080,
+    "height": 1568,
+    "status": "pending_environment_confirmation",
+    "id": "14_002",
+    "page": "14.jpg",
+    "x": 0,
+    "y": 1979,
+    "match_rmse": 0.322,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_14_003.jpg",
+    "aliases": [
+      "14_003.jpg",
+      "第49話_14_003.jpg"
+    ],
+    "sha256": "4e4fef22b344f5d554331838a5a97b0d087d5371808c97ca1860ba602d236011",
+    "width": 1080,
+    "height": 695,
+    "status": "pending_environment_confirmation",
+    "id": "14_003",
+    "page": "14.jpg",
+    "x": 0,
+    "y": 3835,
+    "match_rmse": 0.301,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_15_001.jpg",
+    "aliases": [
+      "15_001.jpg",
+      "第49話_15_001.jpg"
+    ],
+    "sha256": "cd9ae5c9437037eaa4ea64800994d93bd38a352383b21b67c865bfe4112d4c64",
+    "width": 1080,
+    "height": 1764,
+    "status": "pending_environment_confirmation",
+    "id": "15_001",
+    "page": "15.jpg",
+    "x": 0,
+    "y": 81,
+    "match_rmse": 0.287,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_15_002.jpg",
+    "aliases": [
+      "15_002.jpg",
+      "第49話_15_002.jpg"
+    ],
+    "sha256": "03e436eb0027c6819c8fa15a278ce15115a7f0ed79961b9ef2a7e5222cd5ff41",
+    "width": 1080,
+    "height": 584,
+    "status": "pending_environment_confirmation",
+    "id": "15_002",
+    "page": "15.jpg",
+    "x": 0,
+    "y": 1983,
+    "match_rmse": 0.229,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_15_003.jpg",
+    "aliases": [
+      "15_003.jpg",
+      "第49話_15_003.jpg"
+    ],
+    "sha256": "3c1efbafa9d9d1e9a29cebd7940e44c0742369fb481e882e82f4a246e7303bc0",
+    "width": 1080,
+    "height": 1445,
+    "status": "pending_environment_confirmation",
+    "id": "15_003",
+    "page": "15.jpg",
+    "x": 0,
+    "y": 3011,
+    "match_rmse": 0.362,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_16_001.jpg",
+    "aliases": [
+      "16_001.jpg",
+      "第49話_16_001.jpg"
+    ],
+    "sha256": "6a741cf3a8d4567096b8a99680d74c5abda4203bebaf46b70d72af1d6c85d4be",
+    "width": 1080,
+    "height": 1241,
+    "status": "pending_environment_confirmation",
+    "id": "16_001",
+    "page": "16.jpg",
+    "x": 0,
+    "y": 215,
+    "match_rmse": 0.374,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_16_002.jpg",
+    "aliases": [
+      "16_002.jpg",
+      "第49話_16_002.jpg"
+    ],
+    "sha256": "5f1844ccb9fe26b2015549eec4f3b043ef0c560895f9760ad9f6f1eb3d470ba4",
+    "width": 1080,
+    "height": 1962,
+    "status": "pending_environment_confirmation",
+    "id": "16_002",
+    "page": "16.jpg",
+    "x": 0,
+    "y": 2980,
+    "match_rmse": 0.325,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_17_001.jpg",
+    "aliases": [
+      "17_001.jpg",
+      "第49話_17_001.jpg"
+    ],
+    "sha256": "a28b67159c4f45c67d6bd5e5de63dd4f79bbf856e23e2be97eb3392199b8f171",
+    "width": 1080,
+    "height": 1762,
+    "status": "pending_environment_confirmation",
+    "id": "17_001",
+    "page": "17.jpg",
+    "x": 0,
+    "y": 17,
+    "match_rmse": 0.298,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_17_002.jpg",
+    "aliases": [
+      "17_002.jpg",
+      "第49話_17_002.jpg"
+    ],
+    "sha256": "88c9b6a63baf5d6c592cf440d39bb8defd89b95de8e525006ea93a6ba2dc25b0",
+    "width": 1080,
+    "height": 1789,
+    "status": "pending_environment_confirmation",
+    "id": "17_002",
+    "page": "17.jpg",
+    "x": 0,
+    "y": 2049,
+    "match_rmse": 0.331,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_18_001.jpg",
+    "aliases": [
+      "18_001.jpg",
+      "第49話_18_001.jpg"
+    ],
+    "sha256": "f6a3bb054975a1cd47d3afe833477d871557aa3ceb7427606523ba2959585a5f",
+    "width": 1080,
+    "height": 2500,
+    "status": "pending_environment_confirmation",
+    "id": "18_001",
+    "page": "18.jpg",
+    "x": 0,
+    "y": 51,
+    "match_rmse": 0.308,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_18_002.jpg",
+    "aliases": [
+      "18_002.jpg",
+      "第49話_18_002.jpg"
+    ],
+    "sha256": "1920c81dfe9ae6d6d42df396ed269e48f452e2bcf6a25750a1f198e742f4c8c8",
+    "width": 1080,
+    "height": 881,
+    "status": "pending_environment_confirmation",
+    "id": "18_002",
+    "page": "18.jpg",
+    "x": 0,
+    "y": 2852,
+    "match_rmse": 0.215,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_18_003.jpg",
+    "aliases": [
+      "18_003.jpg",
+      "第49話_18_003.jpg"
+    ],
+    "sha256": "298e8143a5b4bc2d9a844f4dd8278bd1ff18608c02840d2e139e8f908a6faebe",
+    "width": 1080,
+    "height": 1600,
+    "status": "pending_environment_confirmation",
+    "id": "18_003",
+    "page": "18.jpg",
+    "x": 0,
+    "y": 3945,
+    "match_rmse": 0.238,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_19_001.jpg",
+    "aliases": [
+      "19_001.jpg",
+      "第49話_19_001.jpg"
+    ],
+    "sha256": "d6c836d757904ae128a0b90936cdd39a112c4103f07151d54457306ca1405278",
+    "width": 1080,
+    "height": 521,
+    "status": "pending_environment_confirmation",
+    "id": "19_001",
+    "page": "19.jpg",
+    "x": 0,
+    "y": 77,
+    "match_rmse": 0.252,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_19_002.jpg",
+    "aliases": [
+      "19_002.jpg",
+      "第49話_19_002.jpg"
+    ],
+    "sha256": "9a17e58f661d3c73daa1b5f2942c29a2abaf4c82400ba5a4de3a632c86b8dbce",
+    "width": 1080,
+    "height": 1592,
+    "status": "pending_environment_confirmation",
+    "id": "19_002",
+    "page": "19.jpg",
+    "x": 0,
+    "y": 665,
+    "match_rmse": 0.261,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_19_003.jpg",
+    "aliases": [
+      "19_003.jpg",
+      "第49話_19_003.jpg"
+    ],
+    "sha256": "224a0f0f7412dfb1940079fd0f2e04bdcdcf69591d381d19353d20923a1fd6ca",
+    "width": 1080,
+    "height": 789,
+    "status": "pending_environment_confirmation",
+    "id": "19_003",
+    "page": "19.jpg",
+    "x": 0,
+    "y": 2846,
+    "match_rmse": 0.215,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_20_001.jpg",
+    "aliases": [
+      "20_001.jpg",
+      "第49話_20_001.jpg"
+    ],
+    "sha256": "3080dd97014cbddae3fab0f97f47f13fd1ff4dbacbbc8f391bfd1a6da8b2a9bb",
+    "width": 1080,
+    "height": 1876,
+    "status": "pending_environment_confirmation",
+    "id": "20_001",
+    "page": "20.jpg",
+    "x": 0,
+    "y": 143,
+    "match_rmse": 0.317,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_20_002.jpg",
+    "aliases": [
+      "20_002.jpg",
+      "第49話_20_002.jpg"
+    ],
+    "sha256": "188419127f3e576125aa9ad9e73ebbad3c1fa024c322545ff398cb0226fa7ad5",
+    "width": 1080,
+    "height": 616,
+    "status": "pending_environment_confirmation",
+    "id": "20_002",
+    "page": "20.jpg",
+    "x": 0,
+    "y": 2636,
+    "match_rmse": 0.32,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_20_003.jpg",
+    "aliases": [
+      "20_003.jpg",
+      "第49話_20_003.jpg"
+    ],
+    "sha256": "17100702f31bf668c5bda3705d1955ea6c6b9cd17cdeb8ff3f0354f034d39e9a",
+    "width": 1080,
+    "height": 2039,
+    "status": "pending_environment_confirmation",
+    "id": "20_003",
+    "page": "20.jpg",
+    "x": 0,
+    "y": 3533,
+    "match_rmse": 0.355,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_21_001.jpg",
+    "aliases": [
+      "21_001.jpg",
+      "第49話_21_001.jpg"
+    ],
+    "sha256": "ae28ab7f96094fd98d6e65bbf284235b6b915da1e6dca3cb4444012247730103",
+    "width": 1080,
+    "height": 1152,
+    "status": "pending_environment_confirmation",
+    "id": "21_001",
+    "page": "21.jpg",
+    "x": 0,
+    "y": 1127,
+    "match_rmse": 0.228,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_21_002.jpg",
+    "aliases": [
+      "21_002.jpg",
+      "第49話_21_002.jpg"
+    ],
+    "sha256": "18fb9fbb42d11d2a5c637a52f6a97aac8c9c5a2d8de80bee995059e6aa558679",
+    "width": 1080,
+    "height": 1157,
+    "status": "pending_environment_confirmation",
+    "id": "21_002",
+    "page": "21.jpg",
+    "x": 0,
+    "y": 2753,
+    "match_rmse": 0.193,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_21_003.jpg",
+    "aliases": [
+      "21_003.jpg",
+      "第49話_21_003.jpg"
+    ],
+    "sha256": "a0467563590df4d2ba734fea6923ed29b188a72d797decdca08149187c4c52b5",
+    "width": 1080,
+    "height": 905,
+    "status": "pending_environment_confirmation",
+    "id": "21_003",
+    "page": "21.jpg",
+    "x": 0,
+    "y": 4353,
+    "match_rmse": 0.245,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_22_001.jpg",
+    "aliases": [
+      "22_001.jpg",
+      "第49話_22_001.jpg"
+    ],
+    "sha256": "f52f76badbf2be6378f24adf11f718929ddb6d9753a531a81ef847e40e11597c",
+    "width": 1080,
+    "height": 1424,
+    "status": "pending_environment_confirmation",
+    "id": "22_001",
+    "page": "22.jpg",
+    "x": 0,
+    "y": 258,
+    "match_rmse": 0.304,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_22_002.jpg",
+    "aliases": [
+      "22_002.jpg",
+      "第49話_22_002.jpg"
+    ],
+    "sha256": "e6ff66e4a53fdcf841c42a5c16112d707c61f80fbb10b6d4c54f3dad693edec8",
+    "width": 1080,
+    "height": 448,
+    "status": "pending_environment_confirmation",
+    "id": "22_002",
+    "page": "22.jpg",
+    "x": 0,
+    "y": 2436,
+    "match_rmse": 0.247,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_22_003.jpg",
+    "aliases": [
+      "22_003.jpg",
+      "第49話_22_003.jpg"
+    ],
+    "sha256": "31e2e145e901bdef4b9fb095cf1f08c6130282f40bbe834858c90e45ba135b7d",
+    "width": 1080,
+    "height": 1804,
+    "status": "pending_environment_confirmation",
+    "id": "22_003",
+    "page": "22.jpg",
+    "x": 0,
+    "y": 3216,
+    "match_rmse": 0.255,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_23_001.jpg",
+    "aliases": [
+      "23_001.jpg",
+      "第49話_23_001.jpg"
+    ],
+    "sha256": "2400b5ebdcd6d99b1b3a295b7836c585987d4fb80bea11e0fe28ca1afdb2ef7a",
+    "width": 1080,
+    "height": 767,
+    "status": "pending_environment_confirmation",
+    "id": "23_001",
+    "page": "23.jpg",
+    "x": 0,
+    "y": 182,
+    "match_rmse": 0.344,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_23_002.jpg",
+    "aliases": [
+      "23_002.jpg",
+      "第49話_23_002.jpg"
+    ],
+    "sha256": "b927b6e45a0f3a7c85fe512962a1d01a1e44198e770422740171d63449431073",
+    "width": 1080,
+    "height": 1532,
+    "status": "pending_environment_confirmation",
+    "id": "23_002",
+    "page": "23.jpg",
+    "x": 0,
+    "y": 2153,
+    "match_rmse": 0.365,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_23_003.jpg",
+    "aliases": [
+      "23_003.jpg",
+      "第49話_23_003.jpg"
+    ],
+    "sha256": "dba9dff9b5a30b1a677b2e64c008a2ff72576896dff2a83b07ba33d4b3a514be",
+    "width": 1080,
+    "height": 1685,
+    "status": "pending_environment_confirmation",
+    "id": "23_003",
+    "page": "23.jpg",
+    "x": 0,
+    "y": 4031,
+    "match_rmse": 0.313,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_24_001.jpg",
+    "aliases": [
+      "24_001.jpg",
+      "第49話_24_001.jpg"
+    ],
+    "sha256": "5e02b18da5d97a33fbbe47383aa0b0074c81a33317e74fd8702b54e3e0d568d3",
+    "width": 1080,
+    "height": 2145,
+    "status": "pending_environment_confirmation",
+    "id": "24_001",
+    "page": "24.jpg",
+    "x": 0,
+    "y": 275,
+    "match_rmse": 0.273,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_24_002.jpg",
+    "aliases": [
+      "24_002.jpg",
+      "第49話_24_002.jpg"
+    ],
+    "sha256": "a678f86f6f64308aeea87babe3f6419f378e990fb08f67ca57c9521d265bc005",
+    "width": 1080,
+    "height": 1678,
+    "status": "pending_environment_confirmation",
+    "id": "24_002",
+    "page": "24.jpg",
+    "x": 0,
+    "y": 4423,
+    "match_rmse": 0.057,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_25_001.jpg",
+    "aliases": [
+      "25_001.jpg",
+      "第49話_25_001.jpg"
+    ],
+    "sha256": "70937c12368af77b6d1346c2ca17e9718be56ad0e69f722f22a26ec7df77b310",
+    "width": 1080,
+    "height": 1596,
+    "status": "pending_environment_confirmation",
+    "id": "25_001",
+    "page": "25.jpg",
+    "x": 0,
+    "y": 0,
+    "match_rmse": 0.079,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_25_002.jpg",
+    "aliases": [
+      "25_002.jpg",
+      "第49話_25_002.jpg"
+    ],
+    "sha256": "7bd82aa882e0d6b62a8a4665068cd665592d751a33f7f0f078915e83a5572a96",
+    "width": 1080,
+    "height": 597,
+    "status": "pending_environment_confirmation",
+    "id": "25_002",
+    "page": "25.jpg",
+    "x": 0,
+    "y": 2396,
+    "match_rmse": 0.357,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_25_003.jpg",
+    "aliases": [
+      "25_003.jpg",
+      "第49話_25_003.jpg"
+    ],
+    "sha256": "8026f011d183e143fecd47ea1782afa0acb8491035a33d9a820580c4eb426ef0",
+    "width": 1080,
+    "height": 1284,
+    "status": "pending_environment_confirmation",
+    "id": "25_003",
+    "page": "25.jpg",
+    "x": 0,
+    "y": 3238,
+    "match_rmse": 0.298,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_26_001.jpg",
+    "aliases": [
+      "26_001.jpg",
+      "第49話_26_001.jpg"
+    ],
+    "sha256": "938b8fb83bc36c9bd85de10e3cbca0513297c53282ddc754760e480ca13bfe46",
+    "width": 1080,
+    "height": 924,
+    "status": "pending_environment_confirmation",
+    "id": "26_001",
+    "page": "26.jpg",
+    "x": 0,
+    "y": 239,
+    "match_rmse": 0.227,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_26_002.jpg",
+    "aliases": [
+      "26_002.jpg",
+      "第49話_26_002.jpg"
+    ],
+    "sha256": "790832f05c550df323e7a21e130ac48e98576935e137c5087123bf5c72b197ff",
+    "width": 1080,
+    "height": 1357,
+    "status": "pending_environment_confirmation",
+    "id": "26_002",
+    "page": "26.jpg",
+    "x": 0,
+    "y": 1614,
+    "match_rmse": 0.294,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_26_003.jpg",
+    "aliases": [
+      "26_003.jpg",
+      "第49話_26_003.jpg"
+    ],
+    "sha256": "ca3b9bd8cbaef43c0e2800c83510919c7fee4699f38849c9a81ba4bc71c0a18a",
+    "width": 1080,
+    "height": 804,
+    "status": "pending_environment_confirmation",
+    "id": "26_003",
+    "page": "26.jpg",
+    "x": 0,
+    "y": 3260,
+    "match_rmse": 0.209,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_27_001.jpg",
+    "aliases": [
+      "27_001.jpg",
+      "第49話_27_001.jpg"
+    ],
+    "sha256": "f48d2ccc10a79e6c5584b437afdb00f21fd5812f0fea6e811394b8e054a5c9fa",
+    "width": 1080,
+    "height": 1655,
+    "status": "pending_environment_confirmation",
+    "id": "27_001",
+    "page": "27.jpg",
+    "x": 0,
+    "y": 276,
+    "match_rmse": 0.376,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_27_002.jpg",
+    "aliases": [
+      "27_002.jpg",
+      "第49話_27_002.jpg"
+    ],
+    "sha256": "a6869819177530ac22f82b77e30077716d1afe559f7bef646f5d3a9824b0161a",
+    "width": 1080,
+    "height": 1447,
+    "status": "pending_environment_confirmation",
+    "id": "27_002",
+    "page": "27.jpg",
+    "x": 0,
+    "y": 2190,
+    "match_rmse": 0.326,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_27_003.jpg",
+    "aliases": [
+      "27_003.jpg",
+      "第49話_27_003.jpg"
+    ],
+    "sha256": "018a7dfbc806b43bfc597ed70579e0bfd860d6aec7b8197ac114ebfa43a46509",
+    "width": 1080,
+    "height": 480,
+    "status": "pending_environment_confirmation",
+    "id": "27_003",
+    "page": "27.jpg",
+    "x": 0,
+    "y": 3929,
+    "match_rmse": 0.26,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_28_001.jpg",
+    "aliases": [
+      "28_001.jpg",
+      "第49話_28_001.jpg"
+    ],
+    "sha256": "c625d24bd7871cdc61d7f1e34647c16f236cf81319012cef9ab97eed13008c37",
+    "width": 1080,
+    "height": 1118,
+    "status": "pending_environment_confirmation",
+    "id": "28_001",
+    "page": "28.jpg",
+    "x": 0,
+    "y": 103,
+    "match_rmse": 0.374,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  },
+  {
+    "source": "第49話_28_002.jpg",
+    "aliases": [
+      "28_002.jpg",
+      "第49話_28_002.jpg"
+    ],
+    "sha256": "7d0f03c4d2e7dc1453c9879590b8191cae1f2d1b9655e01ca88a1a4e9a16424a",
+    "width": 1080,
+    "height": 2149,
+    "status": "pending_environment_confirmation",
+    "id": "28_002",
+    "page": "28.jpg",
+    "x": 0,
+    "y": 1963,
+    "match_rmse": 0.267,
+    "placement_status": "candidate",
+    "environment_confirmed": false
+  }
+]

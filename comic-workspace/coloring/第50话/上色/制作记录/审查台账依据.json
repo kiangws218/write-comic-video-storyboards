@@ -1,0 +1,80 @@
+{
+  "updated_date": "2026-12-05",
+  "chapter": {
+    "chapter": 50,
+    "completed_date": "2026-12-05",
+    "review_related_uncolored_total": 3,
+    "tool_blocked_count": 3,
+    "content_restriction_not_submitted_count": 0,
+    "items": [
+      {
+        "chapter": 50,
+        "panel_id": "26_003",
+        "canonical_id": "第50話_26_003",
+        "source_file": "第50話_26_003.jpg",
+        "delivery_file": "第50話_26_003.png",
+        "page": 26,
+        "processing_job_id": "26_003",
+        "classification": "tool_blocked",
+        "submitted_to_image_tool": true,
+        "reason": "内置Image实际拦截，所属原格保留原黑白，未重复提交。",
+        "tool_stage": "output",
+        "tool_category": "sexual",
+        "tool_label": "sexual",
+        "tool_request_id": "5a495cf6-7fb6-4e06-be70-4790d24327f5",
+        "tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 5a495cf6-7fb6-4e06-be70-4790d24327f5. safety_violations=[sexual].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"sexual\\\"\\n      ]\\n    }\\n  }\\n}\")",
+        "status": "retained_original_monochrome",
+        "scope_note": "整格保留原黑白。"
+      },
+      {
+        "chapter": 50,
+        "panel_id": "27_003",
+        "canonical_id": "第50話_27_003",
+        "source_file": "第50話_27_003.jpg",
+        "delivery_file": "第50話_27_003.png",
+        "page": 27,
+        "processing_job_id": "27_003",
+        "classification": "tool_blocked",
+        "submitted_to_image_tool": true,
+        "reason": "内置Image实际拦截，所属原格保留原黑白，未重复提交。",
+        "tool_stage": "output",
+        "tool_category": "sexual",
+        "tool_label": "sexual",
+        "tool_request_id": "b55994fe-a8db-4fac-b868-edcc531f7069",
+        "tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID b55994fe-a8db-4fac-b868-edcc531f7069. safety_violations=[sexual].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"sexual\\\"\\n      ]\\n    }\\n  }\\n}\")",
+        "status": "retained_original_monochrome",
+        "scope_note": "整格保留原黑白。"
+      },
+      {
+        "chapter": 50,
+        "panel_id": "31_001",
+        "canonical_id": "第50話_31_001",
+        "source_file": "第50話_31_001.jpg",
+        "delivery_file": "第50話_31_001.png",
+        "page": 31,
+        "processing_job_id": "31_001",
+        "classification": "tool_blocked",
+        "submitted_to_image_tool": true,
+        "reason": "内置Image实际拦截，所属原格保留原黑白，未重复提交。",
+        "tool_stage": "output",
+        "tool_category": "sexual",
+        "tool_label": "sexual",
+        "tool_request_id": "303380ff-fd7e-42e4-8b08-216ed348269a",
+        "tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 303380ff-fd7e-42e4-8b08-216ed348269a. safety_violations=[sexual].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"sexual\\\"\\n      ]\\n    }\\n  }\\n}\")",
+        "status": "retained_original_monochrome",
+        "scope_note": "整格保留原黑白。"
+      }
+    ],
+    "non_review_user_skipped_panels": [],
+    "source_record_paths": [
+      "第50话/上色/制作记录/校验结果.json",
+      "第50话/上色/制作记录/黑白例外.json",
+      "第50话/上色/制作记录/正式单格映射.json"
+    ],
+    "source_record_sha256": {
+      "校验结果.json": "6f2e1d3bf7b8833ebbded3c3eb09f5025de7868f4be5067498176d50dd36f848",
+      "黑白例外.json": "da434a86c2f15d2b01622a1a4c2ef10d77f11f482a0565e4ab496c71c4eaa997",
+      "正式单格映射.json": "9119db069f3bf66d15fcd30a6d9c6d6a4adfca69e637f55a0e7084a2ea274e58"
+    }
+  }
+}

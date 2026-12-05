@@ -1,0 +1,10 @@
+{
+  "id": "21_001",
+  "source": "第45話_21_001.jpg",
+  "saved": false,
+  "blocked": true,
+  "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID c4a7d882-b6ee-43fe-8e62-7afb42ed3e46. safety_violations=[abuse].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"input\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+  "stage": "background_repair",
+  "prior_generation_success": true,
+  "reason": "首次试色成功，背景修订请求在输入审查阶段被拦截。未重复提交，最终所属原格保留原黑白。"
+}

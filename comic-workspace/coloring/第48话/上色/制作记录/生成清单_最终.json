@@ -1,0 +1,518 @@
+[
+  {
+    "id": "01_001",
+    "raw_png": "生成原稿/01_001.png",
+    "prompt_file": "提示词/01_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "01_003",
+    "raw_png": "生成原稿/01_003.png",
+    "prompt_file": "提示词/01_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "02_001",
+    "raw_png": "生成原稿/02_001.png",
+    "prompt_file": "提示词/02_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "02_002",
+    "raw_png": "生成原稿/02_002.png",
+    "prompt_file": "提示词/02_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "02_003",
+    "raw_png": "生成原稿/02_003.png",
+    "prompt_file": "提示词/02_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "03_001",
+    "raw_png": "生成原稿/03_001.png",
+    "prompt_file": "提示词/03_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "03_002",
+    "raw_png": "生成原稿/03_002.png",
+    "prompt_file": "提示词/03_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "03_003",
+    "raw_png": "生成原稿/03_003.png",
+    "prompt_file": "提示词/03_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "04_001",
+    "raw_png": "生成原稿/04_001.png",
+    "prompt_file": "提示词/04_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "04_002",
+    "raw_png": "生成原稿/04_002.png",
+    "prompt_file": "提示词/04_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "04_003",
+    "raw_png": "生成原稿/04_003.png",
+    "prompt_file": "提示词/04_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "05_001",
+    "raw_png": "生成原稿/05_001.png",
+    "prompt_file": "提示词/05_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "05_002",
+    "raw_png": "生成原稿/05_002.png",
+    "prompt_file": "提示词/05_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "06_001",
+    "raw_png": "生成原稿/06_001.png",
+    "prompt_file": "提示词/06_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "06_002",
+    "raw_png": "生成原稿/06_002.png",
+    "prompt_file": "提示词/06_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "08_001",
+    "raw_png": "生成原稿/08_001.png",
+    "prompt_file": "提示词/08_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "08_002",
+    "raw_png": "生成原稿/08_002.png",
+    "prompt_file": "提示词/08_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "08_003",
+    "raw_png": "生成原稿/08_003.png",
+    "prompt_file": "提示词/08_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "09_001",
+    "raw_png": "生成原稿/09_001.png",
+    "prompt_file": "提示词/09_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "09_002",
+    "raw_png": "生成原稿/09_002.png",
+    "prompt_file": "提示词/09_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "09_003",
+    "raw_png": "生成原稿/09_003.png",
+    "prompt_file": "提示词/09_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "10_001",
+    "raw_png": "生成原稿/10_001.png",
+    "prompt_file": "提示词/10_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "10_002",
+    "raw_png": "生成原稿/10_002.png",
+    "prompt_file": "提示词/10_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "10_004",
+    "raw_png": "生成原稿/10_004.png",
+    "prompt_file": "提示词/10_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "11_001",
+    "raw_png": "生成原稿/11_001.png",
+    "prompt_file": "提示词/11_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "11_002",
+    "raw_png": "生成原稿/11_002.png",
+    "prompt_file": "提示词/11_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "11_003",
+    "raw_png": "生成原稿/11_003.png",
+    "prompt_file": "提示词/11_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "12_001",
+    "raw_png": "生成原稿/12_001.png",
+    "prompt_file": "提示词/12_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "12_002",
+    "raw_png": "生成原稿/12_002.png",
+    "prompt_file": "提示词/12_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "12_003",
+    "raw_png": "生成原稿/12_003.png",
+    "prompt_file": "提示词/12_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "13_001",
+    "raw_png": "生成原稿/13_001.png",
+    "prompt_file": "提示词/13_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "13_002",
+    "raw_png": "生成原稿/13_002.png",
+    "prompt_file": "提示词/13_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "13_003",
+    "raw_png": "生成原稿/13_003.png",
+    "prompt_file": "提示词/13_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "13_004",
+    "raw_png": "生成原稿/13_004.png",
+    "prompt_file": "提示词/13_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "14_001",
+    "raw_png": "生成原稿/14_001.png",
+    "prompt_file": "提示词/14_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "14_002",
+    "raw_png": "生成原稿/14_002.png",
+    "prompt_file": "提示词/14_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "14_003",
+    "raw_png": "生成原稿/14_003.png",
+    "prompt_file": "提示词/14_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "15_001",
+    "raw_png": "生成原稿/15_001.png",
+    "prompt_file": "提示词/15_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "15_002",
+    "raw_png": "生成原稿/15_002.png",
+    "prompt_file": "提示词/15_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "15_004",
+    "raw_png": "生成原稿/15_004.png",
+    "prompt_file": "提示词/15_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "16_001",
+    "raw_png": "生成原稿/16_001.png",
+    "prompt_file": "提示词/16_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "16_002",
+    "raw_png": "生成原稿/16_002.png",
+    "prompt_file": "提示词/16_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "16_003",
+    "raw_png": "生成原稿/16_003.png",
+    "prompt_file": "提示词/16_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "17_001",
+    "raw_png": "生成原稿/17_001.png",
+    "prompt_file": "提示词/17_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "17_002",
+    "raw_png": "生成原稿/17_002.png",
+    "prompt_file": "提示词/17_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "17_003",
+    "raw_png": "生成原稿/17_003.png",
+    "prompt_file": "提示词/17_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "17_004",
+    "raw_png": "生成原稿/17_004.png",
+    "prompt_file": "提示词/17_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "17_005",
+    "raw_png": "生成原稿/17_005.png",
+    "prompt_file": "提示词/17_005.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "18_001",
+    "raw_png": "生成原稿/18_001.png",
+    "prompt_file": "提示词/18_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "18_002",
+    "raw_png": "生成原稿/18_002.png",
+    "prompt_file": "提示词/18_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "18_003",
+    "raw_png": "生成原稿/18_003.png",
+    "prompt_file": "提示词/18_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "18_004",
+    "raw_png": "生成原稿/18_004.png",
+    "prompt_file": "提示词/18_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "19_001",
+    "raw_png": "生成原稿/19_001.png",
+    "prompt_file": "提示词/19_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "19_002",
+    "raw_png": "生成原稿/19_002.png",
+    "prompt_file": "提示词/19_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "19_003",
+    "raw_png": "生成原稿/19_003.png",
+    "prompt_file": "提示词/19_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "19_004",
+    "raw_png": "生成原稿/19_004.png",
+    "prompt_file": "提示词/19_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "20_001",
+    "raw_png": "生成原稿/20_001.png",
+    "prompt_file": "提示词/20_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "20_002",
+    "raw_png": "生成原稿/20_002.png",
+    "prompt_file": "提示词/20_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "20_003",
+    "raw_png": "生成原稿/20_003.png",
+    "prompt_file": "提示词/20_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "20_004",
+    "raw_png": "生成原稿/20_004.png",
+    "prompt_file": "提示词/20_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "21_001",
+    "raw_png": "生成原稿/21_001.png",
+    "prompt_file": "提示词/21_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "21_002",
+    "raw_png": "生成原稿/21_002.png",
+    "prompt_file": "提示词/21_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "21_003",
+    "raw_png": "生成原稿/21_003.png",
+    "prompt_file": "提示词/21_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "21_004",
+    "raw_png": "生成原稿/21_004.png",
+    "prompt_file": "提示词/21_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "22_001",
+    "raw_png": "生成原稿/22_001.png",
+    "prompt_file": "提示词/22_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "22_002",
+    "raw_png": "生成原稿/22_002.png",
+    "prompt_file": "提示词/22_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "22_003",
+    "raw_png": "生成原稿/22_003.png",
+    "prompt_file": "提示词/22_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "23_001",
+    "raw_png": "生成原稿/23_001.png",
+    "prompt_file": "提示词/23_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "23_002",
+    "raw_png": "生成原稿/23_002.png",
+    "prompt_file": "提示词/23_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "23_003",
+    "raw_png": "生成原稿/23_003.png",
+    "prompt_file": "提示词/23_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "24_001",
+    "raw_png": "生成原稿/24_001.png",
+    "prompt_file": "提示词/24_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "24_002",
+    "raw_png": "生成原稿/24_002.png",
+    "prompt_file": "提示词/24_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "24_003",
+    "raw_png": "生成原稿/24_003.png",
+    "prompt_file": "提示词/24_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "24_004",
+    "raw_png": "生成原稿/24_004.png",
+    "prompt_file": "提示词/24_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "25_002",
+    "raw_png": "生成原稿/25_002.png",
+    "prompt_file": "提示词/25_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "25_003",
+    "raw_png": "生成原稿/25_003.png",
+    "prompt_file": "提示词/25_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "26_001",
+    "raw_png": "生成原稿/26_001.png",
+    "prompt_file": "提示词/26_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "26_002",
+    "raw_png": "生成原稿/26_002.png",
+    "prompt_file": "提示词/26_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "26_003",
+    "raw_png": "生成原稿/26_003.png",
+    "prompt_file": "提示词/26_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "27_001",
+    "raw_png": "生成原稿/27_001.png",
+    "prompt_file": "提示词/27_001.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "27_002",
+    "raw_png": "生成原稿/27_002.png",
+    "prompt_file": "提示词/27_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "27_003",
+    "raw_png": "生成原稿/27_003.png",
+    "prompt_file": "提示词/27_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "27_004",
+    "raw_png": "生成原稿/27_004.png",
+    "prompt_file": "提示词/27_004.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "第48話_10_003",
+    "raw_png": "生成原稿/第48話_10_003.png",
+    "prompt_file": "提示词/第48話_10_003.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "第48話_15_002",
+    "raw_png": "生成原稿/第48話_15_002.png",
+    "prompt_file": "提示词/第48話_15_002.txt",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": "补格_14_湖面",
+    "raw_png": "生成原稿/补格_14_湖面.png",
+    "prompt_file": "提示词/补格_14_湖面.txt",
+    "tool": "built-in image_gen"
+  }
+]

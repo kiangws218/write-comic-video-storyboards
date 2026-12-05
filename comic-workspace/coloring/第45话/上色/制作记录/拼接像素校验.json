@@ -1,0 +1,23 @@
+{
+  "pages_verified": 35,
+  "outside_panel_pixels_unchanged": true,
+  "split_parents_verified": [
+    "12_001",
+    "25_001",
+    "31_001"
+  ],
+  "split_unedited_areas_unchanged": true,
+  "original_retained_panels_exactly_preserved": [
+    "09_001",
+    "09_002",
+    "14_001",
+    "14_003",
+    "15_001",
+    "20_002",
+    "21_001",
+    "21_002",
+    "23_002",
+    "34_002",
+    "35_003"
+  ]
+}

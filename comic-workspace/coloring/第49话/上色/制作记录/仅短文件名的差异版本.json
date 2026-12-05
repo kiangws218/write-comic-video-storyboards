@@ -1,0 +1,22 @@
+[
+  {
+    "source": "07_003.jpg",
+    "aliases": [
+      "07_003.jpg"
+    ],
+    "sha256": "20ab2aa9488abdf386d753d323baa443b075af044ddcbf09e6ddfb24a710162e",
+    "width": 1080,
+    "height": 1045,
+    "status": "pending_environment_confirmation"
+  },
+  {
+    "source": "13_004.jpg",
+    "aliases": [
+      "13_004.jpg"
+    ],
+    "sha256": "872f381b4bdfd08c3274e7ef94dc38f7f2ba389ae2fd93e8cab8563e4e73ae50",
+    "width": 1080,
+    "height": 1050,
+    "status": "pending_environment_confirmation"
+  }
+]

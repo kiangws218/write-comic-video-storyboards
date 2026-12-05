@@ -1,0 +1,1057 @@
+[
+  {
+    "path": "comic-workspace/coloring/第47话/截图/01_001.jpg",
+    "sha256": "8d26e962b0056a7ff3c853133bb7549553434f0f9579f6b68870157346781c12",
+    "bytes": 261699
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/01_002.jpg",
+    "sha256": "6e4a489b4c9e54c3df5887e9b550e2b3b0d567ac4f53755d4af5c71418af87a1",
+    "bytes": 218109
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/02_001.jpg",
+    "sha256": "c0b7bfff785e0cd49070d044950ce151a250d7be8fa108350a5fe040de880196",
+    "bytes": 419071
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/02_002.jpg",
+    "sha256": "cb46d08c8ad213057c48930fae6befbb9650b41b34f65e1d48e108ee0e7162a9",
+    "bytes": 145879
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/02_003.jpg",
+    "sha256": "e564c7ea962993ad2c8370c9e9d886af040f496c66af56f85d527a6bd096c644",
+    "bytes": 272155
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/03_001.jpg",
+    "sha256": "84b68204fae9b5f729c0e5af5cf01557c12cfd931a8f70b71713dac3d8332dd1",
+    "bytes": 139871
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/03_002.jpg",
+    "sha256": "421e2632e4876f380fd677631a28e220c1c00971b111d9be04ff266d17ed2768",
+    "bytes": 297109
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/03_003.jpg",
+    "sha256": "cddc68e5a0dc022433393a7c4a857082ebc5b0b39769111d6a0dcf611a676181",
+    "bytes": 433079
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/04_001.jpg",
+    "sha256": "52931c26283d90fc528983d49e3a41d2f88ab58ac5ddb13aebbd10cd7d484336",
+    "bytes": 349310
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/04_002.jpg",
+    "sha256": "8428479775a1c073f83b460bec2522e59a5774a5af626a61a8ea02ff22ea0962",
+    "bytes": 172287
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/04_003.jpg",
+    "sha256": "0afda33c09ec37c8be12a46ba25714f8b5545294c9f855167691bc65f1e20e5b",
+    "bytes": 187072
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/05_001.jpg",
+    "sha256": "f10e4070ff84107342ccca15d24573cb1ce854176702e474c17cac156f1ebcc0",
+    "bytes": 287925
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/05_002.jpg",
+    "sha256": "dc6ab678175eadcd8cd8b39c67d00b739dab398b37bbc0bab92f7f57b75f859c",
+    "bytes": 52003
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/05_003.jpg",
+    "sha256": "f5f652ba2c2b3433f0e0a555f02814617a378ccc1a689818b1917c0bf895aabc",
+    "bytes": 328912
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/06_001.jpg",
+    "sha256": "974655474358e6ddd91a1a2dc3a11b04caf8d4a83281f2f03020219e2a203bb7",
+    "bytes": 154618
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/06_002.jpg",
+    "sha256": "609386cd6175a9daab5b0ee75b52a011952cfb8b37bf16a2e94e83a9530df01a",
+    "bytes": 391004
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/06_003.jpg",
+    "sha256": "693717d37da20e27ff063a64a885f368414ac71a8de1bbd008405c3e40365959",
+    "bytes": 351121
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/07_001.jpg",
+    "sha256": "75272145b8f275d0afde14cdc5bb11ae3c7340f24be6922f92839722641b877b",
+    "bytes": 348327
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/07_002.jpg",
+    "sha256": "ac68cd0a788cea57d5bc77d2031ce6f61bc51261c9fafd5720bae00bacde5d11",
+    "bytes": 187626
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/07_003.jpg",
+    "sha256": "f662b6673d5e84d34fada5e96011746f575b5977fc8289f15f8af18a68c05445",
+    "bytes": 78476
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/07_004.jpg",
+    "sha256": "16bd60e8340fdd5cf2f8d981cfae697c5d0fd9a63561b47d7073b0712a857f40",
+    "bytes": 414747
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/08_001.jpg",
+    "sha256": "d53c587d0dce7f53685e307dd35ad0fc5a0f34b03f965b0e4be40dc3ae737f11",
+    "bytes": 359817
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/08_002.jpg",
+    "sha256": "3c600e126e1826c06cec0e80bc8e7a1c031b8283942ea81ab47caf9ed333ef6a",
+    "bytes": 165238
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/08_003.jpg",
+    "sha256": "51ac69a2217c2306b5aa7842756d8f5652226995566f2dc559d0d02921d3ed55",
+    "bytes": 50694
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/09_001.jpg",
+    "sha256": "0a54cb20cb1d60b162b7ae22554bef3827f219b574a58f380a84644fc224bb42",
+    "bytes": 482389
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/09_002.jpg",
+    "sha256": "8a8647f00777e7f360afa95e288976fa2fb54cfdca9016cf6c42a97590f6923e",
+    "bytes": 119827
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/10_001.jpg",
+    "sha256": "cfc830ba918f038b443891bd26ffc67a740ae1b620cc266b0a79281cdc18a3b0",
+    "bytes": 190298
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/10_002.jpg",
+    "sha256": "04e3a17d1991a0914f253d7a197420cfd46971a53ff8448d7ce29872b45ee1a7",
+    "bytes": 185117
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/10_003.jpg",
+    "sha256": "6841fe4f6a8bd0f867a699880640b2e5a94d376de76c2b2b6037bed9084c03a5",
+    "bytes": 219929
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/10_004.jpg",
+    "sha256": "4b6c9eecea7d58e5edc9bd8da44decfae3c298c0ef2dc973a215e8c1a70734f9",
+    "bytes": 317076
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/11_001.jpg",
+    "sha256": "15490d0c9ac4a73d0b411bd9aee8da35edef8c53eb4bff288318c665864aba25",
+    "bytes": 338502
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/11_002.jpg",
+    "sha256": "7389ca131ee55117eae31ee3c0268a7445c46de0b37f289da88f71d7b92d6c5b",
+    "bytes": 221044
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/11_003.jpg",
+    "sha256": "c1878c2f16e57c113cfabc12a7ba1b1e7c1470ee04752b081ac5a6a120767597",
+    "bytes": 264945
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/12_001.jpg",
+    "sha256": "9736f2b55cfe4998f26fd2b5c91ec67cb3b65c0baf5a76f1d5b5609d1bd08129",
+    "bytes": 156240
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/12_002.jpg",
+    "sha256": "a82ff0ca209eac01eea1b3842538139f6765920c06e7d69288e38bde37d9a2fa",
+    "bytes": 67674
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/12_003.jpg",
+    "sha256": "050487907a3558aba2ebc8c98eb181211ab4a8f402eea3de9942094612a31ade",
+    "bytes": 457002
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/12_004.jpg",
+    "sha256": "644bc9361179c8796c1d84247978c2e77b60f6a15904a3874f6001734fd2f6c9",
+    "bytes": 311213
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/12_005.jpg",
+    "sha256": "3038d5cf1764b470bd6a75dfa4d20467c38dbc6adca7f803a1bbbc1dfd0436d1",
+    "bytes": 234575
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/13_001.jpg",
+    "sha256": "5591abcda4761176723adfc7b0f96b36726fe749c6d8028d0a1afa411f8ed71a",
+    "bytes": 338541
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/13_002.jpg",
+    "sha256": "5423d2e0e85c555f8235acfecf4f9ed1cbbcc82ff14641090cccf905d6dde08e",
+    "bytes": 95648
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/13_003.jpg",
+    "sha256": "cc02e505be128d6001f701084314bc0faf17fe48bbcb910ed0b630a1e203e60e",
+    "bytes": 170090
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/13_004.jpg",
+    "sha256": "b1d30438b3bc55f665ca8be55b8403f4354d8ff37aca504d168e093719785468",
+    "bytes": 243664
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/13_005.jpg",
+    "sha256": "58780848bd29e186cfeaf30db0c938dcf243e53be363a2f2929b2f86d4970db9",
+    "bytes": 147151
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/14_001.jpg",
+    "sha256": "e9bb67ad18ad6634c4b3023c04e92eef938dbef50a032bba540740e7932b47e2",
+    "bytes": 214175
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/14_002.jpg",
+    "sha256": "1aee7bbb940a32c7e4b1326b73eaa98fd0281bb80bdaca96d6f8ceb85c47b800",
+    "bytes": 277253
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/14_003.jpg",
+    "sha256": "ccae2e6faedea3606f002fe023d49f7bb15a0d2fddb016210e5f2c588745bdb8",
+    "bytes": 254709
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/15_001.jpg",
+    "sha256": "d732cc9f35a697fcaeac707c28eba077f842e885c3cbeae1c0998e90e277a958",
+    "bytes": 325185
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/15_002.jpg",
+    "sha256": "744ae70ee64ed396f4d47a526598a12e2ba4020bd4f663f6a2f2710ef74e2e72",
+    "bytes": 278999
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/15_003.jpg",
+    "sha256": "7362931d81268bffad425f6d46e7cb641b6ed0dd8c16fb4b3410d769f0f085d2",
+    "bytes": 279585
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/16_001.jpg",
+    "sha256": "cd52416206cbe6ee08523b4dc371d5110b0090fe81f8d8b10731e64f63541b8c",
+    "bytes": 145402
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/16_002.jpg",
+    "sha256": "d085f841840f47a4e3b9c76d28f40c97eae00ac65a497a88e258362359564bfa",
+    "bytes": 28944
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/16_003.jpg",
+    "sha256": "75be42cbe87eba852f718f1f35ac0a5217ab026d8c34156903043dab82f0bf09",
+    "bytes": 158580
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/16_004.jpg",
+    "sha256": "a4cd0bbaa2840972694a82bc7f359c50b26c6bf10b2f55cb763b4e3f29ab804a",
+    "bytes": 147466
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/17_001.jpg",
+    "sha256": "071b2dd9636e5957187a7316484b9dd69874f963f815c2c073015f463a855332",
+    "bytes": 92485
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/17_002.jpg",
+    "sha256": "99b14466f9e968b39ba845f0327d0453778d1a448c2d7f54f297f86a981c08cd",
+    "bytes": 350972
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/17_003.jpg",
+    "sha256": "47787f4a7108a51692f99678c3c97902343ea1b34638362cdc5ac056933eefb7",
+    "bytes": 165978
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/18_001.jpg",
+    "sha256": "70c9ca622fd51f258115bea74b0399f28bf8f57df56b8e47efd432e40d3e22ef",
+    "bytes": 339495
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/18_002.jpg",
+    "sha256": "ae1633af373d031a9ff8c109d1ae8d502ad29d4b8b2027b3f264ccf692cc88ad",
+    "bytes": 403663
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/18_003.jpg",
+    "sha256": "b21652af23e45b262e0c97809b949c9103364ea423bef3319c8c4d44c0f7c4c7",
+    "bytes": 88207
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/19_001.jpg",
+    "sha256": "672870f67769bf3d3fe711dd1daa46b9e8b7d47073d5983b00928c79603fb923",
+    "bytes": 65655
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/19_002.jpg",
+    "sha256": "01f262877f25455495865ed2e79ed92488942c213e836f54617edc9382b2a8de",
+    "bytes": 147074
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/19_003.jpg",
+    "sha256": "bd525a19a74de3cfa56da0b0e3f3d95c97ac7b7039a62377817eddf90a436445",
+    "bytes": 221866
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/19_004.jpg",
+    "sha256": "43519005387364d6e75d13fd92ba3bd47b8542b2b08caf8d5edafbd2ecd2acb9",
+    "bytes": 306090
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/20_001.jpg",
+    "sha256": "10ff1f0026c3724228c6927178bc8af5261b4fbc64f9fecd28a2b2c8a7c7efd8",
+    "bytes": 255852
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/20_002.jpg",
+    "sha256": "94b795cdaa6dfd888c7399a9f94c701ea1bbef2832ddee64c01c053caf548b25",
+    "bytes": 276839
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/20_003.jpg",
+    "sha256": "59dc00185d644f7dd71f163f53649762faa1fda8269590fdc630fbd021b3a8f9",
+    "bytes": 244161
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/21_001.jpg",
+    "sha256": "4c62a58211c16ede9d10409e3d5188dddbd7d241b8434693c6d27b038ef390a0",
+    "bytes": 115837
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/21_002.jpg",
+    "sha256": "deea8264d8b285fabfb752a7840b10c44e0098f22ca5a8e3a4aeee3a0a0208fa",
+    "bytes": 111439
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/21_003.jpg",
+    "sha256": "43f99b5d9043b6c77d401192a1e44932fa9cfdfaa3b8dc7aeca62f136df4f4e0",
+    "bytes": 311453
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/21_004.jpg",
+    "sha256": "f86cb70512b1706f0c1a4c4cfdc5acfd3dd088ca38ffc932b071cdde977a7c32",
+    "bytes": 127717
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/22_001.jpg",
+    "sha256": "4202f1d79891cf0e131c3660c0107ade49aa416ba39f51044df8f0d07271ebb7",
+    "bytes": 211878
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/22_002.jpg",
+    "sha256": "28a92c7f11d516c9774c50f4ef160087b25dfbcef4c8a843d4d2c2f10c2a060b",
+    "bytes": 215526
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/22_003.jpg",
+    "sha256": "719af8a52be38d47e4e85d15a71414ef48ccc5769765f2eca7d6013e1d037935",
+    "bytes": 139055
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/23_001.jpg",
+    "sha256": "6e6d328b6b9b9f6f8cba0f399ce4fa4a54fe56e9e192048daab7d43216a991b8",
+    "bytes": 83069
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/23_002.jpg",
+    "sha256": "097b5284cc81619ce4edf93edef97a59de1ef0c1d74abd9d0e24df4be8e64729",
+    "bytes": 403781
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/23_003.jpg",
+    "sha256": "3d92def7cd64ccedfed5adb1dcc673b99ec5927a5839d55a5cb8d925be949c82",
+    "bytes": 236896
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/24_001.jpg",
+    "sha256": "285304913d962f07d1131d59b311550712ee3f73da36f1c9aad166b71bbce628",
+    "bytes": 207813
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/24_002.jpg",
+    "sha256": "e7fec6bfcbf377272cc2dc94ba4ea936c50ba102191bb2274c6e9ccb424e2033",
+    "bytes": 150185
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/24_003.jpg",
+    "sha256": "30f64a3898cd40d9c74dae8bdfc7cb506e910a9e8995b9e5832b08f7f338d63a",
+    "bytes": 132350
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/24_004.jpg",
+    "sha256": "b3b00d1b4007dc2670ec15c38e354d8a636f6890352a61e64de0b3983c400178",
+    "bytes": 203944
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/25_001.jpg",
+    "sha256": "03a98b616bcb92142f989d3be29c11f6f7a444d85e7eb1296b46fa1c973e1e1c",
+    "bytes": 310196
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/25_002.jpg",
+    "sha256": "d4177637c0c4daac79a5e306449cd2cf47609c5236127f76bd4801c78895f784",
+    "bytes": 198056
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/26_001.jpg",
+    "sha256": "eb7dc4d15b66441f9e75d07d7d47d71a82c347d243585d8e95cfdcfc36f741c1",
+    "bytes": 582991
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/27_001.jpg",
+    "sha256": "89e7eab8a7b02e65a1891816623dfc8b935a14d8dbfa11aba839cbe9714f1818",
+    "bytes": 689561
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/27_002.jpg",
+    "sha256": "68ac873b46a8de4e9ee320362c0005b121b348d007e69209e051d1b76bf07dc7",
+    "bytes": 249093
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/27_003.jpg",
+    "sha256": "be9bf344437747676e9700f9bd2e2e89c978a58dbf7cec61149c2147691e8031",
+    "bytes": 190547
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/28_001.jpg",
+    "sha256": "218320a3fcb085eea346d65b91384ae44566c487aa86b22372fcc9036cb6a9d7",
+    "bytes": 99999
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/28_002.jpg",
+    "sha256": "215c2df57197b5639bec904cd3d61003bd262d941d5131269ec85bd30332c356",
+    "bytes": 393064
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/28_003.jpg",
+    "sha256": "ea7f065057cef710030134942d4bf50dd1701234717fd5244717a897ac2b4d67",
+    "bytes": 128171
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/29_001.jpg",
+    "sha256": "623d1d2eb1cc0d7a3bf2dd9714facea3ad28dfff39fbca8312de8d3156e2831f",
+    "bytes": 891296
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_01_001.jpg",
+    "sha256": "8d26e962b0056a7ff3c853133bb7549553434f0f9579f6b68870157346781c12",
+    "bytes": 261699
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_01_002.jpg",
+    "sha256": "6e4a489b4c9e54c3df5887e9b550e2b3b0d567ac4f53755d4af5c71418af87a1",
+    "bytes": 218109
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_02_001.jpg",
+    "sha256": "c0b7bfff785e0cd49070d044950ce151a250d7be8fa108350a5fe040de880196",
+    "bytes": 419071
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_02_002.jpg",
+    "sha256": "cb46d08c8ad213057c48930fae6befbb9650b41b34f65e1d48e108ee0e7162a9",
+    "bytes": 145879
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_02_003.jpg",
+    "sha256": "e564c7ea962993ad2c8370c9e9d886af040f496c66af56f85d527a6bd096c644",
+    "bytes": 272155
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_03_001.jpg",
+    "sha256": "84b68204fae9b5f729c0e5af5cf01557c12cfd931a8f70b71713dac3d8332dd1",
+    "bytes": 139871
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_03_002.jpg",
+    "sha256": "421e2632e4876f380fd677631a28e220c1c00971b111d9be04ff266d17ed2768",
+    "bytes": 297109
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_03_003.jpg",
+    "sha256": "cddc68e5a0dc022433393a7c4a857082ebc5b0b39769111d6a0dcf611a676181",
+    "bytes": 433079
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_04_001.jpg",
+    "sha256": "52931c26283d90fc528983d49e3a41d2f88ab58ac5ddb13aebbd10cd7d484336",
+    "bytes": 349310
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_04_002.jpg",
+    "sha256": "8428479775a1c073f83b460bec2522e59a5774a5af626a61a8ea02ff22ea0962",
+    "bytes": 172287
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_04_003.jpg",
+    "sha256": "0afda33c09ec37c8be12a46ba25714f8b5545294c9f855167691bc65f1e20e5b",
+    "bytes": 187072
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_05_001.jpg",
+    "sha256": "f10e4070ff84107342ccca15d24573cb1ce854176702e474c17cac156f1ebcc0",
+    "bytes": 287925
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_05_002.jpg",
+    "sha256": "dc6ab678175eadcd8cd8b39c67d00b739dab398b37bbc0bab92f7f57b75f859c",
+    "bytes": 52003
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_05_003.jpg",
+    "sha256": "f5f652ba2c2b3433f0e0a555f02814617a378ccc1a689818b1917c0bf895aabc",
+    "bytes": 328912
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_06_001.jpg",
+    "sha256": "974655474358e6ddd91a1a2dc3a11b04caf8d4a83281f2f03020219e2a203bb7",
+    "bytes": 154618
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_06_002.jpg",
+    "sha256": "609386cd6175a9daab5b0ee75b52a011952cfb8b37bf16a2e94e83a9530df01a",
+    "bytes": 391004
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_06_003.jpg",
+    "sha256": "693717d37da20e27ff063a64a885f368414ac71a8de1bbd008405c3e40365959",
+    "bytes": 351121
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_07_001.jpg",
+    "sha256": "75272145b8f275d0afde14cdc5bb11ae3c7340f24be6922f92839722641b877b",
+    "bytes": 348327
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_07_002.jpg",
+    "sha256": "ac68cd0a788cea57d5bc77d2031ce6f61bc51261c9fafd5720bae00bacde5d11",
+    "bytes": 187626
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_07_003.jpg",
+    "sha256": "f662b6673d5e84d34fada5e96011746f575b5977fc8289f15f8af18a68c05445",
+    "bytes": 78476
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_07_004.jpg",
+    "sha256": "16bd60e8340fdd5cf2f8d981cfae697c5d0fd9a63561b47d7073b0712a857f40",
+    "bytes": 414747
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_08_001.jpg",
+    "sha256": "d53c587d0dce7f53685e307dd35ad0fc5a0f34b03f965b0e4be40dc3ae737f11",
+    "bytes": 359817
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_08_002.jpg",
+    "sha256": "3c600e126e1826c06cec0e80bc8e7a1c031b8283942ea81ab47caf9ed333ef6a",
+    "bytes": 165238
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_08_003.jpg",
+    "sha256": "51ac69a2217c2306b5aa7842756d8f5652226995566f2dc559d0d02921d3ed55",
+    "bytes": 50694
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_09_001.jpg",
+    "sha256": "0a54cb20cb1d60b162b7ae22554bef3827f219b574a58f380a84644fc224bb42",
+    "bytes": 482389
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_09_002.jpg",
+    "sha256": "8a8647f00777e7f360afa95e288976fa2fb54cfdca9016cf6c42a97590f6923e",
+    "bytes": 119827
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_10_001.jpg",
+    "sha256": "cfc830ba918f038b443891bd26ffc67a740ae1b620cc266b0a79281cdc18a3b0",
+    "bytes": 190298
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_10_002.jpg",
+    "sha256": "04e3a17d1991a0914f253d7a197420cfd46971a53ff8448d7ce29872b45ee1a7",
+    "bytes": 185117
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_10_003.jpg",
+    "sha256": "6841fe4f6a8bd0f867a699880640b2e5a94d376de76c2b2b6037bed9084c03a5",
+    "bytes": 219929
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_10_004.jpg",
+    "sha256": "4b6c9eecea7d58e5edc9bd8da44decfae3c298c0ef2dc973a215e8c1a70734f9",
+    "bytes": 317076
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_11_001.jpg",
+    "sha256": "15490d0c9ac4a73d0b411bd9aee8da35edef8c53eb4bff288318c665864aba25",
+    "bytes": 338502
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_11_002.jpg",
+    "sha256": "7389ca131ee55117eae31ee3c0268a7445c46de0b37f289da88f71d7b92d6c5b",
+    "bytes": 221044
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_11_003.jpg",
+    "sha256": "c1878c2f16e57c113cfabc12a7ba1b1e7c1470ee04752b081ac5a6a120767597",
+    "bytes": 264945
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_12_001.jpg",
+    "sha256": "9736f2b55cfe4998f26fd2b5c91ec67cb3b65c0baf5a76f1d5b5609d1bd08129",
+    "bytes": 156240
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_12_002.jpg",
+    "sha256": "a82ff0ca209eac01eea1b3842538139f6765920c06e7d69288e38bde37d9a2fa",
+    "bytes": 67674
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_12_003.jpg",
+    "sha256": "050487907a3558aba2ebc8c98eb181211ab4a8f402eea3de9942094612a31ade",
+    "bytes": 457002
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_12_004.jpg",
+    "sha256": "644bc9361179c8796c1d84247978c2e77b60f6a15904a3874f6001734fd2f6c9",
+    "bytes": 311213
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_12_005.jpg",
+    "sha256": "3038d5cf1764b470bd6a75dfa4d20467c38dbc6adca7f803a1bbbc1dfd0436d1",
+    "bytes": 234575
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_13_001.jpg",
+    "sha256": "5591abcda4761176723adfc7b0f96b36726fe749c6d8028d0a1afa411f8ed71a",
+    "bytes": 338541
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_13_002.jpg",
+    "sha256": "5423d2e0e85c555f8235acfecf4f9ed1cbbcc82ff14641090cccf905d6dde08e",
+    "bytes": 95648
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_13_003.jpg",
+    "sha256": "cc02e505be128d6001f701084314bc0faf17fe48bbcb910ed0b630a1e203e60e",
+    "bytes": 170090
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_13_004.jpg",
+    "sha256": "b1d30438b3bc55f665ca8be55b8403f4354d8ff37aca504d168e093719785468",
+    "bytes": 243664
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_13_005.jpg",
+    "sha256": "58780848bd29e186cfeaf30db0c938dcf243e53be363a2f2929b2f86d4970db9",
+    "bytes": 147151
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_14_001.jpg",
+    "sha256": "e9bb67ad18ad6634c4b3023c04e92eef938dbef50a032bba540740e7932b47e2",
+    "bytes": 214175
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_14_002.jpg",
+    "sha256": "1aee7bbb940a32c7e4b1326b73eaa98fd0281bb80bdaca96d6f8ceb85c47b800",
+    "bytes": 277253
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_14_003.jpg",
+    "sha256": "ccae2e6faedea3606f002fe023d49f7bb15a0d2fddb016210e5f2c588745bdb8",
+    "bytes": 254709
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_15_001.jpg",
+    "sha256": "d732cc9f35a697fcaeac707c28eba077f842e885c3cbeae1c0998e90e277a958",
+    "bytes": 325185
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_15_002.jpg",
+    "sha256": "744ae70ee64ed396f4d47a526598a12e2ba4020bd4f663f6a2f2710ef74e2e72",
+    "bytes": 278999
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_15_003.jpg",
+    "sha256": "7362931d81268bffad425f6d46e7cb641b6ed0dd8c16fb4b3410d769f0f085d2",
+    "bytes": 279585
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_16_001.jpg",
+    "sha256": "cd52416206cbe6ee08523b4dc371d5110b0090fe81f8d8b10731e64f63541b8c",
+    "bytes": 145402
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_16_002.jpg",
+    "sha256": "d085f841840f47a4e3b9c76d28f40c97eae00ac65a497a88e258362359564bfa",
+    "bytes": 28944
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_16_003.jpg",
+    "sha256": "75be42cbe87eba852f718f1f35ac0a5217ab026d8c34156903043dab82f0bf09",
+    "bytes": 158580
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_16_004.jpg",
+    "sha256": "a4cd0bbaa2840972694a82bc7f359c50b26c6bf10b2f55cb763b4e3f29ab804a",
+    "bytes": 147466
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_17_001.jpg",
+    "sha256": "071b2dd9636e5957187a7316484b9dd69874f963f815c2c073015f463a855332",
+    "bytes": 92485
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_17_002.jpg",
+    "sha256": "99b14466f9e968b39ba845f0327d0453778d1a448c2d7f54f297f86a981c08cd",
+    "bytes": 350972
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_17_003.jpg",
+    "sha256": "47787f4a7108a51692f99678c3c97902343ea1b34638362cdc5ac056933eefb7",
+    "bytes": 165978
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_18_001.jpg",
+    "sha256": "70c9ca622fd51f258115bea74b0399f28bf8f57df56b8e47efd432e40d3e22ef",
+    "bytes": 339495
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_18_002.jpg",
+    "sha256": "ae1633af373d031a9ff8c109d1ae8d502ad29d4b8b2027b3f264ccf692cc88ad",
+    "bytes": 403663
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_18_003.jpg",
+    "sha256": "b21652af23e45b262e0c97809b949c9103364ea423bef3319c8c4d44c0f7c4c7",
+    "bytes": 88207
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_19_001.jpg",
+    "sha256": "672870f67769bf3d3fe711dd1daa46b9e8b7d47073d5983b00928c79603fb923",
+    "bytes": 65655
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_19_002.jpg",
+    "sha256": "01f262877f25455495865ed2e79ed92488942c213e836f54617edc9382b2a8de",
+    "bytes": 147074
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_19_003.jpg",
+    "sha256": "bd525a19a74de3cfa56da0b0e3f3d95c97ac7b7039a62377817eddf90a436445",
+    "bytes": 221866
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_19_004.jpg",
+    "sha256": "43519005387364d6e75d13fd92ba3bd47b8542b2b08caf8d5edafbd2ecd2acb9",
+    "bytes": 306090
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_20_001.jpg",
+    "sha256": "10ff1f0026c3724228c6927178bc8af5261b4fbc64f9fecd28a2b2c8a7c7efd8",
+    "bytes": 255852
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_20_002.jpg",
+    "sha256": "94b795cdaa6dfd888c7399a9f94c701ea1bbef2832ddee64c01c053caf548b25",
+    "bytes": 276839
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_20_003.jpg",
+    "sha256": "59dc00185d644f7dd71f163f53649762faa1fda8269590fdc630fbd021b3a8f9",
+    "bytes": 244161
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_21_001.jpg",
+    "sha256": "4c62a58211c16ede9d10409e3d5188dddbd7d241b8434693c6d27b038ef390a0",
+    "bytes": 115837
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_21_002.jpg",
+    "sha256": "deea8264d8b285fabfb752a7840b10c44e0098f22ca5a8e3a4aeee3a0a0208fa",
+    "bytes": 111439
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_21_003.jpg",
+    "sha256": "43f99b5d9043b6c77d401192a1e44932fa9cfdfaa3b8dc7aeca62f136df4f4e0",
+    "bytes": 311453
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_21_004.jpg",
+    "sha256": "f86cb70512b1706f0c1a4c4cfdc5acfd3dd088ca38ffc932b071cdde977a7c32",
+    "bytes": 127717
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_22_001.jpg",
+    "sha256": "4202f1d79891cf0e131c3660c0107ade49aa416ba39f51044df8f0d07271ebb7",
+    "bytes": 211878
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_22_002.jpg",
+    "sha256": "28a92c7f11d516c9774c50f4ef160087b25dfbcef4c8a843d4d2c2f10c2a060b",
+    "bytes": 215526
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_22_003.jpg",
+    "sha256": "719af8a52be38d47e4e85d15a71414ef48ccc5769765f2eca7d6013e1d037935",
+    "bytes": 139055
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_23_001.jpg",
+    "sha256": "6e6d328b6b9b9f6f8cba0f399ce4fa4a54fe56e9e192048daab7d43216a991b8",
+    "bytes": 83069
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_23_002.jpg",
+    "sha256": "097b5284cc81619ce4edf93edef97a59de1ef0c1d74abd9d0e24df4be8e64729",
+    "bytes": 403781
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_23_003.jpg",
+    "sha256": "3d92def7cd64ccedfed5adb1dcc673b99ec5927a5839d55a5cb8d925be949c82",
+    "bytes": 236896
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_23_004.jpg",
+    "sha256": "b1e1084ebe4d56086187e1734072c31abaa7912300caa1a1473c54b4bd286942",
+    "bytes": 106627
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_24_001.jpg",
+    "sha256": "285304913d962f07d1131d59b311550712ee3f73da36f1c9aad166b71bbce628",
+    "bytes": 207813
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_24_002.jpg",
+    "sha256": "e7fec6bfcbf377272cc2dc94ba4ea936c50ba102191bb2274c6e9ccb424e2033",
+    "bytes": 150185
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_24_003.jpg",
+    "sha256": "30f64a3898cd40d9c74dae8bdfc7cb506e910a9e8995b9e5832b08f7f338d63a",
+    "bytes": 132350
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_24_004.jpg",
+    "sha256": "b3b00d1b4007dc2670ec15c38e354d8a636f6890352a61e64de0b3983c400178",
+    "bytes": 203944
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_25_001.jpg",
+    "sha256": "03a98b616bcb92142f989d3be29c11f6f7a444d85e7eb1296b46fa1c973e1e1c",
+    "bytes": 310196
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_25_002.jpg",
+    "sha256": "d4177637c0c4daac79a5e306449cd2cf47609c5236127f76bd4801c78895f784",
+    "bytes": 198056
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_25_003.jpg",
+    "sha256": "7c787dbc52ef54b88ea8ffb9584a983d197814f5449e0eb7bfc50ad65ee43eb8",
+    "bytes": 25145
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_26_001.jpg",
+    "sha256": "eb7dc4d15b66441f9e75d07d7d47d71a82c347d243585d8e95cfdcfc36f741c1",
+    "bytes": 582991
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_27_001.jpg",
+    "sha256": "89e7eab8a7b02e65a1891816623dfc8b935a14d8dbfa11aba839cbe9714f1818",
+    "bytes": 689561
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_27_002.jpg",
+    "sha256": "68ac873b46a8de4e9ee320362c0005b121b348d007e69209e051d1b76bf07dc7",
+    "bytes": 249093
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_27_003.jpg",
+    "sha256": "be9bf344437747676e9700f9bd2e2e89c978a58dbf7cec61149c2147691e8031",
+    "bytes": 190547
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_28_001.jpg",
+    "sha256": "218320a3fcb085eea346d65b91384ae44566c487aa86b22372fcc9036cb6a9d7",
+    "bytes": 99999
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_28_002.jpg",
+    "sha256": "215c2df57197b5639bec904cd3d61003bd262d941d5131269ec85bd30332c356",
+    "bytes": 393064
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_28_003.jpg",
+    "sha256": "ea7f065057cef710030134942d4bf50dd1701234717fd5244717a897ac2b4d67",
+    "bytes": 128171
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/截图/第47話_29_001.jpg",
+    "sha256": "623d1d2eb1cc0d7a3bf2dd9714facea3ad28dfff39fbca8312de8d3156e2831f",
+    "bytes": 891296
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/01.jpg",
+    "sha256": "0227c8e24b6d813581baf2ad6bac7fe15985422d6978a3bae8b6264703d59aaf",
+    "bytes": 317896
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/02.jpg",
+    "sha256": "f35176db2d2d8f6ccb3bdfa0c09514d9313c6d2d309b05264b46ce0273416c7f",
+    "bytes": 499314
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/03.jpg",
+    "sha256": "cce9e2f08b981e04e6e7893f6e805fbba4092e4dfcc90f6eca2c9bee41b162ce",
+    "bytes": 526556
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/04.jpg",
+    "sha256": "6d6e5e606ceb0dc08a570d6cda420b1a84894b69bd2b3f40d20dda5e97c93b10",
+    "bytes": 429186
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/05.jpg",
+    "sha256": "e73e1cecb2a1ece556da98044300466d01e089d079331f27d6a9e3139f91dcc4",
+    "bytes": 418271
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/06.jpg",
+    "sha256": "b98969310a601d88c6f389756df307c4969ec389eb71ce907740d1debd93e253",
+    "bytes": 521372
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/07.jpg",
+    "sha256": "af5631c707513ed8556fc4846c28ba59f062365c340909719d7f0a5828a8ce75",
+    "bytes": 602491
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/08.jpg",
+    "sha256": "9871c14b2e6ac997040d80b09296f881dc8fcca4e59b721c29308d7ad180dc8e",
+    "bytes": 353569
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/09.jpg",
+    "sha256": "5c96422ce49b9a0eef7e0c8a86651fb480013135798a74dc37832dfc5352166d",
+    "bytes": 377808
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/10.jpg",
+    "sha256": "45302e02236ce1bf7275a2fe06bc78dadec9acce94e64d2d13e75da5ab22146f",
+    "bytes": 552832
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/11.jpg",
+    "sha256": "3dae55ecee73345fb8aa75c39c383c76b1dd3328c222cc0cccfd65572c0e01e7",
+    "bytes": 510398
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/12.jpg",
+    "sha256": "5e48c628407aed7bf0aad0be0836c3f18f570aaa470530f3bcb79e347272e4b4",
+    "bytes": 749634
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/13.jpg",
+    "sha256": "2ffb1faaf07ca56b245e1e90f5876522b47ee8e031ddf294ea77ae07af6ba457",
+    "bytes": 607661
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/14.jpg",
+    "sha256": "f4f98be6df766802972d96900c70e623c129491772198d8fa4462341ae5301b0",
+    "bytes": 457184
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/15.jpg",
+    "sha256": "382e4517599a1b094e4efa4ac8c637f0f351b8fa02512761b2f032c9f7e56db6",
+    "bytes": 559488
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/16.jpg",
+    "sha256": "49a55569add17a02bd2b8b59e3fb6b746e76e8e15b49fc652b7a8d50eefe60f2",
+    "bytes": 288022
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/17.jpg",
+    "sha256": "1f7a490d2cd4d16e1a5b990b8fa2ba1018aafe6053d13610848e83fda88bffe1",
+    "bytes": 372121
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/18.jpg",
+    "sha256": "8fb9ab7af8a94ac8cbd90576ca77c39658bd6f4d978d38773228799c0a5e4cec",
+    "bytes": 524367
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/19.jpg",
+    "sha256": "a3706187a98a51e8c8cf188f12cca9282a9f3577fb61116d5c905fdb79258787",
+    "bytes": 461407
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/20.jpg",
+    "sha256": "a376f6275790479611eee8b944bca8805153797cf699572b04a388dc41a02647",
+    "bytes": 471994
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/21.jpg",
+    "sha256": "e1c4f607961586dc29ed78e5b76f3bd254055d56c3c2af405350965fb1cc3494",
+    "bytes": 390937
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/22.jpg",
+    "sha256": "202e2de19ab5e78c2106f7167352fdaf9bcf4bf68f41ace5d2291b447de7d658",
+    "bytes": 349580
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/23.jpg",
+    "sha256": "db73fb61bc3512a2d63cde1433dd37cd08e87ad1ad56f5085539c1f8e11917f5",
+    "bytes": 513681
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/24.jpg",
+    "sha256": "889b94e0202268574b10346632e430980ec7f517ad984e2263e2c1f8a6db9d9d",
+    "bytes": 424153
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/25.jpg",
+    "sha256": "14c7fe27fd34d5ab5d3d88553011fec85afc3b13acbec08ab8012dd0fde2bca3",
+    "bytes": 337734
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/26.jpg",
+    "sha256": "861dff1bba274ad23585f6a27d0114c3461642da97ed51ce9a2990a1d66370aa",
+    "bytes": 363065
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/27.jpg",
+    "sha256": "db5fbaf6b58163fa8596acd8f595368dadc92b579349fafc421e3b9ed93977eb",
+    "bytes": 691573
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/28.jpg",
+    "sha256": "413208326984b4e18f18e1b8831f49a1bab281f5157efb52871192f60abba0d0",
+    "bytes": 361828
+  },
+  {
+    "path": "comic-workspace/coloring/第47话/条漫/29.jpg",
+    "sha256": "b29b9edf5392d1759146a5c8443c0b78dc93fa4c0c9bb9ebfee53b84bac9cba9",
+    "bytes": 534337
+  }
+]

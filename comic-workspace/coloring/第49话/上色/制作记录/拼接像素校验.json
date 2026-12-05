@@ -1,0 +1,19 @@
+{
+  "pages_verified": 28,
+  "outside_panel_pixels_unchanged": true,
+  "split_parents_verified": [
+    "02_001",
+    "04_001",
+    "09_001"
+  ],
+  "split_unedited_areas_unchanged": true,
+  "original_retained_panels_exactly_preserved": [
+    "06_004",
+    "07_002",
+    "09_002",
+    "15_002",
+    "24_002",
+    "25_001",
+    "26_003"
+  ]
+}

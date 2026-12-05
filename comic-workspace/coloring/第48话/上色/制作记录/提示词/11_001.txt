@@ -1,0 +1,4 @@
+Use case: precise-object-edit. 编辑目标为图1原尺寸漫画。其余图片仅提供指定角色身份与配色，不使用参考展示姿势、不添加参考服装到原图没有的部位。只上色；严格保留原线稿、眼型、表情、姿势、接触方式、人物位置比例、手指、构图、画面长宽比、分格、原全部文字、所有白色气泡、白色页边与原黑色转场。无新增边框、无扩画、无裁剪、无改写对白、无新人物物件。专业日漫/韩漫平涂赛璐璐着色，轮廓清晰，细腻柔和阴影；底色自然，皮肤不过紫。已有景物只按场景着色；抽象灰底可用克制的蓝紫/青色/淡粉情绪渐变，保留白色气泡。输出完整PNG，尽可能保持原尺寸。 IMPORTANT: This is colorization of locked original line art, not a redraw. Apply a color layer to the exact existing drawing. Preserve every original contour and backdrop structure. Do not add windows, buildings, trees, clothing details or new textures that are absent from the source. Original simple empty backgrounds may receive only a flat color or gentle gradient, without newly invented scenery.
+本格：超宽小格，左慧珍金发红色虹膜、白兔耳，右侧青的银白长发和原手部局部；保留速度线和全部气泡。
+角色：青：银白长发、红色虹膜黑瞳白眼白、尖耳，蓝色上衣、白色领结/领带与白裙；保留当格实际衣装。 慧珍：金色长发、白兔耳浅粉内耳、红色虹膜黑瞳白眼白，粉内搭、棕色浅毛领外套。
+环境：现实主线，野外多云白天，远处深绿森林，蓝青色云天与淡紫环境光；保持可读的肤色、服装底色。

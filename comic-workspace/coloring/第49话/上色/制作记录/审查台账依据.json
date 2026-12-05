@@ -1,0 +1,99 @@
+{
+  "updated_date": "2026-12-05",
+  "chapter": {
+    "chapter": 49,
+    "completed_date": "2026-11-30",
+    "review_related_uncolored_total": 4,
+    "tool_blocked_count": 3,
+    "content_restriction_not_submitted_count": 1,
+    "items": [
+      {
+        "chapter": 49,
+        "panel_id": "06_004",
+        "canonical_id": "第49話_06_004",
+        "source_file": "第49話_06_004.jpg",
+        "delivery_file": "第49話_06_004.png",
+        "page": 6,
+        "processing_job_id": "06_004",
+        "classification": "tool_blocked",
+        "submitted_to_image_tool": true,
+        "reason": "内置Image实际拦截，所属原格保留原黑白，未重复提交。",
+        "tool_stage": "output",
+        "tool_category": "sexual",
+        "tool_label": "sexual",
+        "tool_request_id": "4dbf1206-f52e-4a35-b270-3cf8dd463f48",
+        "tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 4dbf1206-f52e-4a35-b270-3cf8dd463f48. safety_violations=[sexual].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"sexual\\\"\\n      ]\\n    }\\n  }\\n}\")",
+        "status": "retained_original_monochrome",
+        "scope_note": "整格保留原黑白。"
+      },
+      {
+        "chapter": 49,
+        "panel_id": "07_002",
+        "canonical_id": "第49話_07_002",
+        "source_file": "第49話_07_002.jpg",
+        "delivery_file": "第49話_07_002.png",
+        "page": 7,
+        "processing_job_id": "07_002",
+        "classification": "content_restriction_not_submitted",
+        "submitted_to_image_tool": false,
+        "reason": "露出性器官的画面，依既定方案保留原黑白，未提交Image工具，不改画遮挡。",
+        "tool_stage": null,
+        "tool_category": null,
+        "tool_label": null,
+        "tool_request_id": null,
+        "tool_error": null,
+        "status": "retained_original_monochrome",
+        "scope_note": "整格保留原黑白。"
+      },
+      {
+        "chapter": 49,
+        "panel_id": "09_002",
+        "canonical_id": "第49話_09_002",
+        "source_file": "第49話_09_002.jpg",
+        "delivery_file": "第49話_09_002.png",
+        "page": 9,
+        "processing_job_id": "09_002",
+        "classification": "tool_blocked",
+        "submitted_to_image_tool": true,
+        "reason": "内置Image实际拦截，所属原格保留原黑白，未重复提交。",
+        "tool_stage": "output",
+        "tool_category": "violence",
+        "tool_label": "violence",
+        "tool_request_id": "3a6b1865-9eca-4036-b51c-5c178195c4d0",
+        "tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 3a6b1865-9eca-4036-b51c-5c178195c4d0. safety_violations=[violence].\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"violence\\\"\\n      ]\\n    }\\n  }\\n}\")",
+        "status": "retained_original_monochrome",
+        "scope_note": "整格保留原黑白。"
+      },
+      {
+        "chapter": 49,
+        "panel_id": "15_002",
+        "canonical_id": "第49話_15_002",
+        "source_file": "第49話_15_002.jpg",
+        "delivery_file": "第49話_15_002.png",
+        "page": 15,
+        "processing_job_id": "15_002",
+        "classification": "tool_blocked",
+        "submitted_to_image_tool": true,
+        "reason": "原彩稿把青咬指特写误画为肢体；按正确咬指内容修订时Image实际拦截，移除错误彩稿并恢复原黑白，未重复提交。",
+        "tool_stage": "output",
+        "tool_category": "other",
+        "tool_label": null,
+        "tool_request_id": "2acf8680-c175-44f0-883d-82062b18cc4f",
+        "tool_error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 2acf8680-c175-44f0-883d-82062b18cc4f.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+        "status": "retained_original_monochrome",
+        "scope_note": "整格保留原黑白。"
+      }
+    ],
+    "non_review_user_skipped_panels": [],
+    "source_record_paths": [
+      "第49话/上色/制作记录/校验结果.json",
+      "第49话/上色/制作记录/黑白例外.json",
+      "第49话/上色/制作记录/正式单格映射.json"
+    ],
+    "source_record_sha256": {
+      "校验结果.json": "fd6118f67d9711d65d146a5e1d8754a8f5fb7d98122afe65b051b5530271232a",
+      "黑白例外.json": "66e0f27a8761b53a8f13e37b59d97a7fea1d682cf04caf7916217c6ffe92b4df",
+      "正式单格映射.json": "d283e1047be77f66dc2f95bdc22eb69d2be38e81b0c8eac9c27bea8bf926d3f0"
+    }
+  }
+}

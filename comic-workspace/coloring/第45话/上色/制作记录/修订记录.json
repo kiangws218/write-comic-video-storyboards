@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "reason": "用户指出宥真鱼身应为人设浅冰蓝；纠正此前错误粉色提示词",
+  "ids": [
+    "19_001",
+    "19_002",
+    "22_003"
+  ],
+  "pages": [
+    "19",
+    "22"
+  ],
+  "reference": "宥珍.png",
+  "tool": "built-in image_gen",
+  "visual_review_passed": true,
+  "all_storage_on_D": true,
+  "sources_verified_unchanged": true,
+  "other_panels_verified_unchanged": true
+}

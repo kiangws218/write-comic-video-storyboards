@@ -1,0 +1,15 @@
+[
+  {
+    "id": "16_sky",
+    "original_name": "16_补充天空.png",
+    "delivery_name": "第46話_16_补充天空.png",
+    "page": "16.jpg",
+    "x": 0,
+    "y": 2332,
+    "width": 1080,
+    "height": 148,
+    "source_path": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第46话\\上色\\制作记录\\切分源图\\16_补充天空.png",
+    "environment_confirmed": "court",
+    "reason": "原截图遗漏的天空横带，从原条漫原坐标提取。"
+  }
+]

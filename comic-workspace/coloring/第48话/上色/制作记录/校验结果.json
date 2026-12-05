@@ -1,0 +1,606 @@
+{
+  "source_panels_by_original_names": 93,
+  "supplementary_lake_panel": 1,
+  "delivered_panel_pngs": 88,
+  "colored_panels": 86,
+  "retained_monochrome_panels": [
+    "第48話_25_001.png"
+  ],
+  "text_only_original_pngs": 1,
+  "strip_pngs": 27,
+  "user_skipped_panels": [
+    "第48話_06_003.png",
+    "第48話_06_004.png",
+    "第48話_07_001.png",
+    "第48話_07_002.png",
+    "第48話_07_003.png",
+    "第48話_07_004.png"
+  ],
+  "strip_placeholder_pages": [
+    "06.png",
+    "07.png"
+  ],
+  "unexpected_missing_panels": [],
+  "all_png_dimensions_match_sources": true,
+  "tool": "built-in image_gen",
+  "visual_review": "All colored contact sheets and 27 assembled strip layouts reviewed",
+  "source_files_verified_unchanged": 213,
+  "completed_date": "2026-11-17",
+  "files": [
+    {
+      "file": "逐格/第48話_01_001.png",
+      "bytes": 2018834,
+      "sha256": "4a55984201c9cade6adb99271ef948ee09813c7c8c4d2c84371c41e4beae8d14"
+    },
+    {
+      "file": "逐格/第48話_01_002.png",
+      "bytes": 110864,
+      "sha256": "e1351b85722e480376cbdbc21edb0d779fb155144dca88b3ff49c51b9c3ab0be"
+    },
+    {
+      "file": "逐格/第48話_01_003.png",
+      "bytes": 2419297,
+      "sha256": "9eeaa62366a9f3873101d91911e8febfb19724d41a24eb8c04caf5c395a7ef66"
+    },
+    {
+      "file": "逐格/第48話_02_001.png",
+      "bytes": 702095,
+      "sha256": "3d0875c8a7257fd078e9dc244b4c2e7a165cc3fda071f7cb4d41894f4ac3ffae"
+    },
+    {
+      "file": "逐格/第48話_02_002.png",
+      "bytes": 2334373,
+      "sha256": "a3e970d1f8c5e46e32e8a5b4f3e75ab70228a6597fceb30fae72411e7c127e96"
+    },
+    {
+      "file": "逐格/第48話_02_003.png",
+      "bytes": 1438039,
+      "sha256": "880b55ede659c8bde2f4dc1c38158fa0fddd50fe915e3ea5d5711e1128c08868"
+    },
+    {
+      "file": "逐格/第48話_03_001.png",
+      "bytes": 1232856,
+      "sha256": "ff5b55258b0846a2bc37e7170165b84b282f3176183495ea0e17f5cec07373f1"
+    },
+    {
+      "file": "逐格/第48話_03_002.png",
+      "bytes": 1183415,
+      "sha256": "5b158588ddc7e70401e7d22e089b63695e3584cb8b7ceefe32283f775e53144b"
+    },
+    {
+      "file": "逐格/第48話_03_003.png",
+      "bytes": 1180300,
+      "sha256": "f4e18d8e02d4f7a459aabc25b16d62f27b12f29dc4ed663054b6b8484305f2d3"
+    },
+    {
+      "file": "逐格/第48話_04_001.png",
+      "bytes": 1303162,
+      "sha256": "406971723d22e887a76644021d8788f2d354fe334413b64af878d609464d0477"
+    },
+    {
+      "file": "逐格/第48話_04_002.png",
+      "bytes": 2222224,
+      "sha256": "e91b0e2edc8672213bbe72673029fd50575793c9a2eb753eb9c69de052ff2abd"
+    },
+    {
+      "file": "逐格/第48話_04_003.png",
+      "bytes": 1960663,
+      "sha256": "6181a978a4a6b6b3383dc65bdedfdc60d441509f8fe206c300e5b87b9fadc902"
+    },
+    {
+      "file": "逐格/第48話_05_001.png",
+      "bytes": 2093759,
+      "sha256": "560b94de2b12af3b76f71c5294511e8bf9ab70d89c2cf52042d8e356bfc3c1ad"
+    },
+    {
+      "file": "逐格/第48話_05_002.png",
+      "bytes": 3479294,
+      "sha256": "d7316e013e416fdeddd3337d98af728d6da6bd74cb204383d242b755d15af16c"
+    },
+    {
+      "file": "逐格/第48話_06_001.png",
+      "bytes": 1437013,
+      "sha256": "65406dfcb2b5ae45cd4f27848001d9c6b9c498141fc2148eb14e15bfeb010e43"
+    },
+    {
+      "file": "逐格/第48話_06_002.png",
+      "bytes": 1133131,
+      "sha256": "ea5e1b510ce34d7da9610d787da095f971f55f8249da8bb4990fcc48a32a98d5"
+    },
+    {
+      "file": "逐格/第48話_08_001.png",
+      "bytes": 670945,
+      "sha256": "d794fa89873efb0303d878a72a5ecdf85605e81178d8968445da2fdf606b3a84"
+    },
+    {
+      "file": "逐格/第48話_08_002.png",
+      "bytes": 1711725,
+      "sha256": "77bea4265c2d4a39fd6a3504412b6aed9c01a52f18cf1e156b4579fba4a829f5"
+    },
+    {
+      "file": "逐格/第48話_08_003.png",
+      "bytes": 1293360,
+      "sha256": "fcd1c22d321e118c527794f85861a888f2b1bc266b4a46290bbdf9141f829f8c"
+    },
+    {
+      "file": "逐格/第48話_09_001.png",
+      "bytes": 1362274,
+      "sha256": "fd6877a8a01422684e6d0fa655ea73292799bd3b0ce34ae9f854953e69eafe6d"
+    },
+    {
+      "file": "逐格/第48話_09_002.png",
+      "bytes": 1388779,
+      "sha256": "d12fd2541720e7c1516e07660f8be412abec722e5cac0e8e81d5844b52b4cc73"
+    },
+    {
+      "file": "逐格/第48話_09_003.png",
+      "bytes": 1271446,
+      "sha256": "657cc6474f02380ca029ae7e70e4d76b0a02f03267914a7275f5002c6c5875a3"
+    },
+    {
+      "file": "逐格/第48話_10_001.png",
+      "bytes": 1389743,
+      "sha256": "e76aee93d515f8d215593e5116a799ca055b187e95c96011e530376a47f95866"
+    },
+    {
+      "file": "逐格/第48話_10_002.png",
+      "bytes": 934856,
+      "sha256": "530dc3bfadea71ade9e9cd74ea4c40219c73ae4ef54fae867932930532eee199"
+    },
+    {
+      "file": "逐格/第48話_10_004.png",
+      "bytes": 1454386,
+      "sha256": "8c09a0dd7825ceeaeb0b3e8f0d6bde725e19e6e01eac085aa4aab6bace1b178f"
+    },
+    {
+      "file": "逐格/第48話_11_001.png",
+      "bytes": 876115,
+      "sha256": "24c8ec9996407a3e2c5796ad2d6cc90a048c4a243f7f966742869923a2d46721"
+    },
+    {
+      "file": "逐格/第48話_11_002.png",
+      "bytes": 1515854,
+      "sha256": "47cf3eb206c4e6d5924eac9433b7c6e040acef6f8261967fa62787aac5906f43"
+    },
+    {
+      "file": "逐格/第48話_11_003.png",
+      "bytes": 992083,
+      "sha256": "acde9de9b13c51618150e31c341fb4de4209a0c51505f6594b077d49c7bcde28"
+    },
+    {
+      "file": "逐格/第48話_12_001.png",
+      "bytes": 1982707,
+      "sha256": "d9ef97a7fadc03b096b13db5fb81f1940c78b542c5b3533a967f7c4a2dd04cf2"
+    },
+    {
+      "file": "逐格/第48話_12_002.png",
+      "bytes": 676982,
+      "sha256": "3685e35537ad8b6288605bec9c62f1984d2d2770740e9be60aaa437b861e2ccf"
+    },
+    {
+      "file": "逐格/第48話_12_003.png",
+      "bytes": 1195487,
+      "sha256": "69ca82c62a920be90751d75786296d6a50d38dfa9500da4e6909d7af08b29e00"
+    },
+    {
+      "file": "逐格/第48話_13_001.png",
+      "bytes": 1249758,
+      "sha256": "fefe0a4c2d1e088c6f7ee0ad0b11e718b89c43f59660951bba34b1272f9d02e6"
+    },
+    {
+      "file": "逐格/第48話_13_002.png",
+      "bytes": 1300270,
+      "sha256": "7a76d9d03cd3842b0d50e069387b252ceb98c0302464b40cafac1bbcb5be7a46"
+    },
+    {
+      "file": "逐格/第48話_13_003.png",
+      "bytes": 1392188,
+      "sha256": "c0cfafdf5e33762136ed60bd2e4ba25797ccbf5662d09317c307bfa1a51669ee"
+    },
+    {
+      "file": "逐格/第48話_13_004.png",
+      "bytes": 1505352,
+      "sha256": "9e89243fbd9542a740498637c93ce9af4160cb96ec37b596dee9fb3ada2797d9"
+    },
+    {
+      "file": "逐格/第48話_14_001.png",
+      "bytes": 1693675,
+      "sha256": "4f78ef551a2c6928dee0c380271449c53e809d14616adb894209abdbbf4adbb2"
+    },
+    {
+      "file": "逐格/第48話_14_002.png",
+      "bytes": 898419,
+      "sha256": "517fc77e6385a498c540bc3334a4f6a361d608e84f49b6d8aa43135e04c25a1d"
+    },
+    {
+      "file": "逐格/第48話_14_003.png",
+      "bytes": 1078728,
+      "sha256": "a38a99e3383d7a2796f00d57814dbb59c342444818241a066995b4365ab4a10b"
+    },
+    {
+      "file": "逐格/第48話_15_001.png",
+      "bytes": 1471315,
+      "sha256": "0b74f73ae8f7b6f62409c4fedce24c6f54b6b763506408f94c8a146091e0f205"
+    },
+    {
+      "file": "逐格/第48話_15_003.png",
+      "bytes": 1605655,
+      "sha256": "858f6beda8e5ff56bcee8007b6708cf1aeb8eeb44d7e77414008739906e514bc"
+    },
+    {
+      "file": "逐格/第48話_15_004.png",
+      "bytes": 678894,
+      "sha256": "9294b53b03c7206bbf820494a37ceaf1b6ba0ed689b0601ef18cb24b2fdf39f3"
+    },
+    {
+      "file": "逐格/第48話_16_001.png",
+      "bytes": 1460670,
+      "sha256": "f56d0b7c6412adcef0adc33c69acef79a7ff8c6ac4d25b19fc8442c684a0f50b"
+    },
+    {
+      "file": "逐格/第48話_16_002.png",
+      "bytes": 1304088,
+      "sha256": "d187f083fde1abf1555fcdc1e615c123e3be241fd1f5a1915f3cffab6ae620b1"
+    },
+    {
+      "file": "逐格/第48話_16_003.png",
+      "bytes": 910221,
+      "sha256": "32f0117a071dc1e69cb9d4c57ccf9bd6124fcccfcfd7e431a23e0f5d7b9ff5ba"
+    },
+    {
+      "file": "逐格/第48話_17_001.png",
+      "bytes": 504546,
+      "sha256": "6dfb418d4de2a0106c18bcbd2e45db96330ce835a3610e92d9362f915e367054"
+    },
+    {
+      "file": "逐格/第48話_17_002.png",
+      "bytes": 536347,
+      "sha256": "170c87970b388cbad9eb8b555c27c71bc393d015bbaa053b1be768732bf1b178"
+    },
+    {
+      "file": "逐格/第48話_17_003.png",
+      "bytes": 1057328,
+      "sha256": "9d922a6b8bf72f4af3ffa142f49272661e427ab7daeddd45bc96e488fa538332"
+    },
+    {
+      "file": "逐格/第48話_17_004.png",
+      "bytes": 676772,
+      "sha256": "602c161dab2fb1ec57f334caed2b7f51bbdede34c06827084c02d3c7e40a6f2a"
+    },
+    {
+      "file": "逐格/第48話_17_005.png",
+      "bytes": 1621776,
+      "sha256": "df2aeeaf4bf938c92e708c378084593af7c35c8cfb0265a36d8d537694bd815d"
+    },
+    {
+      "file": "逐格/第48話_18_001.png",
+      "bytes": 1559168,
+      "sha256": "c51721b8071d9e571e9972d2ed16261806d451523ef6190f794bb8aeb815fbaf"
+    },
+    {
+      "file": "逐格/第48話_18_002.png",
+      "bytes": 857285,
+      "sha256": "24bd1e47ef92e7c8444ac2235123873db68c43dde6819056adb8fcbe41dbb856"
+    },
+    {
+      "file": "逐格/第48話_18_003.png",
+      "bytes": 1243436,
+      "sha256": "4b82778470d7e2489d2994d5311b2db8142cf07f676908c99c27c8ffa656f591"
+    },
+    {
+      "file": "逐格/第48話_18_004.png",
+      "bytes": 485310,
+      "sha256": "ceb7a54e98861bdff894761acaf65f2ef5aec61157e0c6989f2f9a3c9788eb70"
+    },
+    {
+      "file": "逐格/第48話_19_001.png",
+      "bytes": 756905,
+      "sha256": "878fc70320330b471199244713be677f81ba55d95c6b62eaf6da11615a856748"
+    },
+    {
+      "file": "逐格/第48話_19_002.png",
+      "bytes": 2122085,
+      "sha256": "f3fd521c43be438cd4c624968c1c7e7da7a5bae86189fde94f230483f37283e9"
+    },
+    {
+      "file": "逐格/第48話_19_003.png",
+      "bytes": 974912,
+      "sha256": "31e7857f4015a1bb91752611eff06ee4723b5e37b69ef997c949c7f22fa93b7b"
+    },
+    {
+      "file": "逐格/第48話_19_004.png",
+      "bytes": 660461,
+      "sha256": "591c805e2fabc273420c4ac8fd0591a0789c4f3a641a7e5b11e6f0041ec19f4a"
+    },
+    {
+      "file": "逐格/第48話_20_001.png",
+      "bytes": 971994,
+      "sha256": "c27ab579640888a2d4a49316291a251a33621a1e436ac527861d79e336398010"
+    },
+    {
+      "file": "逐格/第48話_20_002.png",
+      "bytes": 998779,
+      "sha256": "85717c004fe0f9a707eaa0155199939cdddbf2225e4c4e029fe75460d0bfdd2a"
+    },
+    {
+      "file": "逐格/第48話_20_003.png",
+      "bytes": 1050636,
+      "sha256": "a6532d21e7bd4c13f972c4e864ce152a9908f66fae6f2ca3aa3fee6067eaf4b1"
+    },
+    {
+      "file": "逐格/第48話_20_004.png",
+      "bytes": 1210281,
+      "sha256": "fc3d114e75b8a0c1469a2bab70f0c21be6ab6a07a113e4b481ae49b71ab2c74a"
+    },
+    {
+      "file": "逐格/第48話_21_001.png",
+      "bytes": 1247537,
+      "sha256": "c604d8eeca1214f1a8a1484a081d86c7274513657c01d038cc67f7f964aec1eb"
+    },
+    {
+      "file": "逐格/第48話_21_002.png",
+      "bytes": 649839,
+      "sha256": "ce605d3f838344b16e895b159fee0171967a1cefb49ba52a439ea0d2af69e2bc"
+    },
+    {
+      "file": "逐格/第48話_21_003.png",
+      "bytes": 1530510,
+      "sha256": "713b315676995b62fde4fedd210cebba8eca08cc9022d403fc3ce28f4f1dd309"
+    },
+    {
+      "file": "逐格/第48話_21_004.png",
+      "bytes": 1119456,
+      "sha256": "34fb167223a134817fe3ace2f0c8225c40bec54de06a75fd43593dc8f3de2041"
+    },
+    {
+      "file": "逐格/第48話_22_001.png",
+      "bytes": 1667281,
+      "sha256": "77b1139ddc5f76ef8315437a47a54c0790efac907b1907c533638679ff10d5fa"
+    },
+    {
+      "file": "逐格/第48話_22_002.png",
+      "bytes": 1220553,
+      "sha256": "ff83abb9d6bd3434698f4845086f15702d1f49e09367b9669c7832d3cd84cd43"
+    },
+    {
+      "file": "逐格/第48話_22_003.png",
+      "bytes": 786937,
+      "sha256": "196c688eddba16a67cd5e3604e0e53fbd5cce1310328411384329d6960f4e52f"
+    },
+    {
+      "file": "逐格/第48話_23_001.png",
+      "bytes": 1590109,
+      "sha256": "a98e5c7e08478d6daf998d43c687b99b6bb9b234d9e2a0728747e72a51004d90"
+    },
+    {
+      "file": "逐格/第48話_23_002.png",
+      "bytes": 879346,
+      "sha256": "74c00fd9f4a89829cfac7cb8cd588a15b187338c4ed678719a173bd03e00bf38"
+    },
+    {
+      "file": "逐格/第48話_23_003.png",
+      "bytes": 1930830,
+      "sha256": "73f981b5fc1fdf6906d9996a35b418f9fb3b00839a6fddab876647d370a44d99"
+    },
+    {
+      "file": "逐格/第48話_24_001.png",
+      "bytes": 774490,
+      "sha256": "2f39ceb5dfd1557bb048a31fa51d2d160ba0cb349526054f8385366dd0588dc9"
+    },
+    {
+      "file": "逐格/第48話_24_002.png",
+      "bytes": 863960,
+      "sha256": "ac01fe44053edd9363ae7be4af00be6b12783898c9a053e0ab27507cb49c0b0f"
+    },
+    {
+      "file": "逐格/第48話_24_003.png",
+      "bytes": 588797,
+      "sha256": "0e46e03773ca38cb5afab24cd93181c74853edddcacad5359d3d47a73e915624"
+    },
+    {
+      "file": "逐格/第48話_24_004.png",
+      "bytes": 1263207,
+      "sha256": "8e8faf9460ba522ef09d6b7426de68c008476158430b80da95845d451a8d4628"
+    },
+    {
+      "file": "逐格/第48話_25_001.png",
+      "bytes": 959828,
+      "sha256": "2f75425691666dc7b551be1b0823e30f85546e38ccef75bed0e0645cb35718ac"
+    },
+    {
+      "file": "逐格/第48話_25_002.png",
+      "bytes": 1280575,
+      "sha256": "d90dc64e80dd811aa3aa26ef550d1f97073017ad0586a52dfc4d65ab14307a82"
+    },
+    {
+      "file": "逐格/第48話_25_003.png",
+      "bytes": 927924,
+      "sha256": "ef809aa455aaddbdb4451dd87561989e548eb9ac4f36bbe8d983659c215ab1bf"
+    },
+    {
+      "file": "逐格/第48話_26_001.png",
+      "bytes": 1032060,
+      "sha256": "8ce38a997979e9a33ed9a7ad7da8c08ae518a74429e210e099eca6ea72ca278f"
+    },
+    {
+      "file": "逐格/第48話_26_002.png",
+      "bytes": 1813417,
+      "sha256": "92bab6162578b020075667fce859dc1a7fbfe53db5ad06a7661d77d0d20b4848"
+    },
+    {
+      "file": "逐格/第48話_26_003.png",
+      "bytes": 1172397,
+      "sha256": "c802f814c81a2bcff34f067d0d412669e4778bcfb5790575f9988274c329af8d"
+    },
+    {
+      "file": "逐格/第48話_27_001.png",
+      "bytes": 1172643,
+      "sha256": "b943ef9fb19d1ef4e1b47b704a16c8164d6eb12b72a0c082a239648a37b422e6"
+    },
+    {
+      "file": "逐格/第48話_27_002.png",
+      "bytes": 1583131,
+      "sha256": "34f088ccead0ea730fcfd32090a063a5532eee5ed8266401b5d2eb8e16e30561"
+    },
+    {
+      "file": "逐格/第48話_27_003.png",
+      "bytes": 691680,
+      "sha256": "b4bb41a6a7ef3a7d112d0f1f0e8091a643632986b9dd35a6e375fc97958a8c44"
+    },
+    {
+      "file": "逐格/第48話_27_004.png",
+      "bytes": 2128302,
+      "sha256": "94456fe721ab791cc813366e4244975b2bac67285bffbe6c19f22893f2ac052f"
+    },
+    {
+      "file": "逐格/第48話_10_003.png",
+      "bytes": 569740,
+      "sha256": "13d15d990df90d51a90675b4460111f4dcb6c607679cc8e6ed6219d7ba0d7f00"
+    },
+    {
+      "file": "逐格/第48話_15_002.png",
+      "bytes": 496002,
+      "sha256": "a63b80f3bd882a52d8d7d4f72b5ebdc1ed47d105d62c38f5365540919ebe5ce0"
+    },
+    {
+      "file": "逐格/第48話_14_补充湖面.png",
+      "bytes": 441549,
+      "sha256": "96db93374ae3422851526af57bf8f46f5996e233ca9c097825af3169e13614fa"
+    },
+    {
+      "file": "条漫成品/01.png",
+      "bytes": 4568156,
+      "sha256": "5c5e23de4ec416a9c974e0cb50bbde54ea821845721540010376150adfd26ec2"
+    },
+    {
+      "file": "条漫成品/02.png",
+      "bytes": 4497892,
+      "sha256": "04f92ee866e7dba43857752db42c62b7046bb47a3e39ac5a554166efea78501e"
+    },
+    {
+      "file": "条漫成品/03.png",
+      "bytes": 3620988,
+      "sha256": "a949c6015c39d940d98506d7440e34687051eabd0f3a053f2ba87d97c5f4f75d"
+    },
+    {
+      "file": "条漫成品/04.png",
+      "bytes": 5505121,
+      "sha256": "c4710c3b2a13c2e94de36a4eccc7734582c5bfa7067709d3a0683dd23431b02c"
+    },
+    {
+      "file": "条漫成品/05.png",
+      "bytes": 5591279,
+      "sha256": "0d7c7de5606d77724ad936d24c215e9ec050b6b9ade6d965dd18d5f52a3c6fa4"
+    },
+    {
+      "file": "条漫成品/06.png",
+      "bytes": 3684926,
+      "sha256": "41c1deef3d0a5b8daeff31dbc7a72818802fbb047142a300be7e451f53a0435e"
+    },
+    {
+      "file": "条漫成品/07.png",
+      "bytes": 2682338,
+      "sha256": "36ca8718e193d4fff5d447d8dcd177ab670417fe78dda55074d8a263f563ce72"
+    },
+    {
+      "file": "条漫成品/08.png",
+      "bytes": 3705497,
+      "sha256": "ba949db277856675a57f4df8c457dc573b0c8df2981f1fdf61a15b44d1b596e3"
+    },
+    {
+      "file": "条漫成品/09.png",
+      "bytes": 4040346,
+      "sha256": "44cd3365eb4d3bdb52b3d845ba825c2d3a48eadc12989e16acf80ea02cc8be82"
+    },
+    {
+      "file": "条漫成品/10.png",
+      "bytes": 4378254,
+      "sha256": "85096dec07764635eeb41346b86ba3c168198056e560a2462d02c87cffe0a089"
+    },
+    {
+      "file": "条漫成品/11.png",
+      "bytes": 3408205,
+      "sha256": "348dd961d8304f6fdeb9ef8967213d62775e2a001d47995e407c25c68f0d1b49"
+    },
+    {
+      "file": "条漫成品/12.png",
+      "bytes": 3875326,
+      "sha256": "44507cd096cb811b33dde04a34572136adb873685a4e4301557875a4aa54f52d"
+    },
+    {
+      "file": "条漫成品/13.png",
+      "bytes": 5472908,
+      "sha256": "7038cff96247430836972533ae4868a55865bfe5bfecd16ccc5c2e967e2337fb"
+    },
+    {
+      "file": "条漫成品/14.png",
+      "bytes": 4145129,
+      "sha256": "1754a0990da2d18e58d31915e7d0bf8024cb9d79fb44144e2f5a203cfc6bf674"
+    },
+    {
+      "file": "条漫成品/15.png",
+      "bytes": 4272405,
+      "sha256": "5f4294d3306173fb50ec7e1a8f79d9930b9d30db30d2adb8c26aa7916069e742"
+    },
+    {
+      "file": "条漫成品/16.png",
+      "bytes": 3696062,
+      "sha256": "b6b754816c4597190ea6b7d1bfeb486b9f11c88ebef568f638c30c80b89cb316"
+    },
+    {
+      "file": "条漫成品/17.png",
+      "bytes": 4423899,
+      "sha256": "126962bd1b65a11d3ad9ae16746fa544f171f420d0430e96aa089b87e8522e50"
+    },
+    {
+      "file": "条漫成品/18.png",
+      "bytes": 4173609,
+      "sha256": "f53966d5e804e7c664e24bed9c9cfec9921e682917c953caf85f2439f4f120ce"
+    },
+    {
+      "file": "条漫成品/19.png",
+      "bytes": 4538674,
+      "sha256": "e6896d73efdf7dda738ecf7745845bddb8d043ded151b8e167829658ec528e67"
+    },
+    {
+      "file": "条漫成品/20.png",
+      "bytes": 4257078,
+      "sha256": "2003821b2a2582ce6e394c9abea3b907215f7976cd35df99bb4c9f2eb5f27bf3"
+    },
+    {
+      "file": "条漫成品/21.png",
+      "bytes": 4604669,
+      "sha256": "f3b8e150e40816c77091afba0b2f8fee362dec7292a767d90b84be4869529941"
+    },
+    {
+      "file": "条漫成品/22.png",
+      "bytes": 3692744,
+      "sha256": "59cb4f3cde2aa5137053b45fb00413946bf8ca3efaf9ec39234d7e4bb8747939"
+    },
+    {
+      "file": "条漫成品/23.png",
+      "bytes": 4421224,
+      "sha256": "78c84faf19fcc0e79aebc8cc3329ecb7ee128cc602b65309dcc3b15d024eb458"
+    },
+    {
+      "file": "条漫成品/24.png",
+      "bytes": 3522926,
+      "sha256": "a00adae83539b286933677c7f926a6643ddd9a44e715d4cab65917f65b69daeb"
+    },
+    {
+      "file": "条漫成品/25.png",
+      "bytes": 3188304,
+      "sha256": "9cac93b58a9d47d2abc241fbc2989fea5cdb5341b8a1beaac8b593c17e317238"
+    },
+    {
+      "file": "条漫成品/26.png",
+      "bytes": 4039261,
+      "sha256": "6e343ffafe9f47c0e85cc68c6ee22ae1c626d56b311b53e85a4ca3e9f78ac907"
+    },
+    {
+      "file": "条漫成品/27.png",
+      "bytes": 5611109,
+      "sha256": "a0c28272b28b730581dc093a26386b29d2363732d1a373c7a6c243fca3897e90"
+    }
+  ]
+}

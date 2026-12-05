@@ -1,0 +1,1087 @@
+[
+  {
+    "id": "01_001",
+    "source": "第49話_01_001.jpg",
+    "characters": [
+      "q",
+      "h"
+    ],
+    "description": "青在左前景，慧珍在右侧局部；青银白发红眼蓝白制服，慧珍金发白兔耳棕外套粉内搭。",
+    "environment": "lake",
+    "reference_keys": [
+      "q",
+      "h"
+    ]
+  },
+  {
+    "id": "01_002",
+    "source": "第49話_01_002.jpg",
+    "characters": [
+      "q",
+      "h",
+      "c"
+    ],
+    "description": "青银白长发背影在左，金发慧珍在中，棕发春子在右；春子U形眼内必须白色。",
+    "environment": "lake",
+    "reference_keys": [
+      "q",
+      "h",
+      "c"
+    ]
+  },
+  {
+    "id": "01_003",
+    "source": "第49話_01_003.jpg",
+    "characters": [
+      "q"
+    ],
+    "description": "青侧脸，银白发红色原虹膜，保留原嘴形和尖耳。",
+    "environment": "lake",
+    "reference_keys": [
+      "q"
+    ]
+  },
+  {
+    "id": "02_001a",
+    "source": "第49話_02_001.jpg",
+    "characters": [
+      "a"
+    ],
+    "description": "力量球内远处的青，银白发及原黑衣，极小原比例不扩大；冷青白力量球和原废墟，所有上段对白和转场保留。遇到长图只取插画段另存。 本次仅下段插画，原力量光球为冷青白、阴云灰青，黑色盔状碎片保留原形及黑色，不重画成岩石、人物或树。保留原所有速度线和拟声字。",
+    "environment": "vision",
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第49话\\上色\\制作记录\\切分原稿\\02_001a.png",
+    "reference_keys": [
+      "a"
+    ]
+  },
+  {
+    "id": "02_002",
+    "source": "第49話_02_002.jpg",
+    "characters": [
+      "a"
+    ],
+    "description": "青力量状态的原近景，银白长发红色原小虹膜，黑色短上衣与黑短裤、自然浅肤。只上色，原束发和卷束、拳头、表情、污迹、身体轮廓及衣物边界不变，不套蓝制服。",
+    "environment": "vision",
+    "reference_keys": [
+      "a"
+    ]
+  },
+  {
+    "id": "03_001",
+    "source": "第49話_03_001.jpg",
+    "characters": [
+      "z"
+    ],
+    "description": "兜帽人从低角度看向力量爆发，炭灰蓝紫袍、纯黑帽内，不补脸。",
+    "environment": "vision",
+    "reference_keys": [
+      "z"
+    ]
+  },
+  {
+    "id": "03_002",
+    "source": "第49話_03_002.jpg",
+    "characters": [
+      "z",
+      "l"
+    ],
+    "description": "左侧兜帽人与右侧洛姮背影；洛姮银白长发、黑衣灰斗篷，保持原头发长度与天空。",
+    "environment": "vision",
+    "reference_keys": [
+      "z",
+      "l"
+    ]
+  },
+  {
+    "id": "03_003",
+    "source": "第49話_03_003.jpg",
+    "characters": [
+      "l"
+    ],
+    "description": "洛姮抬起浅肤手掌捂嘴，银白发红眼黑衣灰斗篷；原裸手保持自然浅肤，不加手套或新手指。",
+    "environment": "vision",
+    "reference_keys": [
+      "l"
+    ]
+  },
+  {
+    "id": "03_004",
+    "source": "第49話_03_004.jpg",
+    "characters": [
+      "z"
+    ],
+    "description": "兜帽人脸侧极近局部，帽内原黑影保持黑，不补五官。",
+    "environment": "vision",
+    "reference_keys": [
+      "z"
+    ]
+  },
+  {
+    "id": "04_001a",
+    "source": "第49話_04_001.jpg",
+    "characters": [
+      "z"
+    ],
+    "description": "兜帽人的原面部遮蔽特写和天空；下方黑色间隔及渐隐原样保留，遇到长图仅处理插画段。 本次仅上方兜帽人面部局部，原黑色边缘保持纯黑，帽内黑影不补眼睛或五官，不新添洞壁。",
+    "environment": "vision",
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第49话\\上色\\制作记录\\切分原稿\\04_001a.png",
+    "reference_keys": [
+      "z"
+    ]
+  },
+  {
+    "id": "04_002",
+    "source": "第49話_04_002.jpg",
+    "characters": [
+      "g",
+      "q",
+      "c",
+      "h",
+      "y"
+    ],
+    "description": "标题页：远处欧迈及站在湖中，光头巨人可见皮肤橄榄绿，原纯黑头脸遮蔽保持黑和白小眼点。前景木船上青、春子、慧珍、宥珍按原小比例与角色颜色，不新增人或细节。英文标题、水印及所有文字原样。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "g",
+      "q",
+      "c",
+      "h"
+    ]
+  },
+  {
+    "id": "05_001",
+    "source": "第49話_05_001.jpg",
+    "characters": [
+      "c"
+    ],
+    "description": "春子侧脸，棕发黑衣，原黑U眼轮廓内白色，不填灰棕。",
+    "environment": "lake",
+    "reference_keys": [
+      "c"
+    ]
+  },
+  {
+    "id": "05_002",
+    "source": "第49話_05_002.jpg",
+    "characters": [
+      "h",
+      "c",
+      "q"
+    ],
+    "description": "慧珍在左局部金发白兔耳，青在中银白发蓝白制服，春子在右棕发黑衣；保持三人原表情，春子眼内白色。",
+    "environment": "lake",
+    "reference_keys": [
+      "h",
+      "c",
+      "q"
+    ]
+  },
+  {
+    "id": "05_003",
+    "source": "第49話_05_003.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "欧迈及近景，橄榄绿皮肤、原小眼与皱褶、尖耳和耳边黑色形状均不改。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "05_004",
+    "source": "第49話_05_004.jpg",
+    "characters": [
+      "q",
+      "c"
+    ],
+    "description": "青在左，春子在右侧说话，原手指与两人距离不变；春子U眼内必须白色。",
+    "environment": "lake",
+    "reference_keys": [
+      "q",
+      "c"
+    ]
+  },
+  {
+    "id": "06_001",
+    "source": "第49話_06_001.jpg",
+    "characters": [
+      "g",
+      "t"
+    ],
+    "description": "欧迈及脸和原手指，皮肤橄榄绿；耳边塞壬银白发冷白肤深蓝黑尾，原微小比例与耳、手的接触严格不变，不画成普通耳机。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "06_002",
+    "source": "第49話_06_002.jpg",
+    "characters": [
+      "c",
+      "g"
+    ],
+    "description": "左春子棕发黑衣，右巨人脸侧橄榄绿；原白色中间分隔不染色，春子眼内白色。",
+    "environment": "lake",
+    "reference_keys": [
+      "c",
+      "g"
+    ]
+  },
+  {
+    "id": "06_003",
+    "source": "第49話_06_003.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "巨人嘴部侧面局部，原肤部橄榄绿，原牙齿白，口腔黑暗，不扩画其他部位。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "06_004",
+    "source": "第49話_06_004.jpg",
+    "characters": [
+      "h",
+      "q"
+    ],
+    "description": "慧珍在左，青在右，按原惊讶表情和小虹膜大小上红色，不增加新眼形。",
+    "environment": "lake",
+    "reference_keys": [
+      "h",
+      "q"
+    ]
+  },
+  {
+    "id": "07_001",
+    "source": "第49話_07_001.jpg",
+    "characters": [
+      "c"
+    ],
+    "description": "春子双手抓住原黑衣，浅肤手指与黑布，保持原裁切，不扩图或添加未画出的身体。",
+    "environment": "lake",
+    "reference_keys": [
+      "c"
+    ]
+  },
+  {
+    "id": "07_003",
+    "source": "第49話_07_003.jpg",
+    "characters": [
+      "h",
+      "q"
+    ],
+    "description": "慧珍在左，青在右举臂大叫，保持原姿势和张嘴、闭眼表情，不套人设表情。",
+    "environment": "lake",
+    "reference_keys": [
+      "h",
+      "q"
+    ]
+  },
+  {
+    "id": "08_001",
+    "source": "第49話_08_001.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "巨人原纯黑头脸阴影全部保持纯黑，原白小眼点不变；仅原可见颈肩肤部用橄榄绿，不补脸或器官。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "08_002",
+    "source": "第49話_08_002.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "巨人背影离开，光头尖耳与背部橄榄绿，原构图和远近不变。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "08_003",
+    "source": "第49話_08_003.jpg",
+    "characters": [
+      "q",
+      "h",
+      "g"
+    ],
+    "description": "前景左为青的银白长发背影，右为慧珍的金发和原白兔耳局部；远处湖中巨人背影皮肤绿。保持原裁切与距离，不能把慧珍头发染成银白。",
+    "environment": "lake",
+    "reference_keys": [
+      "q",
+      "h",
+      "g"
+    ]
+  },
+  {
+    "id": "08_004",
+    "source": "第49話_08_004.jpg",
+    "characters": [
+      "q",
+      "y"
+    ],
+    "description": "青握拳喊话在左，宥珍鱼形局部在右，银白发红眼蓝白制服与浅冰蓝银白鱼体分开。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "q",
+      "y"
+    ]
+  },
+  {
+    "id": "09_001a",
+    "source": "第49話_09_001.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "原上左小格：欧迈及背影，光头、后颈、肩背皮肤橄榄绿，必须保持背影，不转成正面，不加耳边物件或新人物。原灰色背景只染低饱和冷蓝青渐变，不补实景，原窄框及白边与脚步字不改。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ],
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第49话\\上色\\制作记录\\切分原稿\\09_001a.png"
+  },
+  {
+    "id": "09_001b",
+    "source": "第49話_09_001.jpg",
+    "characters": [
+      "g",
+      "t"
+    ],
+    "description": "原下右小格：欧迈及头脸是纯黑剪影，只保留原两个白小眼点；原可见手掌、指部和肩背肤部橄榄绿。手中塞壬按原极小比例银白发、冷白肤、深蓝黑尾，不扩画新细节，保留原手指接触、气泡和外部白色留白。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ],
+    "targetPath": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第49话\\上色\\制作记录\\切分原稿\\09_001b.png"
+  },
+  {
+    "id": "09_002",
+    "source": "第49話_09_002.jpg",
+    "characters": [
+      "g",
+      "t"
+    ],
+    "description": "巨人站在湖面，原可见躯干和手臂皮肤橄榄绿，头脸和下方原黑色遮蔽区全部保持纯黑，不补里面细节；白小眼点和原手势不变。 原举起的手中微小塞壬沿银白发、冷白肤、深蓝黑尾，只点原有颜色，不扩大或重画。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "09_003",
+    "source": "第49話_09_003.jpg",
+    "characters": [
+      "h",
+      "q",
+      "c"
+    ],
+    "description": "慧珍在左前景，青在中后，春子在右近景，三人的原表情与眼型不变；春子U眼内白色。",
+    "environment": "lake",
+    "reference_keys": [
+      "h",
+      "q",
+      "c"
+    ]
+  },
+  {
+    "id": "10_001",
+    "source": "第49話_10_001.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "巨人原上半身轮廓，橄榄绿肤部、原纯黑头脸和白小眼点，原黑色下方区域不补细节。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "10_002",
+    "source": "第49話_10_002.jpg",
+    "characters": [
+      "c"
+    ],
+    "description": "春子俯视湖面，棕发黑衣，半垂U眼白色负形；湖水冷暗蓝青，原表情不变。",
+    "environment": "lake",
+    "reference_keys": [
+      "c"
+    ]
+  },
+  {
+    "id": "10_003",
+    "source": "第49話_10_003.jpg",
+    "characters": [
+      "q",
+      "c"
+    ],
+    "description": "青做原手势，前景春子的原手，均自然浅肤；青银白发红眼蓝白制服，严格保持手指数量与接触。",
+    "environment": "lake",
+    "reference_keys": [
+      "q",
+      "c"
+    ]
+  },
+  {
+    "id": "10_004",
+    "source": "第49話_10_004.jpg",
+    "characters": [
+      "q",
+      "c"
+    ],
+    "description": "青在左后方、春子右前景，青红眼原大小，春子黑U眼内白色。",
+    "environment": "lake",
+    "reference_keys": [
+      "q",
+      "c"
+    ]
+  },
+  {
+    "id": "11_001",
+    "source": "第49話_11_001.jpg",
+    "characters": [
+      "q",
+      "y"
+    ],
+    "description": "青面部在左，右后宥珍大眼鱼，黑眼区和原白眼部负形不变。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "q",
+      "y"
+    ]
+  },
+  {
+    "id": "11_002",
+    "source": "第49話_11_002.jpg",
+    "characters": [
+      "h",
+      "y"
+    ],
+    "description": "慧珍在上方，宥珍大鱼头在前景，金发白兔耳红眼与浅冰蓝银白鱼体。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "h",
+      "y"
+    ]
+  },
+  {
+    "id": "11_003",
+    "source": "第49話_11_003.jpg",
+    "characters": [
+      "q"
+    ],
+    "description": "青喊话面部，银白发红色原虹膜黑瞳白眼白，原表情不变。",
+    "environment": "lake",
+    "reference_keys": [
+      "q"
+    ]
+  },
+  {
+    "id": "11_004",
+    "source": "第49話_11_004.jpg",
+    "characters": [
+      "h",
+      "q",
+      "y"
+    ],
+    "description": "慧珍笑着闭眼在左，青侧脸在右，宥珍鱼头局部在下；不为闭眼慧珍补新虹膜。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "h",
+      "q",
+      "y"
+    ]
+  },
+  {
+    "id": "12_001",
+    "source": "第49話_12_001.jpg",
+    "characters": [
+      "g",
+      "q",
+      "c",
+      "h",
+      "y"
+    ],
+    "description": "巨人掀起湖水大浪，小队与木船原碎片被抛起。巨人皮肤绿，极小青银白发蓝白衣、春子棕发黑衣、慧珍金发棕衣、宥珍浅冰蓝银白；只按原小比例点色，不放大或新增人物，碎木木褐，水花浅冷白。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "g",
+      "q",
+      "c",
+      "h"
+    ]
+  },
+  {
+    "id": "12_002",
+    "source": "第49話_12_002.jpg",
+    "characters": [],
+    "description": "原湖面巨浪水柱、碎木与天空，只在原结构染冷暗蓝青与冷白水花，碎木木褐，不新增人或船。",
+    "environment": "lake",
+    "reference_keys": []
+  },
+  {
+    "id": "12_003",
+    "source": "第49話_12_003.jpg",
+    "characters": [
+      "q"
+    ],
+    "description": "青头部浮出水面，银白发红色原眼，水花蓝青与冷白，不更改表情、露水位置与原衣物。",
+    "environment": "lake",
+    "reference_keys": [
+      "q"
+    ]
+  },
+  {
+    "id": "13_001",
+    "source": "第49話_13_001.jpg",
+    "characters": [
+      "h",
+      "c",
+      "y"
+    ],
+    "description": "慧珍在右前景，春子在左后，宥珍在左水面，按金发棕发和浅冰蓝鱼分开；保持原漂浮接触及春子U眼白色。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "h",
+      "c",
+      "y"
+    ]
+  },
+  {
+    "id": "13_002",
+    "source": "第49話_13_002.jpg",
+    "characters": [
+      "q"
+    ],
+    "description": "青极窄的脸部与眼睛特写，银白发、红色原大小虹膜，保持原惊讶表情、原画幅及白色留白。",
+    "environment": "lake",
+    "reference_keys": [
+      "q"
+    ]
+  },
+  {
+    "id": "13_003",
+    "source": "第49話_13_003.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "巨人巨大脚底朝前，脚掌肤部也是橄榄绿；原黑影脸和白小眼点不改，保持足趾和透视。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "13_004",
+    "source": "第49話_13_004.jpg",
+    "characters": [
+      "q"
+    ],
+    "description": "青鼓腮憋气，水面和原垂直线保持原结构，银白发红色原小虹膜，不改变面部鼓起形状。",
+    "environment": "lake",
+    "reference_keys": [
+      "q"
+    ]
+  },
+  {
+    "id": "14_001",
+    "source": "第49話_14_001.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "巨人脚踩入湖面，肤部橄榄绿，黑色速度线不变，冷暗蓝青湖水与白色冲击水花；脚与水面原接触不改。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "14_002",
+    "source": "第49話_14_002.jpg",
+    "characters": [
+      "q"
+    ],
+    "description": "青转入水下，背后银白长发、蓝制服白裙黑袜白靴，只按原可见衣物上色，保持潜游姿态与波纹。",
+    "environment": "underwater",
+    "reference_keys": [
+      "q"
+    ]
+  },
+  {
+    "id": "14_003",
+    "source": "第49話_14_003.jpg",
+    "characters": [
+      "q",
+      "g"
+    ],
+    "description": "水下左前青银白长发背影和尖耳，右侧巨人的绿腿绿脚，比例与水泡原样，不让脚与腿断开。",
+    "environment": "underwater",
+    "reference_keys": [
+      "q",
+      "g"
+    ]
+  },
+  {
+    "id": "15_001",
+    "source": "第49話_15_001.jpg",
+    "characters": [
+      "q"
+    ],
+    "description": "水下青正面游向巨人，银白发红眼蓝白制服，头发与原衣装位置、手势和水泡不变。",
+    "environment": "underwater",
+    "reference_keys": [
+      "q"
+    ]
+  },
+  {
+    "id": "15_002",
+    "source": "第49話_15_002.jpg",
+    "characters": [
+      "q"
+    ],
+    "description": "青水下原手臂和伸出手指的局部，肤色自然浅肤带轻冷光，原蓝袖白袖口仅在原稿可见处着色，不添加手指、手套或袖口。",
+    "environment": "underwater",
+    "reference_keys": [
+      "q"
+    ]
+  },
+  {
+    "id": "15_003",
+    "source": "第49話_15_003.jpg",
+    "characters": [],
+    "description": "水下原高速气泡/轨迹与水层，深蓝青水、浅冷白原轨迹，不加鱼类或新物件。",
+    "environment": "underwater",
+    "reference_keys": []
+  },
+  {
+    "id": "16_001",
+    "source": "第49話_16_001.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "湖底巨人的绿脚绿腿，湖底岩石灰青，原泡沫白，不改变腿脚连接或岩石轮廓。",
+    "environment": "underwater",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "16_002",
+    "source": "第49話_16_002.jpg",
+    "characters": [
+      "q"
+    ],
+    "description": "水下青高速移动的原姿态，银白发红眼蓝白制服，保留鼓腮、脚部动作、衣装和所有HELP字样。",
+    "environment": "underwater",
+    "reference_keys": [
+      "q"
+    ]
+  },
+  {
+    "id": "17_001",
+    "source": "第49話_17_001.jpg",
+    "characters": [
+      "g",
+      "q"
+    ],
+    "description": "水下青按原姿势击中巨人小腿：巨大绿腿在左、青原小比例在右。青银白发红眼蓝白衣；接触部位完全按原线稿，不能把手改脚或改动肢体动作，原白色冲击形状、速度线和双方连接均不变。",
+    "environment": "underwater",
+    "reference_keys": [
+      "g",
+      "q"
+    ]
+  },
+  {
+    "id": "17_002",
+    "source": "第49話_17_002.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "视角回到湖面上方，巨人失衡，肤部橄榄绿，脸部纯黑遮蔽与白小眼点不变，湖水与天空继续幽暗阴天白天。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "18_001",
+    "source": "第49話_18_001.jpg",
+    "characters": [
+      "c",
+      "y",
+      "g"
+    ],
+    "description": "原斜向上下两个镜头：上方春子棕发黑衣拔剑、U眼内白色；下方宥珍浅冰蓝银白鱼和白色原光束照向巨人纯黑脸，巨人可见皮肤绿；保持斜向分隔、光束及人物位置，不新增实景。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "c",
+      "y",
+      "g"
+    ]
+  },
+  {
+    "id": "18_002",
+    "source": "第49話_18_002.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "巨人原面部强阴影，一侧可见肤部绿，另一侧纯黑保持，原眼形皱褶不变。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "18_003",
+    "source": "第49話_18_003.jpg",
+    "characters": [
+      "c",
+      "g"
+    ],
+    "description": "春子从后方靠近巨人大手，棕色长发黑衣、自然浅肤；巨大手掌与指部橄榄绿，原手指形、身体接触和远近不变。",
+    "environment": "lake",
+    "reference_keys": [
+      "c",
+      "g"
+    ]
+  },
+  {
+    "id": "19_001",
+    "source": "第49話_19_001.jpg",
+    "characters": [
+      "c"
+    ],
+    "description": "春子单眼极窄特写，棕发和自然浅肤，原黑色眼部轮廓内白色负形不填灰，不增加圆虹膜或眼高光。",
+    "environment": "lake",
+    "reference_keys": [
+      "c"
+    ]
+  },
+  {
+    "id": "19_002",
+    "source": "第49話_19_002.jpg",
+    "characters": [
+      "c",
+      "g"
+    ],
+    "description": "春子按原姿势斩击巨人手臂，棕发黑衣浅肤与橄榄绿巨人肢体；只在原出血范围用暗红，不增加伤口、断面或飞溅，保留剑与肢体接触和速度线。 原已经断开的部分按原关系保持，不能擅自接回或补齐。",
+    "environment": "lake",
+    "reference_keys": [
+      "c",
+      "g"
+    ]
+  },
+  {
+    "id": "19_003",
+    "source": "第49話_19_003.jpg",
+    "characters": [
+      "c"
+    ],
+    "description": "春子原局部肢体与剑，肤部自然浅肤、衣料原黑，剑银灰与黑柄；严格按原裁切与轮廓，不改为其他部位、不补鞋或新手指脚趾。",
+    "environment": "lake",
+    "reference_keys": [
+      "c"
+    ]
+  },
+  {
+    "id": "20_001",
+    "source": "第49話_20_001.jpg",
+    "characters": [
+      "c",
+      "g"
+    ],
+    "description": "春子沿巨人绿手臂冲刺，棕发黑衣，背景原圆形光点冷白，保留原位置及波纹，不把手臂染成湖水色。",
+    "environment": "lake",
+    "reference_keys": [
+      "c",
+      "g"
+    ]
+  },
+  {
+    "id": "20_002",
+    "source": "第49話_20_002.jpg",
+    "characters": [
+      "c",
+      "g"
+    ],
+    "description": "春子在巨人巨大手臂表面滑动，微小原比例棕发黑衣浅肤；承载她的整片原手臂表面为橄榄绿，不误当水面、泥地或木板。",
+    "environment": "lake",
+    "reference_keys": [
+      "c",
+      "g"
+    ]
+  },
+  {
+    "id": "20_003",
+    "source": "第49話_20_003.jpg",
+    "characters": [
+      "c",
+      "g"
+    ],
+    "description": "春子近景棕发黑衣原眼型，巨人绿色手掌按原位置拍击；保持原接触、速度线和比例。",
+    "environment": "lake",
+    "reference_keys": [
+      "c",
+      "g"
+    ]
+  },
+  {
+    "id": "21_001",
+    "source": "第49話_21_001.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "原剑刃与巨人嘴和牙齿近景，肤部绿、白牙、银灰剑刃及黑线不变，不增添血、伤口或牙齿。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "21_002",
+    "source": "第49話_21_002.jpg",
+    "characters": [
+      "g",
+      "c"
+    ],
+    "description": "巨人脸在右近景，绿肤白牙，春子左后小比例棕发黑衣，保持原动作和原远近。",
+    "environment": "lake",
+    "reference_keys": [
+      "g",
+      "c"
+    ]
+  },
+  {
+    "id": "21_003",
+    "source": "第49話_21_003.jpg",
+    "characters": [
+      "c"
+    ],
+    "description": "春子双眼近景，棕发浅肤，原黑色眼轮廓内的白色负形完全保白，不填灰、棕虹膜或圆高光；气泡和裁切不变。",
+    "environment": "lake",
+    "reference_keys": [
+      "c"
+    ]
+  },
+  {
+    "id": "22_001",
+    "source": "第49話_22_001.jpg",
+    "characters": [],
+    "description": "原白色光束划过湖面，冷暗蓝青水体与冷白光，仅染原有形状不加船、岩石或武器。",
+    "environment": "lake",
+    "reference_keys": []
+  },
+  {
+    "id": "22_002",
+    "source": "第49話_22_002.jpg",
+    "characters": [
+      "g"
+    ],
+    "description": "巨人单眼极窄特写，绿皮，原小眼白与原小瞳孔保持，虹膜只在原有区域点微黄，不扩大眼睛。",
+    "environment": "lake",
+    "reference_keys": [
+      "g"
+    ]
+  },
+  {
+    "id": "22_003",
+    "source": "第49話_22_003.jpg",
+    "characters": [
+      "g",
+      "q",
+      "c"
+    ],
+    "description": "巨人在前景皮肤橄榄绿。左下方用脚蹬开巨人的是春子，棕色直发、黑色宽松连帽衣、原裸足浅肤；上方被弹起的是青，银白长发的两侧卷束、蓝上衣白裙黑袜白靴。两人绝不能对调，严格保持原远近、动作和肢体连接。",
+    "environment": "lake",
+    "reference_keys": [
+      "g",
+      "q",
+      "c"
+    ]
+  },
+  {
+    "id": "23_001",
+    "source": "第49話_23_001.jpg",
+    "characters": [
+      "g",
+      "q",
+      "c",
+      "h",
+      "y"
+    ],
+    "description": "左前景水面是宥珍的鱼头和鱼鳍，浅冰蓝银白鱼体深红鳍、原黑眼区白负形；她后方可见慧珍金发与白兔耳局部。右侧远处巨人橄榄绿，上空两个极小人物分别青银白卷发蓝白衣和春子棕直发黑衣，不放大、不增添人物。不能把前景鱼头鳍画成青的头发衣服，保留原水花、对白和动作。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "g",
+      "q",
+      "c",
+      "h"
+    ]
+  },
+  {
+    "id": "23_002",
+    "source": "第49話_23_002.jpg",
+    "characters": [
+      "c",
+      "q",
+      "h",
+      "y"
+    ],
+    "description": "上方落下的青是银白长发、蓝白制服，正抱着左前方棕色直发、黑衣的春子，两人一起落向水面。前景宥珍鱼体浅冰蓝银白，右下慧珍金发白兔耳棕外套。明确保留青抱春子的原手臂接触与各自原眼型，不对调头发衣装或抱持关系。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "c",
+      "q",
+      "h",
+      "y"
+    ]
+  },
+  {
+    "id": "23_003",
+    "source": "第49話_23_003.jpg",
+    "characters": [
+      "g",
+      "q"
+    ],
+    "description": "巨人的绿色手砸入湖水，青的银白长发局部在右前景；保留原水花、手、身体与湖面的连接关系和原尺度。",
+    "environment": "lake",
+    "reference_keys": [
+      "g",
+      "q"
+    ]
+  },
+  {
+    "id": "24_001",
+    "source": "第49話_24_001.jpg",
+    "characters": [
+      "c",
+      "q",
+      "h",
+      "y"
+    ],
+    "description": "青银白发蓝白制服在右上抱着左上棕发黑衣的春子，春子U眼内白色；下方左为浅冰蓝鱼宥珍，右为金发白兔耳慧珍，水面原漂浮位置与相互接触不变。 宥真鱼身以2026-12-05复核的浅冰蓝银白人设为准。",
+    "environment": "lake",
+    "reference_keys": [
+      "c",
+      "q",
+      "h",
+      "y"
+    ]
+  },
+  {
+    "id": "25_002",
+    "source": "第49話_25_002.jpg",
+    "characters": [],
+    "description": "转场林地天空，深绿树梢，灰青阴云，原亮圆处为日光透云，不是月亮，不添加夜景或星星，原拟声字和水印保持。",
+    "environment": "forest",
+    "reference_keys": []
+  },
+  {
+    "id": "25_003",
+    "source": "第49話_25_003.jpg",
+    "characters": [
+      "d",
+      "n",
+      "b"
+    ],
+    "description": "董白在左黑双马尾蓝眼黑无袖衣，善律在中右深棕长发白衬衫黑领带黑裙，最右未命名短发乐团号手，浅金发白帽白制服深蓝边和黄铜号；地上原枯木灰褐，不加乐器或人物。",
+    "environment": "forest",
+    "reference_keys": [
+      "d",
+      "n"
+    ]
+  },
+  {
+    "id": "26_001",
+    "source": "第49話_26_001.jpg",
+    "characters": [
+      "n"
+    ],
+    "description": "善律侧脸闭眼说话，深棕直发自然浅肤，原闭眼线不变，不画紫虹膜出来。",
+    "environment": "forest",
+    "reference_keys": [
+      "n"
+    ]
+  },
+  {
+    "id": "26_002",
+    "source": "第49話_26_002.jpg",
+    "characters": [
+      "b",
+      "n"
+    ],
+    "description": "左前未命名短发乐团号手白帽浅金发、原黑眼区，右为善律深棕长发白衬衫黑领带黑裙；原背部长物件银灰与黑，按原形不加结构。",
+    "environment": "forest",
+    "reference_keys": [
+      "n"
+    ]
+  },
+  {
+    "id": "27_001",
+    "source": "第49話_27_001.jpg",
+    "characters": [
+      "b"
+    ],
+    "description": "黄铜大号的喇叭口及原小比例乐团号手翻倒，服装白与深蓝边，草地深绿、土木灰褐；原白色冲击光保持白色，不把光线画成新增手臂或人物。",
+    "environment": "forest",
+    "reference_keys": []
+  },
+  {
+    "id": "27_002",
+    "source": "第49話_27_002.jpg",
+    "characters": [
+      "n",
+      "b"
+    ],
+    "description": "左前景善律深棕长发背影，远处未命名号手与黄铜号，原草地与冷灰雾保持原形，不增加人物或灯光。",
+    "environment": "forest",
+    "reference_keys": [
+      "n"
+    ]
+  },
+  {
+    "id": "27_003",
+    "source": "第49話_27_003.jpg",
+    "characters": [
+      "d"
+    ],
+    "description": "董白面部特写，黑刘海、蓝色原小虹膜、自然浅肤，原眼型、表情和耳饰不变。",
+    "environment": "forest",
+    "reference_keys": [
+      "d"
+    ]
+  },
+  {
+    "id": "28_001",
+    "source": "第49話_28_001.jpg",
+    "characters": [
+      "m"
+    ],
+    "description": "林间原猴怪：头顶尖毛束、圆耳、长臂蹲姿，沿已确认猴怪灰棕毛和灰褐脸耳配色；面部原纯黑阴影及白小眼点保持，不能套绿皮欧迈及，不改原身高和肢体比例。原S形白光只保留白核心极淡冷青边，不扩成新器官或改形。",
+    "environment": "forest",
+    "reference_keys": [
+      "m"
+    ]
+  },
+  {
+    "id": "28_002",
+    "source": "第49話_28_002.jpg",
+    "characters": [
+      "n",
+      "d"
+    ],
+    "description": "前景善律深棕发白衬衫黑领带黑裙，后方董白黑双马尾蓝眼黑无袖衣；保持原表情、姿势、构件及TO BE CONTINUED字样。",
+    "environment": "forest",
+    "reference_keys": [
+      "n",
+      "d"
+    ]
+  }
+]

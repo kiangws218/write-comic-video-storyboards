@@ -1,0 +1,15 @@
+{
+  "user_instruction": "继续做四十九话，注意别占我C盘空间",
+  "image_cache_entry": "C:/Users/86135/.codex/generated_images/01a1e4b0-d1e1-7bd1-98c0-1f8a0548e036",
+  "actual_image_storage": "D:/Codex/Projects/New project/imagegen-cache/01a1e4b0-d1e1-7bd1-98c0-1f8a0548e036",
+  "entry_type": "NTFS directory junction",
+  "existing_files_migrated": 371,
+  "existing_files_bytes_approx": 665300000,
+  "existing_files_sha256_verified": true,
+  "write_through_to_D_verified": true,
+  "source_panels_and_outputs": "D:\\Codex\\Projects\\New project\\coloring-ep048-20261116\\comic-workspace\\coloring\\第50话",
+  "scope": "仅将本任务生成图片目录迁移并建立映射，其他任务和应用配置不变。工具默认返回路径可能仍显示C盘入口，实际图片字节存于D盘。",
+  "migration_manifest": "D:/Codex/Projects/New project/imagegen-cache/migration-01a1e4b0-d1e1-7bd1-98c0-1f8a0548e036.json",
+  "chapter": 50,
+  "verified_date": "2026-12-05"
+}

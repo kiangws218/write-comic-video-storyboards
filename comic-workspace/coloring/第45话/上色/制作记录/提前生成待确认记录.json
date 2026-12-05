@@ -1,0 +1,11 @@
+{
+  "status": "drafts_pending_environment_confirmation",
+  "saved_panel_ids": [
+    "01_001",
+    "01_002",
+    "01_003",
+    "02_001",
+    "03_001"
+  ],
+  "note": "提前生成的结果保留为待确认稿，环境通过并核对后才能作为正式彩稿。"
+}
